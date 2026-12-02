@@ -1,0 +1,45 @@
+{
+    "title": "Questão 153 - ENEM 2020",
+    "index": 153,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma pesquisa de mercado sobre produtos de higiene e limpeza apresentou o comparativo entre duas marcas, A\ne B. Esses produtos são concentrados e, para sua utilização, é necessária sua diluição em água.\n\nO quadro apresenta a comparação em relação ao preço dos produtos de cada marca e ao rendimento de\ncada produto em litro.\n\n![](https://enem.dev/2020-reaplicacao/questions/153/4caab1c7-3dd2-4ab1-a951-813e515a4c4c.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/153/4caab1c7-3dd2-4ab1-a951-813e515a4c4c.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Um consumidor pretende comprar um litro de cada produto e para isso escolherá a marca com o menor custo em\nrelação ao rendimento.\nNessas condições, as marcas dos quatro produtos adquiridos pelo consumidor, na ordem apresentada na tabela, são",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "A, A, A, B.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "A, B, A, A.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "B, B, B, A.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "B, B, B, B.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "B, B, A, A.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

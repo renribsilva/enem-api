@@ -1,0 +1,43 @@
+{
+    "title": "Questão 139 - ENEM 2020",
+    "index": 139,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um banho propicia ao indivíduo um momento de\nconforto e reenergização. Porém, o desperdício de água\ngera prejuízo para todos.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Considere que cada uma das cinco pessoas de\numa família toma dois banhos por dia, de 15 minutos\ncada. Sabe-se que a cada hora de banho são gastos\naproximadamente 540 litros de água. Considerando que\num mês tem 30 dias, podemos perceber que o consumo\nde água é bem significativo.\nA quantidade total de litros de água consumida, nos banhos\ndessa família, durante um mês, é mais próxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1 350.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2 700.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "20 250.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "20 520.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "40 500.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

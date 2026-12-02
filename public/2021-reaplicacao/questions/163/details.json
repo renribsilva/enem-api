@@ -1,0 +1,45 @@
+{
+    "title": "Questão 163 - ENEM 2021",
+    "index": 163,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "O preço médio cobrado por um pintor para executar\num serviço consiste em uma taxa fixa de R$ 25,00 mais\numa quantia proporcional à área pintada. O quadro\napresenta os valores cobrados por ele em trabalhos\nrecentes.\n\n![](https://enem.dev/2021-reaplicacao/questions/163/4f100d8b-0e44-4db2-b369-dfc3ab6ad3df.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/163/4f100d8b-0e44-4db2-b369-dfc3ab6ad3df.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Qual o preço cobrado para realizar um serviço de pintura\nde uma área de 150 m²?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "R$ 300,00",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "R$ 325,00",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "R$ 400,00",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "R$ 1 050,00",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "R$ 3 750,00",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

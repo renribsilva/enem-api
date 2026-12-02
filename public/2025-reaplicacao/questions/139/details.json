@@ -1,0 +1,43 @@
+{
+    "title": "Questão 139 - ENEM 2025",
+    "index": 139,
+    "year": 2025,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um tipo de bactéria se reproduz rapidamente, formando\numa colônia com dois trilhões e quatrocentos e cinquenta\nbilhões de bactérias.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Em notação científica, o número de bactérias dessa colônia é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2,45 × 10⁶.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2,45 × 10⁷.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "2,45 × 10⁹.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "2,45 × 10¹².",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "2,45 × 10¹⁵.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

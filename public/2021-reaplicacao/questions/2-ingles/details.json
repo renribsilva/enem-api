@@ -1,0 +1,45 @@
+{
+    "title": "Questão 2 - ENEM 2021",
+    "index": 2,
+    "year": 2021,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/2-ingles/ab571ba0-638d-423c-8db4-c806cc256e5a.png)\n\nFLANAGAN, M. Disponível em: www.cartoonstock.com. Acesso em: 21 ago. 2017.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/2-ingles/ab571ba0-638d-423c-8db4-c806cc256e5a.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Tendo em vista a abrangência do inglês no contexto\nglobal, a falha na comunicação evidenciada nesse diálogo\né gerada pelo fato de que os interlocutores",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "usam variedades distintas da língua inglesa.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "cometem erros no emprego da língua inglesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "têm dificuldade para aprender a língua inglesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "adotam estruturas inadequadas da língua inglesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "resistem a mudanças sofridas pela língua inglesa.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

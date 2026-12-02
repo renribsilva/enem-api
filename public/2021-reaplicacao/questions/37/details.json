@@ -1,0 +1,43 @@
+{
+    "title": "Questão 37 - ENEM 2021",
+    "index": 37,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Vamos ao teatro para um encontro com a vida, mas,\nse não houver diferença entre a vida lá fora e a vida\nem cena, o teatro não terá sentido. Não há razão para\nfazê-lo. Se aceitarmos, porém, que a vida no teatro é mais\nvisível, mais vívida do que lá fora, então veremos que é\na mesma coisa e, ao mesmo tempo, um tanto diferente.\nConvém acrescentar algumas particularidades. A vida,\nno teatro é mais compreensível e intensa porque é mais\nconcentrada. A limitação do espaço e a compressão do\ntempo criam essa concentração.\n\nBROOK, P. A porta aberta. Rio de Janeiro: Civilização Brasileira, 1999.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Segundo o diretor inglês Peter Brook, na passagem\ncitada, a relação entre vida cotidiana e teatro pode ser\nresumida da maneira seguinte:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Para assistir a uma peça de teatro, é preciso estar",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "concentrado. Não existe diferença entre a vida cotidiana e o teatro,",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "eles são iguais. No teatro, uma vida inteira pode acontecer e ser compreendida em apenas duas horas sobre um palco",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "de dez metros quadrados. No teatro, as falas são mais longas do que na vida",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "cotidiana, e o palco é mais bonito. No teatro, tudo é visível, os atores falam mais alto e mais pausadamente do que falamos no cotidiano, o que torna a vida mais compreensível.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

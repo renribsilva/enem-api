@@ -1,0 +1,46 @@
+{
+    "title": "Questão 144 - ENEM 2020",
+    "index": 144,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Os alunos do curso de matemática de uma\nuniversidade desejam fazer uma placa de formatura,\nno formato de um triângulo equilátero, em que os seus\nnomes aparecerão dentro de uma região quadrada,\n\n![](https://enem.dev/2020-reaplicacao/questions/144/83403081-204f-4139-bf60-ffef748cc2bb.png)\n\n![](https://enem.dev/2020-reaplicacao/questions/144/a747b394-52ad-4616-833e-cb82d05a778b.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/144/83403081-204f-4139-bf60-ffef748cc2bb.png",
+        "https://enem.dev/2020-reaplicacao/questions/144/a747b394-52ad-4616-833e-cb82d05a778b.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": null,
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,6",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2,1",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "2,4",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "3,7",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "6,4",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

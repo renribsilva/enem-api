@@ -1,0 +1,43 @@
+{
+    "title": "Questão 12 - ENEM 2021",
+    "index": 12,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Estresse é um termo que se vulgarizou nos últimos\ntempos. Queixa-se de estresse o homem que chega\nem casa depois de um dia de muito trabalho, de trânsito\npesado e das filas do banco. Queixa-se a mulher que\nenfrentou uma maratona de atividades domésticas,\nprofissionais e com os filhos. À noite, terminado o\njantar, com as crianças recolhidas, os dois mal têm\nforças para trocar de roupa e cair na cama.\n\nA palavra estresse não cabe nesse contexto. O que\neles sentem é cansaço, estão exaustos e uma noite de\nsono é um santo remédio para recompor as energias e\nrevigorá-los para as tarefas do dia seguinte.\n\nA palavra estresse, na verdade, caracteriza um\nmecanismo fisiológico do organismo sem o qual\nnós, nem os outros animais, teríamos sobrevivido.\nSe nosso antepassado das cavernas não reagisse\nimediatamente, ao se deparar com uma fera faminta,\nnão teria deixado descendentes. Nós existimos porque\nnossos ancestrais se estressavam, isto é, liberavam\numa série de mediadores químicos (o mais popular é a\nadrenalina), que provocavam reações fisiológicas para\nque, diante do perigo, enfrentassem a fera ou fugissem.\n\nDisponível em: http://drauziovarella.com.br. Acesso em: 2 jun. 2015.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Ao lançar mão do mecanismo de comparação, o autor do\ntexto conduz os leitores a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "minimizarem os receios contra o estresse.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "evitarem situações que causem estresse.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "distinguirem os vários sintomas do estresse.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "saberem da existência dos tipos de estresse.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "compreenderem o significado do termo estresse.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 155 - ENEM 2021",
+    "index": 155,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "A escala de temperatura Delisle (°D), inventada no\nséculo XVIII pelo astrônomo francês Joseph-Nicholas\nDelisle, a partir da construção de um termômetro, foi\nutilizada na Rússia no século XIX. A relação entre as\ntemperaturas na escala Celsius (°C) e na escala Delisle\nestá representada no gráfico pela reta que passa pelos\npontos A e B.\n\nA\n\n![](https://enem.dev/2021-reaplicacao/questions/155/a01c1606-6619-4c27-bb8a-316a0c3b2d04.png)\n\nB",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/155/a01c1606-6619-4c27-bb8a-316a0c3b2d04.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Qual é a relação algébrica entre as temperaturas nessas\nduas escalas?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2D + C = 100",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2D + 3C = 150",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3D + 2C = 300",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "2D + 3C = 300",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "3D + 2C = 450",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

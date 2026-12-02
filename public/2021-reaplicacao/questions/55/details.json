@@ -1,0 +1,43 @@
+{
+    "title": "Questão 55 - ENEM 2021",
+    "index": 55,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Nos romances clássicos do século XIX, sobretudo\nde Balzac ou Jane Austen, a equivalência entre capital\ne rendimento anual, por intermédio de uma taxa de\nrendimento de 5% (ou, mais raramente, de 4%), era uma\nevidência absoluta. Por esse motivo, com frequência os\nescritores omitiam a natureza do capital e se contentavam\nem indicar apenas o montante da renda anual produzida.\nInformavam-nos, por exemplo, que um personagem\ndispunha de 50 000 francos ou de 2 000 libras esterlinas\nde renda, sem precisar se eram rendimentos da terra ou\nde juros sobre a dívida pública. Pouco importava, já que a\nrenda era segura e sistemática nos dois casos, permitindo\nreproduzir, ao longo do tempo, uma estratificação social\nconhecida.\n\nPIKETTY, T. O capital no século XXI. Rio de Janeiro: Intrínseca, 2014 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "A equivalência destacada nas obras desses romancistas\nremete aos seguintes aspectos da dinâmica europeia\nnaquele período:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Conflito de classes e movimentos migratórios.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Cultura individualista e ampliação do consumo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Desenvolvimento científico e expansão urbana.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Modernização produtiva e desconcentração fundiária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Monetarização das trocas e financiamento do Estado.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

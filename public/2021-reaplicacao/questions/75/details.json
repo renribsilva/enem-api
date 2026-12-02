@@ -1,0 +1,43 @@
+{
+    "title": "Questão 75 - ENEM 2021",
+    "index": 75,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Lendo atentamente os Autos da devassa da\nInconfidência Mineira, o que encontramos? Os envolvidos\nsão “filhos de Minas”, “naturais de Minas”. A terra era o\n“País de Minas”, percebido como “continente” ou como\ncapitania.\n\nJANCSÓ, I.; PIMENTA, J. P. Peças de um mosaico. In: MOTA, C. G. (Org.). Viagem\nincompleta: a experiência brasileira (1500-2000). São Paulo: Senac, 2000.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A identificação exposta no texto destaca uma característica\ndo domínio português na América ao apontar para a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "relevância da atividade intelectual da elite colonial.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ineficácia da ação integrativa das ordens religiosas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "fragmentação do território submetido ao controle metropolitano.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "invisibilidade de eventos revolucionários do continente europeu.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "abrangência do processo de aculturação das sociedades nativas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

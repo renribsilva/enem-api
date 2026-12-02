@@ -1,0 +1,50 @@
+{
+    "title": "Questão 139 - ENEM 2021",
+    "index": 139,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Os pneus estão entre os itens mais importantes\npara a segurança de um carro. Segundo revendedores\nespecializados, o desgaste do pneu em um trajeto é\ndiretamente proporcional ao número de voltas que ele\nefetua em contato com o solo, sem derrapar, durante esse\ntrajeto, sendo que a constante de proporcionalidade k\ndepende do material empregado na sua fabricação.\nO proprietário de um carro, cujo diâmetro do pneu\nmede L m, conforme indicado na imagem, pretende obter\numa expressão que forneça uma estimativa para a medida\ndo desgaste D desse pneu ao longo de uma viagem\nde x km. Para efeito dos cálculos, considerou o diâmetro\ndo pneu como sendo L, independentemente da extensão\ndo trajeto.\n\n![](https://enem.dev/2021-reaplicacao/questions/139/73416a7d-0d72-4939-b265-7af8d29f48a6.png)\n\nDisponível em: http://revista.pensecarros.com.br. Acesso em: 24 abr. 2015 (adaptado).\n\nO valor de D é dado pela expressão",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/139/73416a7d-0d72-4939-b265-7af8d29f48a6.png",
+        "https://enem.dev/2021-reaplicacao/questions/139/ec361564-e55d-494e-bf33-184e1b0ce91f.png",
+        "https://enem.dev/2021-reaplicacao/questions/139/e876d41c-19c1-4850-b8cc-598e57713e94.png",
+        "https://enem.dev/2021-reaplicacao/questions/139/ddbe89f2-6cde-4dd4-8a4f-7cfa60b7e02f.png",
+        "https://enem.dev/2021-reaplicacao/questions/139/760db5a8-bd00-4ae3-831f-a8f288ecdcd0.png",
+        "https://enem.dev/2021-reaplicacao/questions/139/00037a7b-f148-46a6-8df8-349a8e6ba1b9.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "500 · k · x",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/139/ec361564-e55d-494e-bf33-184e1b0ce91f.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/139/e876d41c-19c1-4850-b8cc-598e57713e94.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/139/ddbe89f2-6cde-4dd4-8a4f-7cfa60b7e02f.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/139/760db5a8-bd00-4ae3-831f-a8f288ecdcd0.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/139/00037a7b-f148-46a6-8df8-349a8e6ba1b9.png",
+            "isCorrect": false
+        }
+    ]
+}

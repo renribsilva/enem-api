@@ -1,0 +1,50 @@
+{
+    "title": "Questão 160 - ENEM 2021",
+    "index": 160,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um suporte será instalado no box de um banheiro para\nserem colocados recipientes de xampu, condicionador e\nsabonete líquido, sendo que o recipiente de cada produto\ntem a forma de um cilindro circular reto de medida do\nraio igual a 3 cm. Para maior conforto no interior do box,\na proprietária do apartamento decidiu comprar o suporte\nque tiver a base de menor área, desde que a base de\ncada recipiente ficasse inteiramente sobre o suporte.\nNas figuras, vemos as bases desses suportes, nas quais\ntodas as medidas indicadas estão em centímetro.\n\nI\n\n![](https://enem.dev/2021-reaplicacao/questions/160/33298c6d-de75-49a9-8734-18903bd8392e.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/160/678e94d8-d2ab-4f03-b1cb-a463a4fa68a5.png)\n\n12 12\n\nII\n\n![](https://enem.dev/2021-reaplicacao/questions/160/864a49ab-47c7-41a2-a414-5a90507690c4.png)\n\nIII\n\n![](https://enem.dev/2021-reaplicacao/questions/160/13726c1f-6b10-4c67-a26b-1ff96a6d0bd3.png)\n\nIV\n\n![](https://enem.dev/2021-reaplicacao/questions/160/ab072e2c-4fe5-4c2d-be6d-4dd0ee4449de.png)\n\nV\n\nUtilize 3,14 como aproximação para π.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/160/33298c6d-de75-49a9-8734-18903bd8392e.png",
+        "https://enem.dev/2021-reaplicacao/questions/160/678e94d8-d2ab-4f03-b1cb-a463a4fa68a5.png",
+        "https://enem.dev/2021-reaplicacao/questions/160/864a49ab-47c7-41a2-a414-5a90507690c4.png",
+        "https://enem.dev/2021-reaplicacao/questions/160/13726c1f-6b10-4c67-a26b-1ff96a6d0bd3.png",
+        "https://enem.dev/2021-reaplicacao/questions/160/ab072e2c-4fe5-4c2d-be6d-4dd0ee4449de.png",
+        "https://enem.dev/2021-reaplicacao/questions/160/a9f1662e-7bb1-442c-ab50-6809033da04c.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Para atender à sua decisão, qual tipo de suporte a\nproprietária comprou?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "II",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "III",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "IV",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/160/a9f1662e-7bb1-442c-ab50-6809033da04c.png",
+            "isCorrect": true
+        }
+    ]
+}

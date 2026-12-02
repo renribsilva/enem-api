@@ -1,0 +1,45 @@
+{
+    "title": "Questão 91 - ENEM 2021",
+    "index": 91,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Polímeros biodegradáveis são polímeros nos quais\na degradação resulta da ação de microrganismos de\nocorrência natural, como bactérias, fungos e algas,\npodendo ser consumidos em semanas ou meses sob\ncondições favoráveis de biodegradação. Na ausência de\noxigênio, ocorre a biodegradação anaeróbica, conforme\nrepresentação esquemática simplificada.\n\nMicrorganismos\n\n![](https://enem.dev/2021-reaplicacao/questions/91/8013be65-fc58-45be-a63c-9ab4f2c2d221.png)\n\nDurante esse processo, há a formação de produtos\nque podem ser usados para a geração de energia.\nUm desses produtos é encontrado no estado físico de\nmenor agregação da matéria e pode ser diretamente\nusado como combustível.\n\nBRITO, G. F. et al. Biopolímeros, polímeros biodegradáveis e polímeros verdes.\nRevista Eletrônica de Materiais e Processos, n. 2, 2011 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/91/8013be65-fc58-45be-a63c-9ab4f2c2d221.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O produto que apresenta essas características é:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "CO₂",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "CH₄",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "H₂O",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "CResíduo",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "CBiomassa",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

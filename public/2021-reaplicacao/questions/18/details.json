@@ -1,0 +1,45 @@
+{
+    "title": "Questão 18 - ENEM 2021",
+    "index": 18,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/18/6945bde4-14aa-414e-b2c9-e4da002a09da.png)\n\nHarpa construída entre os séculos XIX e XX na atual\nRepública Democrática do Congo, em Mangbetu.\n\nCLARKE, C. The Art of Africa: a resource for educators. New York:\nThe Metropolitan Museum of Art, 2006 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/18/6945bde4-14aa-414e-b2c9-e4da002a09da.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A harpa congolesa representada na fotografia é um\ninstrumento musical que faz parte de tradições africanas.\nSua classificação acústica tem correspondência com o",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "berimbau, já que ambos produzem som por meio de corda vibrante.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "agogô, uma vez que a matriz africana é comum aos dois instrumentos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "atabaque, levando em conta a pele esticada que cobre o corpo do instrumento.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "reco-reco, considerando-se a madeira como elemento de base para sua construção.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "xilofone, em função de ser encontrado em diversas culturas de miscigenação africana.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

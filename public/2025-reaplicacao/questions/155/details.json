@@ -1,0 +1,45 @@
+{
+    "title": "Questão 155 - ENEM 2025",
+    "index": 155,
+    "year": 2025,
+    "language": null,
+    "discipline": "matematica",
+    "context": "O Índice de Desenvolvimento da Educação Básica (Ideb)\né uma das primeiras iniciativas brasileiras para medir\nnacionalmente a qualidade do aprendizado no ensino básico e\nestabelecer metas para a melhoria do ensino. A tabela apresenta\nos resultados e as metas dos anos iniciais e dos anos finais em\ncinco escolas do ensino fundamental nos anos de 2015 e 2017.\n\n![](https://enem.dev/2025-reaplicacao/questions/155/10057976-03f9-40e0-9e8a-d46bc82c911f.png)\n\nAtingir a meta significa alcançar ou superar o valor\nestabelecido.",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/155/10057976-03f9-40e0-9e8a-d46bc82c911f.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A escola que aumentou o seu Ideb no período e atingiu a meta\nestabelecida, tanto nos anos iniciais como nos anos finais do\nensino fundamental, foi a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "II.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "III.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "IV.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "V.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 69 - ENEM 2021",
+    "index": 69,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Em Minas Gerais, Pernambuco e outras partes do\nBrasil, as pessoas de origem mista, e até pessoas brancas\ncasadas com elas, eram excluídas do governo municipal,\ndas irmandades leigas, do clero, de certos comércios e\nprofissões. A eleição de um certo homem para a Câmara\nde Cachoeira, na Bahia, foi contestada em 1748 porque\n“ele era um homem cuja qualidade de sangue ainda era\ndesconhecida”, e isso a despeito do fato de que tinha\ndiploma universitário.\n\nSCHWARTZ, S. Gente da terra braziliense da nação. In: MOTA, C. G. (Org.). Viagem\nincompleta: a experiência brasileira (1500-2000). São Paulo: Senac, 2000 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Depreende-se do texto que a configuração política da\nAmérica portuguesa setecentista era marcada pelo(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "soberania da Igreja na solução de conflitos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "restrição da participação nas instituições locais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "investimento em educação nos núcleos urbanos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "crescimento da liberalidade na distribuição de alforrias.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "interdição de associações no mundo dos negócios.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

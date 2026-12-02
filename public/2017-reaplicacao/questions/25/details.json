@@ -1,0 +1,43 @@
+{
+    "title": "Questão 25 - ENEM 2017",
+    "index": 25,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Doutor dos sentimentos\nVeja quem é e o que pensa o português António\nDamásio, um dos maiores nomes da neurociência atual,\nsempre em busca de desvendar os mistérios do cérebro,\ndas emoções e da consciência\n\nEle é baixo, usa óculos, tem cabelos brancos\npenteados para trás e costuma vestir terno e gravata.\nA surpresa vem quando começa a falar. António Damásio\nnão confirma em nada o clichê que se tem de cientista.\nPreocupado em ser o mais didático possível, tenta,\npacientemente, com certa graça e até ironia, sempre\nque cabível, traduzir para os leigos estudos complexos\nsobre o cérebro. Português, Damásio é um dos principais\nexpoentes da neurociência atual.\n\nDiferentemente de outros neurocientistas, que acham\nque apenas a ciência tem respostas à compreensão\nda mente, Damásio considera que muitas ideias não\nprovêm necessariamente daí. Para ele, um substrato\nimprescindível para entender a mente, a consciência,\nos sentimentos e as emoções advém da vida intuitiva,\nartística e intelectual. Fora dos meios científicos, o nome\nde Damásio começou a ser celebrado na década de 1990,\nquando lançou seu primeiro livro, uma obra que fala de\nemoção, razão e do cérebro humano.\n\nTREFAUT, M. P. Disponível em: http://revistaplaneta.terra.com.br.\nAcesso em: 2 set. 2014 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Na organização do texto, a sequência que atende à\nfunção sociocomunicativa de apresentar objetivamente o\ncientista António Damásio é a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "descritiva, pois delineia um perfil do professor.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "injuntiva, pois faz um convite à leitura de sua obra.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "argumentativa, pois defende o seu comportamento incomum.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "narrativa, pois são contados fatos relevantes ocorridos em sua vida.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "expositiva, pois traz as impressões da autora a respeito de seu trabalho.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

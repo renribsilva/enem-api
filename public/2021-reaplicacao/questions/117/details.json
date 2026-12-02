@@ -1,0 +1,43 @@
+{
+    "title": "Questão 117 - ENEM 2021",
+    "index": 117,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A figura é uma representação esquemática de uma\nestação de tratamento de água. Nela podem ser observadas\nas etapas que vão desde a captação em represas até a\ndistribuição à população. No intuito de minimizar o custo\ncom o tratamento, foi proposta a eliminação da etapa de\nadição de hipoclorito de sódio e o resultado foi comparado\ncom o da água tratada em todas as etapas.\n\n1 - Captação\n\n2 - Floculação\n3 - Decantação\n\n4 - Filtração\n\n5 - Desinfecção\n6 - Alcalinização\n7 - Fluoretação\n\n8 - Distribuição\n\nDisponível em: http://ecopoa.orgfree.com. Acesso em: 18 dez. 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Caso fosse aceita a proposta apresentada, qual seria a\nmudança principal observada na qualidade da água que\nseria distribuída às residências?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Presença de gosto.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Presença de cheiro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Elevação da turbidez.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Redução significativa do pH.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Elevação do teor de bactérias.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

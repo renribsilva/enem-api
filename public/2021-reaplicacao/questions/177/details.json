@@ -1,0 +1,43 @@
+{
+    "title": "Questão 177 - ENEM 2021",
+    "index": 177,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma empresa produz painéis solares de energia\nelétrica, com a forma de retângulo, que geram 5 MWh\n(megawatts-hora) por metro quadrado. Cada painel tem\n3 m de largura e 6 m de comprimento. O selo verde de\neficiência é obtido se cada painel solar gerar, no mínimo,\n150 MWh de energia solar. Para obter o selo verde, a\nempresa decide alterar apenas a largura dos seus painéis\nsolares.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O número mínimo, em metro, que a empresa deve\naumentar na largura dos seus painéis solares é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "4.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "5.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "10.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "12.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

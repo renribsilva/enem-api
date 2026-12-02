@@ -1,0 +1,46 @@
+{
+    "title": "Questão 83 - ENEM 2021",
+    "index": 83,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/83/879a050e-4711-485e-98ec-c19a61bc377f.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/83/3d7d0a61-31b7-4c76-a936-a566db67c532.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/83/879a050e-4711-485e-98ec-c19a61bc377f.png",
+        "https://enem.dev/2021-reaplicacao/questions/83/3d7d0a61-31b7-4c76-a936-a566db67c532.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Circulação geral das massas no planeta",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "inversão sazonal de fl uxos atmosféricos nas zonas temperadas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "formação de baixa pressão na linha do Equador.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "expansão de brisas geladas em áreas ciclonais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "movimentação constante de frentes frias para o Polo Sul.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "ascensão do ar aquecido nas regiões anticiclonais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

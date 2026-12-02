@@ -1,0 +1,49 @@
+{
+    "title": "Questão 180 - ENEM 2021",
+    "index": 180,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "A imagem representa uma calculadora científica com\nduas teclas destacadas. A tecla A eleva ao quadrado o\nnúmero que está no visor da calculadora, e a tecla B\nextrai a raiz cúbica do número apresentado no visor.\n\n![](https://enem.dev/2021-reaplicacao/questions/180/78cee25d-7b2c-4862-9d2b-da6402be1402.png)\n\nA\nB",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/180/78cee25d-7b2c-4862-9d2b-da6402be1402.png",
+        "https://enem.dev/2021-reaplicacao/questions/180/9d1446d3-66e0-4665-a9a3-f0a5db1412ac.png",
+        "https://enem.dev/2021-reaplicacao/questions/180/c059a105-70a8-4e4f-8b5f-45ad374bc443.png",
+        "https://enem.dev/2021-reaplicacao/questions/180/bdb647c2-8a71-4730-8b6a-83da5acacba7.png",
+        "https://enem.dev/2021-reaplicacao/questions/180/888592b7-6d33-4e04-9f33-caa90f0de4a9.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Uma pessoa digitou o número 8 na calculadora e em\nseguida apertou três vezes a tecla A e depois uma vez a\ntecla B.",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "expressão que representa corretamente o cálculo",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/180/9d1446d3-66e0-4665-a9a3-f0a5db1412ac.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/180/c059a105-70a8-4e4f-8b5f-45ad374bc443.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/180/bdb647c2-8a71-4730-8b6a-83da5acacba7.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/180/888592b7-6d33-4e04-9f33-caa90f0de4a9.png",
+            "isCorrect": false
+        }
+    ]
+}

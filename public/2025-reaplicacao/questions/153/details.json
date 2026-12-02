@@ -1,0 +1,45 @@
+{
+    "title": "Questão 153 - ENEM 2025",
+    "index": 153,
+    "year": 2025,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Os dados apresentados indicam os volumes médios de chuva\nnos diversos meses do ano em um município, onde as médias\nclimatológicas são valores calculados com base em uma série\n\n![](https://enem.dev/2025-reaplicacao/questions/153/e5987c7e-8c62-4763-a674-cf7cc185a171.png)",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/153/e5987c7e-8c62-4763-a674-cf7cc185a171.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A mediana da distribuição das médias das precipitações\npluviométricas mensais descritas no quadro, expressa em\nmilímetro, é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "120.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "100.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "73.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "50.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "47.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

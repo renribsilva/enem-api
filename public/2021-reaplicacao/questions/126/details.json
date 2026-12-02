@@ -1,0 +1,45 @@
+{
+    "title": "Questão 126 - ENEM 2021",
+    "index": 126,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Pretende-se construir um banheiro em uma área\nexterna, no qual serão instalados dois chuveiros elétricos\nque podem ser ligados simultaneamente, cada um com\nconsumo de 5,5 kW. A tensão disponível na rede elétrica\né de 220 V. Sabe-se que quanto maior for a área de\nseção reta de um cabo elétrico maior será a intensidade\nde corrente que ele conseguirá suportar, porém, maior\nserá o seu custo. Portanto, deve ser selecionado o cabo\nde menor área de seção reta que seja capaz de suportar\na corrente requerida para a instalação.\n\nNo quadro são apresentados os valores nominais\nde área de seção reta de cabos elétricos comumente\nencontrados no mercado (com isolamento térmico), com\n\n![](https://enem.dev/2021-reaplicacao/questions/126/a3062d54-18c8-4a14-b4cf-1fe7090149ca.png)\n\nisolamento em EPR ou XLPE (90 °C) com dois condutores carregados.\nDisponível em: www.iar.unicamp.br. Acesso em: 30 out. 2015 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/126/a3062d54-18c8-4a14-b4cf-1fe7090149ca.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "O cabo que apresenta o menor custo e que suporta a\ncorrente total necessária na fiação dos chuveiros é o que\ntem a área de seção reta, em mm², igual a:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "0,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "1,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "2,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "6,0",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "16,0",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 3 - ENEM 2021",
+    "index": 3,
+    "year": 2021,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "ECHÉMOSLE LA MANO AL PLANETA\n\n![](https://enem.dev/2021-reaplicacao/questions/3-espanhol/2bdafe10-5fb0-4ef5-a80c-6501bbcf191f.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/3-espanhol/2bdafe10-5fb0-4ef5-a80c-6501bbcf191f.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Considerando-se os elementos verbais e não verbais do\nanúncio publicitário, a expressão “echémosle la mano”\nconvoca o leitor para",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "consumir produtos reciclados no dia a dia.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "atuar em conjunto na preservação do planeta.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "trabalhar na empresa responsável pela propaganda.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "divulgar alternativas de combate ao desperdício de papel.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "colaborar com indústrias gráficas preocupadas com o meio ambiente.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

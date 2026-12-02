@@ -1,0 +1,50 @@
+{
+    "title": "Questão 141 - ENEM 2020",
+    "index": 141,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/141/384e1d33-2fdb-4c05-9181-edb72301787b.png",
+        "https://enem.dev/2020-reaplicacao/questions/141/db94ed21-59b6-4ca7-b117-c646639af803.png",
+        "https://enem.dev/2020-reaplicacao/questions/141/77e9c709-d2d4-4457-976e-287c74f6f4ca.png",
+        "https://enem.dev/2020-reaplicacao/questions/141/11d7daee-8e53-4209-a441-1622a0e270a5.png",
+        "https://enem.dev/2020-reaplicacao/questions/141/5797fb7a-28cd-4fe8-b2e1-53c4718bf730.png",
+        "https://enem.dev/2020-reaplicacao/questions/141/c5b54275-f20b-4b64-9194-c698bf9b650f.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "![](https://enem.dev/2020-reaplicacao/questions/141/384e1d33-2fdb-4c05-9181-edb72301787b.png)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/141/db94ed21-59b6-4ca7-b117-c646639af803.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/141/77e9c709-d2d4-4457-976e-287c74f6f4ca.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/141/11d7daee-8e53-4209-a441-1622a0e270a5.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/141/5797fb7a-28cd-4fe8-b2e1-53c4718bf730.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/141/c5b54275-f20b-4b64-9194-c698bf9b650f.png",
+            "isCorrect": false
+        }
+    ]
+}

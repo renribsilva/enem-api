@@ -1,0 +1,43 @@
+{
+    "title": "Questão 147 - ENEM 2023",
+    "index": 147,
+    "year": 2023,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Segundo regras da Fifa, em um campo de futebol, a área\nfigura, cujo lado AB mede, aproximadamente, 16 m. O ponto penal\n11 m do lado AD. O arco de circunferência, exterior à região penal,\n\nA B\n\nE\n\nD C",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "De acordo com as medidas especificadas no texto e na\ncírculo é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "inferior a 7 m.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "superior a 7 m e inferior a 14 m.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "superior a 14 m e inferior a 19 m.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "superior a 19 m e inferior a 23 m.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "superior a 23 m.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

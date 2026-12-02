@@ -1,0 +1,43 @@
+{
+    "title": "Questão 64 - ENEM 2021",
+    "index": 64,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O Google Earth permite obter imagens aéreas do\nterraço da sua casa, acompanhar com detalhes a trajetória\nde um furacão, a temível falha geológica de San Andreas,\nna Califórnia, ou até mesmo passear pelo Grand Canyon.\nA nova tecnologia levou a Organização Australiana para\na Ciência Nuclear e a Tecnologia a pedir ao Google\nque censurasse as imagens, tal como já fez com fotos\naéreas da Casa Branca, na capital americana. O diretor\nde operações do organismo australiano se mostrou\npreocupado, não tanto pelas informações disponíveis\natualmente, mas sim pelo futuro de uma tecnologia que\npode ir longe demais: “Para nós, parece ser importante\nsaber até onde esta tecnologia pode levar”.\n\nDisponível em: www5.estadao.com.br. Acesso em: 28 jul. 2012.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "O avanço das técnicas cartográficas trouxe como\nconsequência um maior detalhamento das informações\nsobre o mundo. A restrição de alguns países ao amplo\nacesso a essas informações ocorre porque eles",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "tentam proteger as bases de dados patenteadas por algumas empresas nacionais, resguardando seus direitos econômicos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "receiam divulgar suas riquezas nacionais, tornando-se alvos fáceis para a agenda de expansão e exploração das multinacionais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "pretendem ocultar dados econômicos cartografados de natureza sigilosa, muito úteis nas negociações de acordos aduaneiros.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "temem ficar expostos a ataques de potenciais inimigos, pela exibição de sua geografia e de seus pontos militares e civis.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "almejam manter segredo sobre o potencial atômico que cada nação desenvolve em suas usinas nucleares, evitando sanções da ONU.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

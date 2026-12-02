@@ -1,0 +1,43 @@
+{
+    "title": "Questão 109 - ENEM 2020",
+    "index": 109,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Devido à sua ampla incidência e aos seus efeitos\ndebilitantes, a malária é a doença que mais contribui\npara o sofrimento da população humana da Região\nAmazônica. Além de reduzir os esforços das pessoas\npara\ndesenvolverem\nseus\nrecursos\neconômicos,\ncapacidade produtiva e melhorarem suas condições de\nvida, prejudica a saúde da população e o desenvolvimento\nsocioeconômico da região.\n\nRENAULT, C. S. et al. Epidemiologia da malária no município de Belém – Pará.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Revista Paraense de Medicina, n. 3, jul.-set. 2007 (adaptado). Essa doença constitui um sério problema socioeconômico para a região citada porque provoca",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "alterações neurológicas, que causam crises epilépticas, tornando o doente incapacitado para o trabalho.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "diarreias agudas e explosivas, que fazem com que o doente fique vários dias impossibilitado de trabalhar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "febres constantes e intermitentes associadas à fadiga e dores de cabeça, que afastam o doente de suas atividades.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "imunossupressão, que impossibilita o doente de entrar em contato com outras pessoas sem o uso de máscaras e luvas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "infecção viral contagiosa, que faz com que o doente precise de isolamento para evitar transmissão para outras pessoas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

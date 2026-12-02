@@ -1,0 +1,45 @@
+{
+    "title": "Questão 1 - ENEM 2020",
+    "index": 1,
+    "year": 2020,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/1-ingles/e5e9c923-8119-4dda-9331-471bb8796489.png)\n\nwww.washingtonpost.com. Acesso em: 18 ago. 2017.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/1-ingles/e5e9c923-8119-4dda-9331-471bb8796489.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Considerando a relação entre o número de habitantes\ne de línguas faladas no mundo, os dados trazidos pelo\ninfográfico revelam uma",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "hierarquização das línguas pela localização dos países.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ampliação da quantidade de falantes bilíngues no mundo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "preferência pelo estudo de línguas mais conhecidas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "expansão do ensino de mandarim como segunda língua.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "concentração de falantes em um conjunto limitado de línguas.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

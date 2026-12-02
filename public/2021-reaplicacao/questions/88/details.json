@@ -1,0 +1,43 @@
+{
+    "title": "Questão 88 - ENEM 2021",
+    "index": 88,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "196º — Se alguém arranca o olho a um outro, se lhe\ndeverá arrancar o olho.\n\n197º — Se ele quebra o osso a um outro, se lhe\ndeverá quebrar o osso.\n\n198º — Se ele arranca o olho de um liberto, deverá\npagar uma mina.\n\n199º — Se ele arranca um olho de um escravo alheio,\nou quebra um osso ao escravo alheio, deverá pagar a\nmetade de seu preço.\n\nCódigo de Hamurabi. Disponível em: www.dhnet.org.br. Acesso em: 6 dez. 2017.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Esse trecho apresenta uma característica de um código\nlegal elaborado no contexto da Antiguidade Oriental\nexplicitada no(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "recusa do direito natural para expressão da vontade divina.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "caracterização do objeto do delito para a definição da pena.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "engajamento da coletividade para a institucionalização da justiça.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "flexibilização das normas para garantia do arbítrio dos magistrados.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "cerceamento da possibilidade de defesa para preservação da autoridade.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

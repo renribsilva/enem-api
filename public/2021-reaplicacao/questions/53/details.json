@@ -1,0 +1,43 @@
+{
+    "title": "Questão 53 - ENEM 2021",
+    "index": 53,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Em finais do século XIX, o boom da exploração\ndo látex — goma elástica amplamente empregada na\nfabricação de correias de transmissão nas máquinas,\nde batentes, de encapamentos de fios elétricos que\ntanto propiciaram a expansão das comunicações e da\ntransmissão de energia, além de ser utilizada na fabricação\nde pneumáticos — fez com que se desenvolvesse na\nAmazônia brasileira, colombiana e boliviana o fenômeno\nque, no Brasil, ficou conhecido como correria — prática\nde correr atrás dos indígenas para matá-los e, assim,\ndominar seus territórios para produzir látex.\n\nGONÇALVES, C. W. P. Disponível em: http://bibliotecavirtual.clacso.org.ar.\nAcesso em: 13 abr. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "No momento histórico apresentado, o sistema produtivo\namazônico mencionado ficou marcado pelo(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "subjugação de povos originários.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "esgotamento de recursos naturais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "formação de cooperativas extrativas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "modernização dos parques industriais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desapropriação de terras improdutivas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

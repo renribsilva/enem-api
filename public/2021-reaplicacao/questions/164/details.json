@@ -1,0 +1,47 @@
+{
+    "title": "Questão 164 - ENEM 2021",
+    "index": 164,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/164/7370e39d-fa5f-4258-987e-5671a35d050a.png)\n\n6 563\n\n![](https://enem.dev/2021-reaplicacao/questions/164/ff89716a-de55-49ce-b714-433fa83aa255.png)\n\nCom base nos dados, o valor de m é",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/164/7370e39d-fa5f-4258-987e-5671a35d050a.png",
+        "https://enem.dev/2021-reaplicacao/questions/164/ff89716a-de55-49ce-b714-433fa83aa255.png",
+        "https://enem.dev/2021-reaplicacao/questions/164/a84ee277-de01-42cc-9de5-3d8b8b672443.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "_",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/164/a84ee277-de01-42cc-9de5-3d8b8b672443.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "_",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "__",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "12",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "81",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

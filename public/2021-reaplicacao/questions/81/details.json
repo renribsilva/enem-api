@@ -1,0 +1,43 @@
+{
+    "title": "Questão 81 - ENEM 2021",
+    "index": 81,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O processo formativo do Estado desenrolou-se\nsegundo a dinâmica de dois movimentos contraditórios\ne simultâneos: fragmentação e centralização. De um\nlado, fragmentação na medida em que os príncipes\neuropeus tiveram de lutar contra o poder universalista\ndo papa; e centralizador na medida em que os príncipes\ntiveram que lutar contra o poder político e militar de\noutros chefes políticos rivais. Desse processo resultaram\nas características fundamentais do Estado moderno:\nexército e burocracia civil permanentes, padronização\ntributária, direito codificado e mercado unificado.\n\nGONÇALVES, W. Relações internacionais. Rio de Janeiro: Zahar, 2008 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A institucionalização política mencionada teve como uma\nde suas causas o êxito de alguns príncipes em",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "monopolizar o uso legítimo da força.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "reforçar a hegemonia social do clero.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "restringir a influência cultural da nobreza.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "respeitar a diversidade das vivências locais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "conter a autoridade das lideranças carismáticas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

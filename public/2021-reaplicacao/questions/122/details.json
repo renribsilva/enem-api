@@ -1,0 +1,43 @@
+{
+    "title": "Questão 122 - ENEM 2021",
+    "index": 122,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "O consumo excessivo de sal de cozinha é responsável\npor várias doenças, entre elas a hipertensão arterial.\nO sal rosa é uma novidade culinária pelo seu baixo teor\nde sódio se comparado a de outros sais. Cada 1 g desse\nsal contém cerca de 230 mg de sódio contra os cerca de\n400 mg de sódio encontrados nessa mesma quantidade\nde um sal de cozinha tradicional. Estima-se que no Brasil\na dose diária de consumo de sal de cozinha seja de 12 g,\ne a dose máxima recomendada é de menos de 5 g por\ndia. Considere a massa molar do sódio igual a 23 g/mol.\n\nMILL, J. G. et al. Estimativa do consumo de sal pela população brasileira: resultado da\nPesquisa Nacional de Saúde 2013. Rev. Bras. Epidemiol., n. 22, 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Considerando-se a dose estimada de consumo de sal de\ncozinha no Brasil, em 30 dias um indivíduo que substituir\no sal de cozinha tradicional pelo sal rosa promove uma\nredução na quantidade de sódio ingerida, em mol, mais\npróxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,1.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2,7.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "3,6.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "6,3.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "9,9.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

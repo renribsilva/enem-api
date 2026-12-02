@@ -1,0 +1,43 @@
+{
+    "title": "Questão 61 - ENEM 2021",
+    "index": 61,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Ó anúncio! Tu és a luz dos historiadores futuros.\nO anúncio é hoje em dia o rei das opiniões. O anúncio\nfaz uma reputação. Um homem que não materializou\nseu nome num anúncio não é digno de figurar na lista\nde eleitores, nem de ter voto para membro de qualquer\nassociação. O anúncio, esse agente do industrialismo,\ntriunfa até mesmo nas límpidas esferas onde outrora\nreinava soberana a inspiração.\n\nNovo Correio das Modas, ago.-set., 1854 apud MAUAD, A. M. Imagem e autoimagem do\nSegundo Reinado. In: ALENCASTRO, L. F. (Org.). História da vida privada no Brasil.\nSão Paulo: Cia. das Letras, 1998.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Ao tratar da importância do anúncio no período\noitocentista, o texto destaca o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "emprego do realismo como forma de superar a escrita rebuscada, imprópria à venda de produtos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "papel crescente da publicidade como agente de transformação social na sociedade industrialista.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "politização dos meios de comunicação, utilizados como instrumento de manutenção da ordem social.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "padronização dos princípios sociais como resultado da massificação dos valores éticos da elite.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "utilização da propaganda como forma de difundir o consumo dos bens necessários à vida moderna.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

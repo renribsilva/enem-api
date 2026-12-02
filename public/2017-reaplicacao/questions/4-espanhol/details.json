@@ -1,0 +1,45 @@
+{
+    "title": "Questão 4 - ENEM 2017",
+    "index": 4,
+    "year": 2017,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/4-espanhol/7063bbb9-d142-40b3-aef8-56cffc0fede8.png)\n\nDisponível em: www.greenpeace.org. Acesso em: 2 jul. 2015.",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/4-espanhol/7063bbb9-d142-40b3-aef8-56cffc0fede8.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O texto publicitário objetiva a adesão do público a uma\ncampanha ambiental. A relação estabelecida entre o\nenunciado “Lo que le haces al planeta, te lo haces a ti”\ne os elementos não verbais pressupõe que as atitudes\nnegativas do homem para com o planeta",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "aceleram o envelhecimento da pele.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "provocam a ocorrência de seca.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "aumentam o dano atmosférico.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "prejudicam o próprio homem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "causam a poluição industrial.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

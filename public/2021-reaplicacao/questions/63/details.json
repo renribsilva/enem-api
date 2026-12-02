@@ -1,0 +1,43 @@
+{
+    "title": "Questão 63 - ENEM 2021",
+    "index": 63,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "No Império do Brasil, apesar do apego a certo ideário\ndo Antigo Regime, as ideias e práticas políticas inéditas\nque se moldaram e se redefiniram naquela conjuntura\nacabaram por converter a Coroa em Estado e fizeram\ncom que a política deixasse os círculos palacianos\nprivados para emprestar uma nova dimensão à praça\npública. Por conseguinte, o novo império não mais podia\nfugir à obrigação de conduzir a sociedade, fazendo-\n-se reger por uma Constituição, ainda que outorgada,\ne articulando-se por meio de uma divisão de poderes\nque respeitasse, a princípio, pelo menos, a participação\ndaqueles considerados cidadãos.\n\nNEVES, L. M. B. P. O governo de D. João: tensões entre ideias liberais e práticas do Antigo\nRegime. In: CARVALHO, J. M.; CAMPOS, A. P. (Org.). Perspectiva da cidadania\nno Brasil Império. Rio de Janeiro: Civilização Brasileira, 2011.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Com base no texto, na formação do Estado brasileiro\nprevaleceram ideias e práticas derivadas dos princípios",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "iluministas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "federalistas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "republicanos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "democráticos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "abolicionistas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

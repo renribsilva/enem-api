@@ -1,0 +1,43 @@
+{
+    "title": "Questão 66 - ENEM 2021",
+    "index": 66,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O Barroco foi o estilo das formas dramáticas, grandiosas\ne opulentas, voltado ao intenso decorativismo e caracterizado\npela exuberância dos dourados nas volutas e espirais.\nO Barroco exprimiu as incertezas de uma época — a Idade\nModerna — que oscilava entre velhos e novos valores.\nFoi largamente utilizado pela Igreja da Contrarreforma como\nelemento de propaganda, destinado a atrair as criaturas\npela pompa e magnificência. Através do Barroco, a Igreja\ncompeliu Deus a vestir as mais suntuosas roupagens\nhumanas, reproduzindo o Céu em toda a sua magnificência,\ngrandeza e esplendor, extasiando e arrebatando os fiéis\nque frequentavam os templos.\n\nLOPEZ, L. R. História do Brasil colonial. Porto Alegre: Novo Século, 2001.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O movimento estético-cultural no texto constitui-se\nhistoricamente em uma resposta às",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "contestações aos domínios espiritual e terreno exercidos pelo papado.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "oposições ao absolutismo monárquico como base do poder político.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "divisões da nobreza fortalecida pelas expansões marítima e comercial.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "críticas ao heliocentrismo como modelo de funcionamento do cosmos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "revoltas do campesinato oprimido pela multiplicidade de seitas religiosas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

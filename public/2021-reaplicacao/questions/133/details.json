@@ -1,0 +1,43 @@
+{
+    "title": "Questão 133 - ENEM 2021",
+    "index": 133,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Um agricultor, visando melhorar a vida útil dos\nvegetais que comercializa, optou por embalagens a vácuo.\nEsse procedimento impede a proliferação dos principais\nmicrorganismos que participam da decomposição dos\nalimentos, prolongando o período de consumo dos vegetais.\nEsse tipo de embalagem impede a proliferação de\nmicrorganismos porque",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "retém água.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "controla o pH.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "evita a perda de nutrientes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "mantém a temperatura constante.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "impede o contato com o oxigênio.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

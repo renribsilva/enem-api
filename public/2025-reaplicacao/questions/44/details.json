@@ -1,0 +1,45 @@
+{
+    "title": "Questão 44 - ENEM 2025",
+    "index": 44,
+    "year": 2025,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2025-reaplicacao/questions/44/3b4db7f5-7597-444a-8453-97b91cc8c189.png)\n\nAMARILDO. Disponível em: www.robertomoraes.com.br. Acesso em: 3 dez. 2012.",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/44/3b4db7f5-7597-444a-8453-97b91cc8c189.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Nessa charge, revela-se uma representação recorrente no esporte de alto rendimento relacionada ao(à)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "valorização do esforço coletivo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "desejo de superação constante.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "indiferença em relação aos adversários.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "reflexão sobre os resultados alcançados.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desigualdade das condições de treinamento.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

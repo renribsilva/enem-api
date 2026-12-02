@@ -1,0 +1,43 @@
+{
+    "title": "Questão 86 - ENEM 2021",
+    "index": 86,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Juiz — Entre, Edmund, falei com o seu senhor.\nEdmund — Não com o meu senhor, Vossa Excelência,\nespero ser o meu próprio senhor.\n\nJuiz — Bem, com o seu empregador, o Sr. E...,\no fabricante de roupas. Serve a palavra empregador?\n\nEdmund — Sim, sim, Vossa Excelência, qualquer\ncoisa que não seja senhor.\n\nDEFOE, D. apud THOMPSON, E. P. Costumes em comum. São Paulo: Cia. das Letras, 1998.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Qual alteração nas relações sociais na Inglaterra é\nregistrada no diálogo extraído da obra escrita em 1724?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Melhoria das condições laborais no ambiente fabril.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Superação do caráter servil nas relações trabalhistas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Extinção dos conflitos hierárquicos no contexto industrial.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Abrandamento dos ideais burgueses nos centros urbanos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Desaparecimento das distinções sociais no ordenamento jurídico.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

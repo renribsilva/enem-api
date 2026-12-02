@@ -1,0 +1,45 @@
+{
+    "title": "Questão 167 - ENEM 2021",
+    "index": 167,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Black Friday é uma tradição norte-americana\nque consiste numa queda de preços de uma grande\nvariedade de produtos disponíveis para venda na\núltima sexta-feira do mês de novembro. No Brasil, em\nmuitas lojas, essa prática se estende por todo esse\nmês. Para esse período, o gerente de uma loja de\nprodutos eletrônicos que tem 5 vendedores estabelece\numa meta de vendas de computadores para um total\nmínimo de 605 unidades. Ele considera que a média de\nvendas de computadores dos 5 vendedores juntos neste\nano se manterá igual à dos últimos 5 anos, conforme\napresentada no gráfico. Considere que a participação\nde cada vendedor na obtenção da meta seja igual.\nVendas de computadores nos últimos 5 anos\n\n600\n500\n400\n\n![](https://enem.dev/2021-reaplicacao/questions/167/d378f6f0-7365-44a0-9226-af6ddba33e3b.png)\n\n300\nvendidas\n200\n100\n0 Quantidade de unidades\n2020 2019 2018 2017 2016\nAno",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/167/d378f6f0-7365-44a0-9226-af6ddba33e3b.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Para que a meta da loja seja atingida, o gerente deverá\nestipular, para cada vendedor, um aumento na média de\nvendas de, no mínimo, quantas unidades?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "150",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "121",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "91",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "35",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "30",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

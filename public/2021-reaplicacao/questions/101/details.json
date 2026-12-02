@@ -1,0 +1,45 @@
+{
+    "title": "Questão 101 - ENEM 2021",
+    "index": 101,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "As radiações ionizantes são caracterizadas por terem\nenergia suficiente para arrancar elétrons de um átomo.\nAo interagirem com os tecidos do corpo humano, dão\norigem a diversos efeitos, que podem levar à morte de\ncélulas. Os principais tipos de radiação ionizante são as\nradiações gama (originadas em transições nucleares),\nraios X (originados em transições eletrônicas), alfa\n(núcleos de hélio), elétrons e nêutrons. O quadro\napresenta algumas propriedades para esses diferentes\n\n![](https://enem.dev/2021-reaplicacao/questions/101/d5f1e4b5-8346-4542-88d9-e13a8ca662a7.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/101/d5f1e4b5-8346-4542-88d9-e13a8ca662a7.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Para uma mesma intensidade de radiação, a que tem o\nmenor poder de penetração em tecidos é a radiação",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "alfa.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "gama.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "raios X.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "elétrons.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "nêutrons.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

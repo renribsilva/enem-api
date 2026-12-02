@@ -1,0 +1,43 @@
+{
+    "title": "Questão 80 - ENEM 2021",
+    "index": 80,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A agropecuária é uma das atividades humanas\nque causam maior impacto sobre o ambiente natural,\nalterando o equilíbrio ecológico e diminuindo a\nbiodiversidade nos biomas. Dos seis biomas encontrados\nem território nacional, o que mais sofre pressão dessa\natividade é o Pampa, que tem 71% da sua área ocupada\ncom estabelecimentos agropecuários.\n\nDisponível em: http://saladeimprensa.ibge.gov.br. Acesso em: 7 nov. 2014.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Um impacto ambiental que vem se processando no Sul do\nBrasil em função dos excessos praticados pela atividade\neconômica descrita é a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "uniformização da cobertura vegetal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "arenização dos solos regionais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "alteração da incidência solar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "eutrofização dos cursos de água.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "ampliação das queimadas controladas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

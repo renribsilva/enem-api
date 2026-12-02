@@ -1,0 +1,45 @@
+{
+    "title": "Questão 2 - ENEM 2025",
+    "index": 2,
+    "year": 2025,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2025-reaplicacao/questions/2-ingles/0f05c223-a0c1-4f1e-8745-2a3783230777.png)\n\nDisponível em: http://wellcometrust.wordpress.com.\n\nAcesso em: 18 jan. 2013 (adaptado).",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/2-ingles/0f05c223-a0c1-4f1e-8745-2a3783230777.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Nesse cartaz, a articulação entre os recursos verbais e os não verbais cumpre o objetivo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "denunciar situações de agressão física.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "listar procedimentos de primeiros socorros.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "solicitar suporte para questões emocionais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "ajudar no atendimento a vítimas de acidentes de trânsito.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "orientar para a identificação de uma intercorrência médica.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

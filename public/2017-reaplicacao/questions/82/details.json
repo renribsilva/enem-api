@@ -1,0 +1,45 @@
+{
+    "title": "Questão 82 - ENEM 2017",
+    "index": 82,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A definição de Aristóteles para enigma é totalmente\ndesligada de qualquer fundo religioso: dizer coisas\nreais associando coisas impossíveis. Visto que, para\nAristóteles, associar coisas impossíveis significa formular\numa contradição, sua definição quer dizer que o enigma\né uma contradição que designa algo real, em vez de não\nindicar nada, como é de regra.\n\n![](https://enem.dev/2017-reaplicacao/questions/82/46b4d4b5-a996-4b67-9edd-791a5318ffc8.png)",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/82/46b4d4b5-a996-4b67-9edd-791a5318ffc8.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Segundo o texto, Aristóteles inovou a forma de pensar\nsobre o enigma, ao argumentar que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "a contradição que caracteriza o enigma é desprovida de relevância filosófica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "os enigmas religiosos são contraditórios porque indicam algo religiosamente real.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "o enigma é uma contradição que diz algo de real e algo de impossível ao mesmo tempo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "as coisas impossíveis são enigmáticas e devem ser explicadas em vista de sua origem religiosa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "a contradição enuncia coisas impossíveis e irreais, porque ela é desligada de seu fundo religioso.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

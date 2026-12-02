@@ -1,0 +1,43 @@
+{
+    "title": "Questão 23 - ENEM 2017",
+    "index": 23,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Chamou-me o bragantino e levou-me pelos\ncorredores e pátios até ao hospício propriamente.\nAí é que percebi que ficava e onde, na seção, na de\nindigentes, aquela em que a imagem do que a Desgraça\npode sobre a vida dos homens é mais formidável.\nO mobiliário, o vestuário das camas, as camas, tudo é de\numa pobreza sem par. Sem fazer monopólio, os loucos\nsão da proveniência mais diversa, originando-se em geral\ndas camadas mais pobres da nossa gente pobre. São de\nimigrantes italianos, portugueses e outros mais exóticos,\nsão os negros roceiros, que teimam em dormir pelos\ndesvãos das janelas sobre uma esteira esmolambada e\numa manta sórdida; são copeiros, cocheiros, moços de\ncavalariça, trabalhadores braçais. No meio disto, muitos\ncom educação, mas que a falta de recursos e proteção\natira naquela geena social.\n\nBARRETO, L. Diário do hospício e O cemitério dos vivos.\nSão Paulo: Cosac Naify, 2010.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "No relato de sua experiência no sanatório onde foi\ninterno, Lima Barreto expõe uma realidade social e\nhumana marcada pela exclusão. Em seu testemunho,\nessa reclusão demarca uma",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "medida necessária de intervenção terapêutica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "forma de punição indireta aos hábitos desregrados.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "compensação para as desgraças dos indivíduos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "oportunidade de ressocialização em um novo ambiente.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "conveniência da invisibilidade a grupos vulneráveis e periféricos.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

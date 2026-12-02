@@ -1,0 +1,49 @@
+{
+    "title": "Questão 153 - ENEM 2021",
+    "index": 153,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um brinquedo muito comum em parques de\ndiversões é o balanço. O assento de um balanço fica a\numa altura de meio metro do chão, quando não está em\nuso. Cada uma das correntes que o sustenta tem medida\ndo comprimento, em metro, indicada por x. A estrutura do\nbalanço é feita com barras de ferro, nas dimensões, em\nmetro, conforme a figura.\n\n![](https://enem.dev/2021-reaplicacao/questions/153/8b0e95f1-62e0-4a8a-8de4-dd14da6c56d4.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/153/8b0e95f1-62e0-4a8a-8de4-dd14da6c56d4.png",
+        "https://enem.dev/2021-reaplicacao/questions/153/85d42185-ad50-4ec4-a087-1e63efb457e1.png",
+        "https://enem.dev/2021-reaplicacao/questions/153/d3c06022-9bac-4e7a-bb4d-a58a006df1ab.png",
+        "https://enem.dev/2021-reaplicacao/questions/153/258c034c-db3f-4b68-9c9c-4025835403af.png",
+        "https://enem.dev/2021-reaplicacao/questions/153/fbb49514-8821-4c77-8f35-42d581b9316a.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Nessas condições, o valor, em metro, de x é igual a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/153/85d42185-ad50-4ec4-a087-1e63efb457e1.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "1,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/153/d3c06022-9bac-4e7a-bb4d-a58a006df1ab.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/153/258c034c-db3f-4b68-9c9c-4025835403af.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/153/fbb49514-8821-4c77-8f35-42d581b9316a.png",
+            "isCorrect": false
+        }
+    ]
+}

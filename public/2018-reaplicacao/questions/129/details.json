@@ -1,0 +1,45 @@
+{
+    "title": "Questão 129 - ENEM 2018",
+    "index": 129,
+    "year": 2018,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A fotossíntese é um processo físico-químico realizado\npor organismos clorofilados. Nos vegetais, é dividido\nem duas fases complementares: uma responsável pela\n\n![](https://enem.dev/2018-reaplicacao/questions/129/b94cdd5c-56f3-4d8b-abce-d8efcfd72a04.png)",
+    "files": [
+        "https://enem.dev/2018-reaplicacao/questions/129/b94cdd5c-56f3-4d8b-abce-d8efcfd72a04.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "síntese de ATP e pela redução do NADP⁺ e a outra pela\nfixação de carbono.\nPara que a etapa produtora de ATP e NADPH ocorra,\nsão essenciais",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "água e oxigênio.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "glicose e oxigênio.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "radiação luminosa e água.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "glicose e radiação luminosa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "oxigênio e dióxido de carbono.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

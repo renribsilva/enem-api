@@ -1,0 +1,45 @@
+{
+    "title": "Questão 131 - ENEM 2021",
+    "index": 131,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Em certas anemias hemolíticas, estão presentes no sangue circulante algumas hemácias esféricas (esferócitos),\nque se rompem mais facilmente que as hemácias normais em soluções hipotônicas. Essa fragilidade é proporcional\nao número de esferócitos presentes. Em um laboratório, foi realizada a determinação da fragilidade osmótica de cinco\namostras distintas. Os resultados obtidos estão representados na tabela, em percentual de hemólise.\n\n![](https://enem.dev/2021-reaplicacao/questions/131/5db56340-804c-46f0-aa39-74380427f03c.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/131/5db56340-804c-46f0-aa39-74380427f03c.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": null,
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "4",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "5",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

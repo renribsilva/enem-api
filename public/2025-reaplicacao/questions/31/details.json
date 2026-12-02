@@ -1,0 +1,45 @@
+{
+    "title": "Questão 31 - ENEM 2025",
+    "index": 31,
+    "year": 2025,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2025-reaplicacao/questions/31/53916319-351a-4bdd-b400-f325c175a647.png)\n\nCACO GALHARDO. Disponível em: https://cartum.folha.uol.com.br. Acesso em: 6 jan. 2024.",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/31/53916319-351a-4bdd-b400-f325c175a647.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Um dos impactos sociais das tecnologias de comunicação e informação, presente nesse texto, diz respeito à",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "dificuldade do ser humano para sobreviver no mundo tecnológico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "necessidade de momentos de distanciamento da tecnologia.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "impossibilidade da associação entre tecnologia e descanso.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "ineficácia da meditação por meio de sites e aplicativos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "dependência do uso de tecnologias no cotidiano.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

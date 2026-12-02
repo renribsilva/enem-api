@@ -1,0 +1,43 @@
+{
+    "title": "Questão 23 - ENEM 2021",
+    "index": 23,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Descobrimento\nAbancado à escrivaninha em São Paulo\nNa minha casa da rua Lopes Chaves\nDe supetão senti um friúme por dentro.\nFiquei trêmulo, muito comovido\nCom o livro palerma olhando pra mim.\nNão vê que me lembrei lá no norte, meu Deus!\n[Muito longe de mim,\nNa escuridão ativa da noite que caiu,\nUm homem pálido, magro de cabelo escorrendo\n[nos olhos,\nDepois de fazer uma pele com a borracha do dia,\nFaz pouco se deitou, está dormindo.\nEsse homem é brasileiro que nem eu...\n\nANDRADE, M. Poesias completas. Belo Horizonte: Villa Rica, 1993.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O poema modernista de Mário de Andrade revisita o tema\ndo nacionalismo de forma irônica ao",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "referendar estereótipos étnicos e sociais ligados ao brasileiro nortista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "idealizar a vida bucólica do norte do país como alternativa de brasilidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "problematizar a relação entre distância geográfica e construção da nacionalidade.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "questionar a participação da cultura autóctone na formação da identidade nacional.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "propalar uma inquietação desfavorável quanto à aceitação das diferenças socioculturais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 9 - ENEM 2021",
+    "index": 9,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "As ruas de calçamento irregular feito com pedras pé\nde moleque e o casario colonial do centro histórico de\nParaty, município ao sul do estado do Rio de Janeiro,\nforam palco de uma polêmica encerrada há pouco mais\nde dez anos: o nome da cidade deveria ser escrito com\n“y” ou com “i”?\n\nTudo começou após mudanças nas regras\nortográficas da língua portuguesa no Brasil terem\ndeterminado a substituição do “y” por “i” em palavras\ncomo “Paraty”, que então passou a figurar nos\nmapas como “Parati”. Revoltados com a alteração, os\nparatienses se mobilizaram para que o “y” retornasse\nao seu devido lugar na grafia do nome da cidade, o\nque só ocorreu depois da aprovação de uma lei pela\nCâmara de Vereadores, em 2007.\n\nNo caso de “Paraty”, uma das argumentações em\nfavor do uso do “y” teve por base a origem indígena da\npalavra. “Foi percebido que existem várias tonalidades\npara a pronúncia do ‘i’ para os indígenas. E cada uma\ndelas tem um significado diferente. O ‘y’ é mais próximo\nà pronúncia que eles usavam para significar algo no\nterritório. É como se fosse ‘Paratii’, que significa água\nque corre. Aí o linguista achou por bem utilizar o ‘y’ para\nrepresentar essa pronúncia, o ‘i’ longo, o ‘i’ dobrado”,\nesclarece uma técnica da coordenação de cartografia\ndo IBGE.\n\nBENEDICTO, M.; LOSCHI, M. Nomes geográficos. Retratos: a revista do IBGE, fev. 2019.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A resolução da polêmica, com a permanência da\ngrafia da palavra “Paraty”, revela que a normatização\nda língua portuguesa foi desconsiderada por",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "conveniência político-partidária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "motivação de natureza estética e lúdica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "força da tradição e do sentimento de pertença.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "convenção ortográfica de alcance geral.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "necessidade de sistematização dos usos da língua.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

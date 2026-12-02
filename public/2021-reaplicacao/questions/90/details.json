@@ -1,0 +1,43 @@
+{
+    "title": "Questão 90 - ENEM 2021",
+    "index": 90,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "TEXTO I\n\nNunca se soube tanto da vida e aparência dos outros,\ngraças à postagem e ao compartilhamento de imagens.\nUma comissão parlamentar britânica constatou que\nmeninas de até cinco anos de idade já se preocupam com\npeso e aparência. Outro sintoma do problema, segundo\num relatório da comissão, foi o aumento das taxas de\ncirurgia plástica no país, de cerca de 20% desde 2008.\n\nROXBY, P. Disponível em: www.bbc.com. Acesso em: 9 dez. 2018.\n\nTEXTO II\n\nToda a vida das sociedades nas quais reinam as\ncondições modernas de produção se anuncia como uma\nimensa acumulação de espetáculos. Tudo o que era\ndiretamente vivido se esvai na fumaça da representação.\n\nDEBORD, G. A sociedade do espetáculo. Rio de Janeiro: Contraponto, 2017.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Os textos apontam a centralidade da circulação imagética\nna sociedade contemporânea, uma vez que realçam a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "fragilização de vínculos afetivos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "fetichização da experiência vivida.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "monopolização do mercado estético.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "diferenciação dos modelos corporais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "personalização das dimensões íntimas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

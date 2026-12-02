@@ -1,0 +1,45 @@
+{
+    "title": "Questão 146 - ENEM 2025",
+    "index": 146,
+    "year": 2025,
+    "language": null,
+    "discipline": "matematica",
+    "context": "A prefeitura de uma cidade lançou um edital convidando empresas para um processo de licitação, para execução de serviços\nrelacionados a obras em uma rodovia. Cinco empresas se inscreveram para participar do pregão. Elas devem dar lances em três\nmodalidades: maquinário, recursos humanos e manta asfáltica. As regras a serem seguidas no dia do pregão são:\n\n• lances apresentados são conhecidos por todos e não podem ser alterados até o fim do pregão;\n• para a prestação de serviço em cada modalidade, os lances devem ser de valores múltiplos de R$ 500,00;\n• para cada modalidade haverá um período de 10 minutos para as empresas fazerem seus lances.\nA empresa cuja soma dos valores dos lances for menor que a das outras participantes será a vencedora. Em caso de empate,\nvence a licitação a empresa que tiver oferecido o lance de menor valor na modalidade “maquinário”. Se os lances das empresas\nempatadas forem iguais nessa modalidade, elas compartilharão os serviços.\n\nNo dia do pregão, o dono da Empresa 2 organizou um quadro para registrar os valores dos lances. Em determinado momento,\nfaltava apenas seu lance para manta asfáltica.\n\n![](https://enem.dev/2025-reaplicacao/questions/146/303f97cf-3728-4c8c-b89f-75e9c62353d3.png)\n\nEle pretende que seu lance seja do maior valor possível, mas que permita que sua empresa seja a única vencedora nesse\nprocesso licitatório.",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/146/303f97cf-3728-4c8c-b89f-75e9c62353d3.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O valor do lance a ser feito pelo dono da Empresa 2 deverá ser, em real, de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "4 500,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "6 500,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "9 000,00.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "9 500,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "10 500,00.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 145 - ENEM 2021",
+    "index": 145,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um casal decidiu aplicar em um fundo de investimentos\nque tem uma taxa de rendimento de 0,8% ao mês, num\nregime de capitalização composta.\n\nO valor final F a ser resgatado, depois de n meses, a\numa taxa de rendimento mensal x, é dado pela expressão\nalgébrica F = C (1 + x)ⁿ, em que C representa o capital\ninicial aplicado.\n\nO casal planeja manter a aplicação pelo tempo\nnecessário para que o capital inicial de R$ 100 000,00\nduplique, sem outros depósitos ou retiradas.\n\nFazendo uso da tabela, o casal pode determinar esse\nnúmero de meses.\n\n![](https://enem.dev/2021-reaplicacao/questions/145/f81645a9-867e-4f82-9ed6-7b8286e8a742.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/145/f81645a9-867e-4f82-9ed6-7b8286e8a742.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Para atender ao seu planejamento, o número de meses\ndeterminado pelo casal é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "156.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "125.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "100.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "10.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "1,5.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

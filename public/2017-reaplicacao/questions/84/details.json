@@ -1,0 +1,43 @@
+{
+    "title": "Questão 84 - ENEM 2017",
+    "index": 84,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A conclusão tardia e perversa para o meio ambiente\né o verdadeiro desastre ecológico e econômico\nocasionado pelo plantio de café em terrenos declivosos.\nE o mais grave é que tal lavoura continua a ser praticada\nem moldes não muito diferentes daqueles que arrasaram\nflorestas, solos e águas no século XIX.\n\nSOFIATTI, A. Destruição e proteção da Mata Atlântica no Rio de Janeiro: ensaio bibliográfico",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "acerca da eco-história. História, Ciências, Saúde, n. 2, jul.-out. 1997.",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "atividade agrícola mencionada no texto provocou",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "utilizava o solo do tipo terra roxa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "necessitava de recursos hídricos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "estimulava investimentos estrangeiros.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "empregava mão de obra desqualificada.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

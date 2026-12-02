@@ -1,0 +1,43 @@
+{
+    "title": "Questão 151 - ENEM 2021",
+    "index": 151,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Um professor tem uma despesa mensal de 10% do seu salário com transporte e 30% com alimentação.\nNo próximo mês, os valores desses gastos sofrerão aumentos de 10% e 20%, respectivamente, mas o seu salário\nnão terá reajuste. Com esses aumentos, suas despesas com transporte e alimentação aumentarão em R$ 252,00.\nO salário mensal desse professor é de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "R$ 840,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "R$ 1 680,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "R$ 2 100,00.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "R$ 3 600,00.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "R$ 5 200,00.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 6 - ENEM 2021",
+    "index": 6,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "O impacto das tecnologias de informação na\ngeração do artigo científico: tópicos para estudo\nO interesse pela comunicação científica e pela\nprodução da literatura científica foi intenso nas décadas\nde 1960 e 1970 e produziu estudos hoje considerados\nclássicos, mas diminuiu gradualmente de meados de\n1970 em diante. Agora, no entanto, há um fato novo,\nque traz de volta o tópico à discussão e consideração.\nO estágio atual da tecnologia da comunicação permite,\ncom o auxílio do computador pessoal, contatos muito\nabrangentes, rápidos e eficientes, entre pessoas\nlocalizadas em qualquer lugar, desde que tenham\nacesso a redes de comunicação. O desenvolvimento\nnessa área tem sido muito grande e continua em passo\nmuito acelerado. A internet está se tornando presente e\nacessível em toda parte, especialmente aos professores\ne pesquisadores nas universidades, permitindo, além da\nconversa reservada entre duas ou mais pessoas, acesso\na uma gama imensa de informações e serviços. O impacto\npotencial das novas formas de comunicação para o\nperiódico científico e para as bibliotecas universitárias e\nde pesquisa é enorme. Não é só a comunicação informal\nque é afetada. A edição de trabalhos, acabados ou não, e\na sua distribuição, mediante as várias possibilidades que o\nmeio eletrônico oferece, são tão fáceis que podem tornar\ncada usuário um editor e distribuidor. As iniciativas nessa\nárea, documentadas na literatura, incluem a presença de\neditoras comerciais, universidades e indivíduos. Quer dizer:\no fluxo da informação científica está sendo alterado.\n\nMUELLER, S. P. M. Disponível em: http://revista.ibict.br. Acesso em: 18 abr. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "De acordo com o texto, o uso das tecnologias de\ninformação e comunicação no ambiente acadêmico está",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "promovendo mudanças significativas no desenvolvimento da sociedade, com novas estratégias de construção do conhecimento.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "proporcionando a troca de informações entre os centros de pesquisa, com redução de custos para as bibliotecas e universidades.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "acelerando as formas de publicação dos trabalhos científicos, com impactos negativos para as editoras e bibliotecas universitárias.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "incentivando o desenvolvimento de pesquisas com a utilização de computadores, com resultados consagrados na literatura científica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "gerando a publicação de trabalhos inacabados, com a divulgação de pesquisas sem comprovação e avaliação de professores e pesquisadores.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

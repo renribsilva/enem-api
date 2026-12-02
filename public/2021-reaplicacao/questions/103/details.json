@@ -1,0 +1,48 @@
+{
+    "title": "Questão 103 - ENEM 2021",
+    "index": 103,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A densidade é uma propriedade que relaciona massa\ne volume de um material. Um estudante iniciou um\nprocedimento de determinação da densidade de uma\namostra sólida desconhecida. Primeiro ele determinou a\nmassa da amostra, obtendo 27,8 g. Em seguida, utilizou\numa proveta, graduada em mililitro, com água para\ndeterminar o volume da amostra, conforme esquematizado\nna figura. Considere a densidade da água igual a 1 g/mL.\n\n![](https://enem.dev/2021-reaplicacao/questions/103/8a541ca7-0557-480a-976d-40e0c73fc9ab.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/103/8611c674-1ca9-4049-b956-1e4182f3b00b.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/103/5ee20148-a9c6-4262-8e5c-e751efbf50c6.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/103/d66664a2-7e73-40b0-b013-dfa569c21900.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/103/8a541ca7-0557-480a-976d-40e0c73fc9ab.png",
+        "https://enem.dev/2021-reaplicacao/questions/103/8611c674-1ca9-4049-b956-1e4182f3b00b.png",
+        "https://enem.dev/2021-reaplicacao/questions/103/5ee20148-a9c6-4262-8e5c-e751efbf50c6.png",
+        "https://enem.dev/2021-reaplicacao/questions/103/d66664a2-7e73-40b0-b013-dfa569c21900.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Proveta com água Proveta com água e amostra\nA densidade da amostra obtida, em g/mL, é mais\npróxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "0,36.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "0,56.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "0,62.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "0,79.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "2,78.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

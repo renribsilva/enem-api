@@ -1,0 +1,43 @@
+{
+    "title": "Questão 127 - ENEM 2021",
+    "index": 127,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Para gerar energia elétrica em uma hidrelétrica é\nnecessário integrar a vazão do rio, a quantidade de\nágua disponível em determinado período de tempo e\nos desníveis do relevo, sejam eles naturais, como as\nquedas-d’água, ou criados artificialmente. Existem dois\ntipos de unidades de geração de energia: acumulação e\nfio-d’água. As unidades de acumulação são localizadas\nem locais com altas quedas-d’água e, dado o seu grande\nporte, permitem o acúmulo de grande quantidade de\nágua. As unidades a fio-d’água geram energia com o\nfluxo de água do rio, ou seja, pela vazão com mínimo ou\nnenhum acúmulo do recurso hídrico.\n\nEm uma região existem rios com potencial para\ngeração de energia. No intuito de construir uma unidade\nde fio-d’água, deve-se comparar as características\ndesses rios.\n\nAtlas de energia elétrica do Brasil. Disponível em: www.fisica.net.\nAcesso em: 4 dez. 2018 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A principal grandeza física desses rios que deve ser\nobservada é o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "velocidade de correnteza maior.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "deslocamento vertical do relevo maior.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "área de secção transversal do leito menor.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "volume de água por unidade de tempo menor.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "quantidade de massa de água por unidade de tempo menor.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

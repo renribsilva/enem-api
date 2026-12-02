@@ -1,0 +1,45 @@
+{
+    "title": "Questão 171 - ENEM 2018",
+    "index": 171,
+    "year": 2018,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma pessoa possui um terreno em forma de um",
+    "files": [
+        "https://enem.dev/2018-reaplicacao/questions/171/c0668429-9eac-4eb2-90cb-4811bb36233e.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "B C",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2018-reaplicacao/questions/171/c0668429-9eac-4eb2-90cb-4811bb36233e.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "700.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "816.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "1 132.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "1 632.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

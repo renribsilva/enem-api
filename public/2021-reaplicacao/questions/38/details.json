@@ -1,0 +1,43 @@
+{
+    "title": "Questão 38 - ENEM 2021",
+    "index": 38,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "A invenção de Hugo Cabret\nO livro conta a jornada de Hugo Cabret, um menino\nórfão que mora em uma estação de trem parisiense, nos\nanos 1930. Seu trabalho é a manutenção do relógio da\nestação, porém a tarefa que lhe tem uma importância\nmaior é completar a construção de um autômato —\nespécie de robô — deixado a ele pelo pai. Junto de sua\nmais nova amiga, Isabelle, sobrinha do amargo mercador\nde brinquedos, Hugo embarca em uma enorme aventura\nem busca de respostas para suas inúmeras perguntas.\n\nO que chama atenção antes mesmo do início da\nleitura é o visual do livro. Muito bonito, colorido e simbólico.\nBrian, além de escrever, ilustrou toda a sua obra. E são\nessas mesmas ilustrações que constroem o grande\nclímax ao redor da leitura. O autor simula a experiência\ndo cinema em suas páginas, colocando, por exemplo,\npáginas pretas no início, representando a escuridão das\nsalas de cinema. Os desenhos, que estão presentes\nna maioria das páginas, não são apenas ilustrações.\nSão parte complementar da história, pois substituem as\npalavras em vários trechos.\n\nLeitura rápida, experimental e muito interessante —\nainda mais se você é amante da história do cinema.\n\nDisponível em: www.cantodosclassicos.com. Acesso em: 1 dez. 2017 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Nesse texto, os elementos constitutivos do gênero são\nutilizados para atender à função social de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "explicar para o leitor os acontecimentos da narrativa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "informar o leitor sobre o conteúdo do livro de modo impessoal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "convencer o leitor sobre a tese defendida ao longo da descrição da obra.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "oferecer ao leitor uma avaliação do livro por meio de uma síntese crítica.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "divulgar para o leitor aobra cuja temática interessa a um grande público.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

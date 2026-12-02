@@ -1,0 +1,43 @@
+{
+    "title": "Questão 99 - ENEM 2021",
+    "index": 99,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "No dia 14 de julho de 2015, a sonda espacial norte-\n-americana New Horizons atingiu o ponto mais próximo\nque qualquer artefato humano esteve do planeta-anão\nPlutão. Neste instante a distância da sonda à Terra\nera de aproximadamente 5 bilhões de quilômetros.\nAs primeiras imagens de Plutão não chegaram à Terra\ninstantaneamente quando enviadas através de um sinal\nde rádio, pois a velocidade da luz é de 3 × 10⁸ m/s.\n\nNOGUEIRA, S. Uma jornada até Plutão. Pesquisa Fapesp, n. 234, ago. 2015. Disponível em:\n\nhttps://revistapesquisa.fapesp.br. Acesso em: 2 jul. 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "No momento da máxima aproximação de Plutão, o\nvalor mais próximo do tempo decorrido entre o envio de\numa imagem pela antena transmissora da sonda e sua\nrecepção por uma antena receptora na Terra é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "4,6 × 10³ s.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "9,3 × 10³ s.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "1,6 × 10¹ s.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "1,7 × 10⁴ s.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "3,4 × 10⁴ s.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

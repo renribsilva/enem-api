@@ -1,0 +1,45 @@
+{
+    "title": "Questão 49 - ENEM 2021",
+    "index": 49,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": null,
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/49/a38ad140-6654-4eb0-8c4e-1c2fd45bafeb.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Cargos nas áreas de educação, saúde, arte,\nmídia, gestão, negócios e finanças são os que têm\nmaior probabilidade de sobreviver aos avanços da\ntecnologia, aponta estudo da Universidade de Oxford.",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "crescente informatização, porém, continuará a",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Capacidade inventiva.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Estabilidade funcional.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Atividade qualificada.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/49/a38ad140-6654-4eb0-8c4e-1c2fd45bafeb.png",
+            "isCorrect": false
+        }
+    ]
+}

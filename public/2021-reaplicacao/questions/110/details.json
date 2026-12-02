@@ -1,0 +1,45 @@
+{
+    "title": "Questão 110 - ENEM 2021",
+    "index": 110,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Em uma aula de métodos físicos de controle do\ncrescimento dos microrganismos, foi realizada uma\nexperiência para testar a ação do calor sobre duas espécies\nbacterianas: Escherichia coli (Ensaio A) e Bacillus subtilis\n(Ensaio B). Nesses ensaios, foram adicionadas duas gotas\nde cultura pura de cada uma das espécies em tubos de\nensaio contendo meio nutritivo previamente esterilizado.\nPosteriormente, os tubos foram submetidos aos seguintes\ntratamentos:\n\nTubo 1: Tubo controle, sem tratamento.\nTubo 2: Fervura em banho-maria por 5 minutos.\nTubo 3: Fervura em banho-maria por 20 minutos.\nTubo 4: Autoclavação (processo de esterilização por\ncalor úmido).\nApós 48 horas de incubação, foi realizada a leitura\ndos ensaios, obtendo-se os seguintes resultados de\n\n![](https://enem.dev/2021-reaplicacao/questions/110/3bf76f21-9c29-45e4-ae9f-395cb20fe7ff.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/110/3bf76f21-9c29-45e4-ae9f-395cb20fe7ff.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A experiência para testar a ação do calor sobre as duas\nespécies bacterianas demonstrou que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "ambos os microrganismos são resistentes à",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "autoclavação. ambas as espécies têm resistência à fervura por",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "5 minutos. a bactéria E. subtilis é sensível à fervura em",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "banho-maria. a bactéria E. coli é mais resistente ao calor do que",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "B. subtilis. os dois microrganismos são eliminados pela fervura por 20 minutos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 11 - ENEM 2021",
+    "index": 11,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "A caolha\nA caolha era uma mulher magra, alta, macilenta, peito\nfundo, busto arqueado, braços compridos, delgados,\nlargos nos cotovelos, grossos nos pulsos; mãos grandes,\nossudas, estragadas pelo reumatismo e pelo trabalho;\nunhas grossas, chatas e cinzentas, cabelo crespo, de\numa cor indecisa entre o branco sujo e o louro grisalho,\ndesse cabelo cujo contato parece dever ser áspero e\nespinhento; boca descaída, numa expressão de desprezo,\npescoço longo, engelhado, como o pescoço dos urubus;\ndentes falhos e cariados. O seu aspecto infundia terror às\ncrianças e repulsão aos adultos; não tanto pela sua altura\ne extraordinária magreza, mas porque a desgraçada tinha\num defeito horrível: haviam-lhe extraído o olho esquerdo;\na pálpebra descera mirrada, deixando, contudo, junto\nao lacrimal, uma fístula continuamente porejante.\nEra essa pinta amarela sobre o fundo denegrido da\nolheira, era essa destilação incessante de pus que a\ntornava repulsiva aos olhos de toda a gente.\n\nALMEIDA, J. L. In: COSTA, F. M. (org.). Os melhores contos brasileiros de todos os tempos.\n\nRio de Janeiro: Nova Fronteira, 2009.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Que procedimento composicional o narrador utiliza para\ncaracterizar a aparência da personagem?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "A descrição marcada por adjetivações depreciativas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "A alternância dos tempos e modos verbais da narrativa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "A adoção de um ponto de vista centrado no medo das crianças.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "A objetividade da correlação entre imperfeições físicas e morais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "A especificação da deformidade responsável pela feição assustadora.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

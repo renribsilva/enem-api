@@ -1,0 +1,43 @@
+{
+    "title": "Questão 21 - ENEM 2021",
+    "index": 21,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "A prática de jogos, esportes, lutas, danças e\nginásticas é considerada, no senso comum, como\nsinônimo de saúde. Essa relação direta de causa e\nefeito linear e incondicional é explorada e estimulada\npela indústria cultural, do lazer e da saúde ao reforçar\nconceitos e cultivar valores, no mínimo contestáveis, de\ndieta, de forma física e de modelos de corpos ideais.\n\nBRASIL. Parâmetros Curriculares Nacionais. Brasília: MEC, 1998.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O texto demonstra uma compreensão de saúde baseada na",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "realização de exercícios físicos para uma boa forma.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "complexidade dos diversos fatores para sua",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "manutenção. prática de ginástica como sinônimo de sucesso e",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "bem-estar. superação de limites no esporte como forma de",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "satisfação e prazer. alimentação balanceada para o alcance de padrão corporal hegemônico.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

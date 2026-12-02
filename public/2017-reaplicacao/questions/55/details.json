@@ -1,0 +1,43 @@
+{
+    "title": "Questão 55 - ENEM 2017",
+    "index": 55,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O rapaz que pretende se casar não nasceu com esse\nimperativo. Ele foi insuflado pela sociedade, reforçado\npelas incontáveis pressões de histórias de família,\neducação, moral, religião, dos meios de comunicação e\nda publicidade. Em outras palavras, o casamento não é\num instinto, e sim uma instituição.\n\nBERGER, P. Perspectivas sociológicas: uma visão humanística.\nPetrópolis: Vozes, 1986 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O casamento, conforme é tratado no texto, possui como\ncaracterística o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "consolidação da igualdade sexual.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ordenamento das relações sociais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "conservação dos direitos naturais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "superação das tradições culturais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "questionamento dos valores cristãos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

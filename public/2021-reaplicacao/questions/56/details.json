@@ -1,0 +1,43 @@
+{
+    "title": "Questão 56 - ENEM 2021",
+    "index": 56,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A enorme fenda que pode separar o Chifre da África do resto do continente\nEm 18 de março, algo estranho aconteceu: a terra começou a se abrir. “Minha mulher começou a gritar para os vizinhos,\npedindo ajuda para tirar nossos pertences de casa”, contou Eliud Njoroge. Desde então, a fenda no piso de cimento de sua\ncasa não parou de crescer, fazendo com que a família de Njoroge e muitas outras fossem evacuadas.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O fenômeno apresentado no texto ocorre devido ao(à)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "movimento de placa tectônica.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "alteração de fatores climáticos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "desmatamento de vegetação nativa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "intemperismo da estrutura pedológica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "assoreamento de mananciais hídricos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

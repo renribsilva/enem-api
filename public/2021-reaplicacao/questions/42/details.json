@@ -1,0 +1,45 @@
+{
+    "title": "Questão 42 - ENEM 2021",
+    "index": 42,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\n![](https://enem.dev/2021-reaplicacao/questions/42/2dd030dc-9017-41e0-b58c-44e7a0ad17fe.png)\n\n* Recomenda-se: antes de utilizar o cinto de segurança, observe o peso e a\naltura da criança, pois o cinto de segurança do veículo é projetado para um\nadulto com altura mínima de 1,45 cm e peso mínimo de 36 kg.\nObserve as orientações do fabricante e use cadeiras certificadas pelo Inmetro.\nDisponível em: www.educacaotransito.pr.gov.br. Acesso em: 20 dez. 2012.\n\nTEXTO II\n\nQuem pensa na frente anda com segurança no\nbanco de trás\nAs consequências de uma colisão no trânsito podem\nser minimizadas com o simples ato de SEMPRE utilizar\no cinto de segurança, INCLUSIVE NOS PASSAGEIROS\nDO BANCO DE TRÁS.\n\nA utilização do cinto e dos assentos infantis no banco\ntraseiro é uma determinação prevista em lei e sujeita à\nmulta, mas a maior razão de seu uso é em RESPEITO\nÀ VIDA.\n\nDisponível em: http://portfolio-rocha.blogspot.com.br. Acesso em: 20 dez. 2012 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/42/2dd030dc-9017-41e0-b58c-44e7a0ad17fe.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A segurança no trânsito tem sido tema de diversas\ncampanhas. Da comparação entre os textos,\ndepreende-se que ambos",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "advertem sobre a importância do uso adequado dos",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "artigos de segurança no trânsito. criticam o fato de os cintos de segurança serem",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "projetados apenas para adultos. apresentam exemplos de consequências da falta de",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "uso do cinto de segurança. chamam a atenção para as sanções impostas aos",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "motoristas infratores. sugerem aos pais atitudes a serem tomadas na condução de veículos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

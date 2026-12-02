@@ -1,0 +1,43 @@
+{
+    "title": "Questão 18 - ENEM 2017",
+    "index": 18,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "O último refúgio da língua geral no Brasil\n\nNo coração da Floresta Amazônica é falada uma\nlíngua que participou intensamente da história da maior\nregião do Brasil. Trata-se da língua geral, também\nconhecida como nheengatu ou tupi moderno. A língua\ngeral foi ali mais falada que o próprio português, inclusive\npor não índios, até o ano de 1877. Alguns fatores\ncontribuíram para o desaparecimento dessa língua de\ngrande parte da Amazônia, como perseguições oficiais\nno século XVIII e a chegada maciça de falantes de\nportuguês durante o ciclo da borracha, no século XIX.\nLíngua-testemunho de um passado em que a Amazônia\nbrasileira alargava seus territórios, a língua geral hoje é\nfalada por mais de 6 mil pessoas, num território que se\nestende pelo Brasil, Venezuela e Colômbia. Em 2002, o\nmunicípio de São Gabriel da Cachoeira ficou conhecido\npor ter oficializado as três línguas indígenas mais usadas\nali: o nheengatu, o baníua e o tucano. Foi a primeira\nvez que outras línguas, além do português, ascendiam\nà condição de línguas oficiais no Brasil. Embora a\noficialização dessas línguas não tenha obtido todos os\nresultados esperados, redundou no ensino de nheengatu\nnas escolas municipais daquele município e em muitas\nescolas estaduais nele situadas. É fundamental que essa\nlíngua de tradição eminentemente oral tenha agora sua\ngramática estudada e que textos de diversas naturezas\nsejam escritos, justamente para enfrentar os novos\ntempos que chegaram.\n\nNAVARRO, E. Estudos Avançados, n. 26, 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O esforço de preservação do nheengatu, uma\nlíngua que sofre com o risco de extinção, significa o\nreconhecimento de que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "as línguas de origem indígena têm seus próprios mecanismos de autoconservação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "a construção da cultura amazônica, ao longo dos anos, constituiu-se, em parte, pela expressão em línguas de origem indígena.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "as ações políticas e pedagógicas implementadas até o momento são suficientes para a preservação da língua geral amazônica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "a diversidade do patrimônio cultural brasileiro, historicamente, tem se construído com base na unidade da língua portuguesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "o Brasil precisa se diferenciar de países vizinhos, como Venezuela e Colômbia, por meio de um idioma comum na Amazônia brasileira.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

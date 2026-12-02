@@ -1,0 +1,45 @@
+{
+    "title": "Questão 146 - ENEM 2021",
+    "index": 146,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma confeiteira pretende divulgar em um sítio\nda internet os doces que produz, mas só fará isso\nse acreditar que o número de acessos por semana\ncompensará seu gasto com a divulgação. Por isso, pediu\nque lhe enviassem dados sobre o número de acessos ao\nsítio nas últimas 5 semanas e recebeu o gráfico a seguir.\n\n![](https://enem.dev/2021-reaplicacao/questions/146/3f917870-b636-43d1-ad2f-3ea0a33ed03d.png)\n\nA confeiteira acredita que, se o número de acessos\nmantiver o mesmo crescimento semanal para as próximas\n5 semanas, ao final desse período valerá a pena investir\nna divulgação.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/146/3f917870-b636-43d1-ad2f-3ea0a33ed03d.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O número de acessos que a confeiteira acredita ser\nsuficiente para que a divulgação no sítio valha a pena é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "162.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "170.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "172.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "312.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "320.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 51 - ENEM 2017",
+    "index": 51,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Composição da população residente total, por sexo e grupos de idade\nBrasil - 1991/2010\n\n(idade)\n\n1991",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A evolução na estrutura etária apresentada influenciou o Estado a formular ações para",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "garantir a igualdade de gênero.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "priorizar a construção de escolas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "reestruturar o sistema previdenciário.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "investir no controle da natalidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "fiscalizar a entrada de imigrantes.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

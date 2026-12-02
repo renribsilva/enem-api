@@ -1,0 +1,45 @@
+{
+    "title": "Questão 169 - ENEM 2021",
+    "index": 169,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um fabricante produz cinco tipos de enfeites de\nNatal. Para saber o lucro líquido correspondente a cada\ntipo de enfeite, criou um quadro com os valores de custo\n(matéria-prima e mão de obra) e de venda por unidade,\nem real, além da quantidade vendida para cada tipo de\n\n![](https://enem.dev/2021-reaplicacao/questions/169/41ffeb3e-7069-421a-9d50-cbabfc2dee5a.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/169/41ffeb3e-7069-421a-9d50-cbabfc2dee5a.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Qual tipo de enfeite de Natal gera maior lucro líquido para\no fabricante?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "II",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "III",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "IV",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "V",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 5 - ENEM 2020",
+    "index": 5,
+    "year": 2020,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/5-espanhol/e7bba140-6e33-4f14-bdd5-37bfbf437bdf.png)\n\nDisponível em: www.ucc.edu.ar. Acesso em: 4 dez. 2017.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/5-espanhol/e7bba140-6e33-4f14-bdd5-37bfbf437bdf.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Considerando os elementos verbais e não verbais expressos no cartaz, o objetivo do anúncio é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "promover o encontro literário entre pessoas com deficiência visual.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "divulgar o empréstimo de livros para alunos com dificuldades de acessibilidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "reivindicar a digitalização do acervo das bibliotecas públicas para leitores cegos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "oferecer a oportunidade de apoio a um projeto para leitores com necessidades especiais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "estimular a arrecadação de livros apropriados para os estudantes com dificuldade de leitura.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

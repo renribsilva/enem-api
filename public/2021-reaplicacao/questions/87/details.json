@@ -1,0 +1,43 @@
+{
+    "title": "Questão 87 - ENEM 2021",
+    "index": 87,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A maior parte dos primeiros filósofos considerava\ncomo os únicos princípios de todas as coisas os que são\nda natureza da matéria. Aquilo de que todos os seres\nsão constituídos, e de que primeiro são gerados e em\nque por fim se dissolvem. Pois deve haver uma natureza\nqualquer, ou mais do que uma, donde as outras coisas se\nengendram, mas continuando ela a mesma.\n\nARISTÓTELES. Metafísica. São Paulo: Abril Cultural, 1973.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O texto aristotélico, ao recorrer à cosmogonia dos pré-\n-socráticos, salienta a preocupação desses filósofos com a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "mutação ontológica dos entes.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "alteração estética das condutas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "transformação progressiva da ascese.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "sistematização crítica do conhecimento.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "modificação imediata da espiritualidade.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

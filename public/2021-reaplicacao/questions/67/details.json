@@ -1,0 +1,43 @@
+{
+    "title": "Questão 67 - ENEM 2021",
+    "index": 67,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A produção de um ou dois cultivos de exportação\ntransformou-se em regra em 1935: cacau na Costa do\nOuro, amendoim no Senegal e em Gâmbia, algodão\nno Sudão, café e algodão em Uganda, café e sisal na\nTanzânia etc. O trabalho forçado e o abandono da\nprodução alimentar provocaram muita desnutrição,\ngraves surtos de fome e epidemias, em certas partes da\nÁfrica, no início da Era Colonial.\n\nBOAHEN, A. A. O legado do Colonialismo. Correio da Unesco, n. 7, jul. 1984 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Nos termos apresentados no texto, o Neocolonialismo\neuropeu deixou o seguinte legado para as áreas ocupadas:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Desconcentração da estrutura fundiária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Expropriação de direitos humanitários.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Autossuficiência do mercado interno.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Valorização de técnicas ancestrais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Autonomia do setor financeiro.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

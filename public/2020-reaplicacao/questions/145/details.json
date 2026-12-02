@@ -1,0 +1,45 @@
+{
+    "title": "Questão 145 - ENEM 2020",
+    "index": 145,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um dos conceitos mais utilizados nos estudos\nsobre a dinâmica de populações é o de densidade\ndemográfica. Esta grandeza, para um local, é a razão\nentre o seu número de habitantes e a medida da área\ndo seu território. Quanto maior essa razão, expressa\nem habitante por quilometro quadrado, se diz que mais\ndensamente povoado é o local.\n\nQuerendo fazer uma visita de estudos ao local\nmais densamente povoado, entre um grupo de cinco\nescolhidos, um geógrafo coletou as informações sobre\npopulação e área territorial dos locais de seu interesse,\nobtendo os dados apresentados no quadro, referentes ao\nano de 2014.\n\n![](https://enem.dev/2020-reaplicacao/questions/145/497fd39d-c77a-407e-879f-12c6cd68f084.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/145/497fd39d-c77a-407e-879f-12c6cd68f084.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Para cumprir seu objetivo de visita, qual dos locais\napresentados deverá ser o escolhido pelo geógrafo?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Malta.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "Brasil.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "México.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Namíbia.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Ilha Norfolk.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

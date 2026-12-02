@@ -1,0 +1,43 @@
+{
+    "title": "Questão 7 - ENEM 2021",
+    "index": 7,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Google, Apple, Facebook, Amazon, Microsoft.\nEsse conjunto de grupos empresariais — ocasionalmente\ndesignado como Gafam, Big Tech ou Big Five — é\nconhecido por sua hegemonia na indústria de tecnologia\ndigital. Nós utilizamos seus sistemas operacionais,\nfazemos compras e buscas por meio de suas plataformas,\nmantemos contas em suas redes sociais e conhecemos\nos nomes e rostos de seus fundadores. Isso ocorre, muitas\nvezes, sem que sequer tenhamos consciência: quando\nmandamos áudios por WhatsApp ou vemos stories no\nInstagram, não é óbvio que esses serviços pertençam\nà Facebook Inc. Similarmente, o usuário padrão ignora\nque o sistema Android é desenvolvido pela Google e que\nela pertence à Alphabet Inc., conglomerado que também\né proprietário do YouTube. Os problemas associados\na essa concentração de poder econômico, político e\ncultural têm sido um foco cada vez maior de atenção\npública. Muito se fala sobre como filtros-bolha, bots e\ndesinformação fragilizam a democracia, e manchetes\nsobre violações da privacidade e da liberdade de\nexpressão dos usuários pelas empresas se tornaram\ncomuns nesta década.\n\nDisponível em: https://irisbh.com.br. Acesso em: 29 maio 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Esse texto problematiza os resultados do\ndesenvolvimento tecnológico da sociedade\ncontemporânea, denunciando o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "controle das informações que os usuários fornecem no ambiente virtual.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "disponibilização irrestrita de ferramentas digitais para os usuários da web.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "abuso no domínio do mercado tecnológico por um grupo pequeno de empresas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "desenvolvimento de tecnologias que visam expor os dados dos usuários nas redes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desinformação em relação à identidade daqueles que comandam os grupos empresariais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

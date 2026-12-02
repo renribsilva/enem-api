@@ -1,0 +1,43 @@
+{
+    "title": "Questão 1 - ENEM 2021",
+    "index": 1,
+    "year": 2021,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "What is it about Serena that inspires such vitriol? Is it\nthat she dominates in a sport that was once considered\nto be for the upper crust at country clubs? One would\nthink that Althea Gibson and Arthur Ashe had put that\nidea to rest decades ago. Is it that she is considered\ntoo aggressive on the court? John McEnroe and Boris\nBecker seem to take the prize for that. Is it because\nshe wins too much? To hate someone merely because\nhe or she is great only speaks to one’s own insecurity.\nTo attempt to and fault with someone because you\ncannot figure out how or why they win so often only\nshows that you have already lost. Or is it that she is\nunapologetically black? A #CarefreeBlackGirl who\nspeaks her mind, supports her people, and whose only\nreal opponent is herself.\n\nDisponível em: https://theundefeated.com.\nAcesso em: 28 dez. 2018.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "O texto, que discorre sobre Serena Williams, uma das\nmais bem-sucedidas atletas do tênis, tem o objetivo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "relatar a evolução do tênis nas últimas décadas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "apresentar uma campanha de incentivo a atletas negras.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "classificar o tênis como um esporte altamente competitivo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "examinar as razões das frequentes críticas que a atleta recebe.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "condenar a agressividade da atleta durante as partidas de tênis.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

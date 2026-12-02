@@ -1,0 +1,49 @@
+{
+    "title": "Questão 171 - ENEM 2021",
+    "index": 171,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Descenso noturno fisiológico é definido como uma\nredução maior ou igual a 10% da medida da pressão\narterial (PA) sistólica registrada entre o período de vigília e\no período de sono. O exame para avaliar se um indivíduo\napresenta ou não descenso fisiológico é chamado de\nMAPA e consiste no monitoramento da evolução da PA\nsistólica do indivíduo ao longo de 24 horas. O resultado\ndesse exame consiste em um gráfico no qual a região\ncorrespondente ao período de sono está hachurada em\ncinza.\n\nCinco pacientes foram submetidos a esse exame, e os\nresultados mostram que apenas um paciente apresentou\nausência de descenso noturno.\n\nMELO, R. O. V. et al. Ausência de descenso noturno se associa a acidente vascular\ncerebral e infarto do miocárdio. Arq. Bras. Cardiol., n. 94, 2010.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/171/06cf99da-dffe-4064-b933-4c18a8f4dcbe.png",
+        "https://enem.dev/2021-reaplicacao/questions/171/16deb9c3-4447-48d6-a5b1-d9da82ef2807.png",
+        "https://enem.dev/2021-reaplicacao/questions/171/0866a451-a525-4c88-9617-07b8f97479fd.png",
+        "https://enem.dev/2021-reaplicacao/questions/171/61ce2c3f-e2a5-40d5-a078-53c2c79d4bfb.png",
+        "https://enem.dev/2021-reaplicacao/questions/171/6595c12b-dbbc-4dcf-b128-d02be5a4e033.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "O gráfico que indica o resultado do exame do paciente\nque apresentou ausência de descenso noturno é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/171/06cf99da-dffe-4064-b933-4c18a8f4dcbe.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/171/16deb9c3-4447-48d6-a5b1-d9da82ef2807.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/171/0866a451-a525-4c88-9617-07b8f97479fd.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/171/61ce2c3f-e2a5-40d5-a078-53c2c79d4bfb.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/171/6595c12b-dbbc-4dcf-b128-d02be5a4e033.png",
+            "isCorrect": true
+        }
+    ]
+}

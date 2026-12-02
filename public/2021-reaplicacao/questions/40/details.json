@@ -1,0 +1,43 @@
+{
+    "title": "Questão 40 - ENEM 2021",
+    "index": 40,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Os números preocupantes sobre a saúde do brasileiro\nindicam que alguns hábitos alimentares favoreceram o\ncrescimento da incidência dos índices de sobrepeso e\nobesidade e, paralelamente, de doenças como diabetes\ne hipertensão arterial. Isso sinaliza que o Brasil precisa\nreforçar suas políticas públicas para a conscientização\nsobre alimentação adequada. Entre as diversas ações\nem curso, merece destaque a questão da rotulagem dos\nprodutos industrializados.\n\nO “modelo semafórico nutricional”, que indica as\nquantidades de ingredientes como açúcar, gorduras\ne sal na parte frontal da embalagem, de acordo com\nrecomendações de consumo diário adotadas em alguns\npaíses da Europa e EUA, ou das “figuras geométricas” na\ncor preta com inscrições como “alto em açúcar” ou “alto\nem gordura saturada”, adotado no Chile, são algumas das\nalternativas. Esse seria, segundo alguns representantes\ndo setor, o modelo mais eficiente na transmissão da\nmensagem ao consumidor. Mas cabe a pergunta: mais\neficiente em informar ou em aterrorizar?\n\nDisponível em: www.gazetadopovo.com.br. Acesso em: 11 dez. 2017.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Apoiando-se na premissa de que alguns dados contidos\nnas embalagens dos alimentos podem influenciar hábitos\nalimentares, esse texto faz uma crítica a quê?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "À forma de organizar as informações nos rótulos dos produtos.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "Às práticas de consumo e sua relação com a saúde alimentar do brasileiro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "À relação entre os índices de sobrepeso e determinadas epidemias.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Às políticas públicas de saúde adotadas por países estrangeiros.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Ao desconhecimento da população sobre a composição dos alimentos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

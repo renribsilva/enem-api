@@ -1,0 +1,46 @@
+{
+    "title": "Questão 154 - ENEM 2021",
+    "index": 154,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma indústria recortou uma placa de metal no\nformato triangular ABC, conforme Figura 1, com lados\n18, 14 e 12 cm.\n\n![](https://enem.dev/2021-reaplicacao/questions/154/c238a9a8-f622-49cf-9b8c-d948b1593a03.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/154/c238a9a8-f622-49cf-9b8c-d948b1593a03.png",
+        "https://enem.dev/2021-reaplicacao/questions/154/4f4a9653-00a3-41cb-b0a5-387e72d23fe3.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "B",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/154/4f4a9653-00a3-41cb-b0a5-387e72d23fe3.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "20",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "21",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "23",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "24",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 31 - ENEM 2021",
+    "index": 31,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Amor na escola\nDuas da madrugada. O casal que discute no andar\nde baixo está tentando aprender. Eles pensavam que\nera só vestir branco, caprichar na decoração e fazer os\nconvites chegarem a tempo. Mas não. Na escola, até\nlogaritmo nos foi ensinado. Decoramos a tabela periódica.\nNos empurraram química orgânica. Mas nada nos foi\ndito sobre o amor.\n\nGUERRA, C. Disponível em: http://vejabh.abril.com.br. Acesso em: 19 nov. 2014.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Qual é o recurso que identifica esse texto como uma\ncrônica?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "A referência a um fato do cotidiano na vida de um casal.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "A marcação do tempo em “Duas da madrugada”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "A descrição do espaço em “andar de baixo”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "A enumeração de conteúdos escolares.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "A utilização dupla da conjunção “mas”.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 149 - ENEM 2021",
+    "index": 149,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/149/302ee757-3b16-4335-984a-de8dadd051de.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Em uma fábrica de circuitos elétricos, há diversas\nlinhas de produção e montagem. De acordo com o\ncontrole de qualidade da fábrica, as peças produzidas\ndevem seguir um padrão. Em um processo produtivo, nem\ntodas as peças produzidas são totalmente aproveitáveis,\nou seja, há um percentual de peças defeituosas que são\ndescartadas. Em uma linha de produção dessa fábrica,\ntrabalham três máquinas, M₁, M₂ e M₃, dia e noite.\nA máquina M₁ produz 25% das peças, a máquina M₂\nproduz 30% e a máquina M₃ produz 45%. O percentual de\npeças defeituosas da máquina M₁ é de 2%, da máquina\nM₂ é de 3% e da máquina M₃ é igual a 4%.\nA probabilidade de uma peça defeituosa ter sido produzida\npela máquina M₂ é mais próxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "15,6%",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "28,1%",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "43,7%",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "56,2%",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/149/302ee757-3b16-4335-984a-de8dadd051de.png",
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 159 - ENEM 2021",
+    "index": 159,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um nutricionista preparou cinco opções de dieta para seus clientes. A quantidade de calorias, em quilocaloria, de\ncada dieta é apresentada no quadro, em função de três componentes básicos: proteínas, carboidratos e suplementos.\n\n![](https://enem.dev/2021-reaplicacao/questions/159/ac0b2443-c0ea-4247-ab8f-83bae4f70bbe.png)\n\nComo um de seus clientes apresentou muita redução de massa corporal, o nutricionista recomendou que ele\nescolhesse uma das cinco dietas do quadro e quadruplicasse a quantidade de proteínas, triplicasse a quantidade de\ncarboidratos e duplicasse a quantidade de suplementos recomendadas pela dieta escolhida.\n\nO cliente seguirá a recomendação do nutricionista, mas deseja escolher a dieta na qual ele consumirá a menor\nquantidade de calorias dentre as opções disponíveis.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/159/ac0b2443-c0ea-4247-ab8f-83bae4f70bbe.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O cliente deverá escolher a dieta",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "II.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "III.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "IV.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "V.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

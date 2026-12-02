@@ -1,0 +1,43 @@
+{
+    "title": "Questão 84 - ENEM 2021",
+    "index": 84,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Os anos 1960 e início dos 1970 foram anos de\nmuitas dificuldades para os povos africanos habitantes,\nprincipalmente, das áreas que bordejam o deserto do\nSaara — Sahel — devido ao período de acentuada\nseca que se abateu sobre a região. Não descartando\nas implicações de ordem natural daquele fenômeno,\ndeve-se observar que o aumento de seres humanos e\nsuas manadas passou a pressionar muito fortemente\no frágil ecossistema local e regional, o que resultou na\nconsiderável expansão anual do deserto sobre aquelas\nregiões.\n\nMENDONÇA, F. A. Geografia e meio ambiente. São Paulo: Contexto, 1994 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O problema socioambiental apresentado emergiu como\nresultado da interação entre",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "relevo e extração mineral.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "bioma e atividade turística.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "paisagem e ocupação territorial.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "preservação e mercado consumidor.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "migração e desenvolvimento industrial.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 95 - ENEM 2021",
+    "index": 95,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Em uma palestra, o apresentador falou sobre uma\nimportante doença negligenciada no Brasil, citando\nalgumas medidas ou ações que podem ser adotadas\npara o seu controle, tais como: a eutanásia de cães\nsoropositivos, a borrifação com inseticida, a remoção\nde matéria orgânica e a poda de árvores no quintal das\nresidências.\nNo texto, a qual doença o apresentador se referia?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Raiva.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Malária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Dengue.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Toxoplasmose.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Leishmaniose visceral.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

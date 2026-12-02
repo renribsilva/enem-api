@@ -1,0 +1,52 @@
+{
+    "title": "Questão 156 - ENEM 2020",
+    "index": 156,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/156/ba14a5da-ba9e-4a0a-b980-dee2d35a7766.png)\n\n![](https://enem.dev/2020-reaplicacao/questions/156/a341b2b1-c871-4930-9340-cf30c2dd25e4.png)\n\n![](https://enem.dev/2020-reaplicacao/questions/156/85fe8fed-8ff3-4a60-900a-9ec9cf88648a.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/156/ba14a5da-ba9e-4a0a-b980-dee2d35a7766.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/a341b2b1-c871-4930-9340-cf30c2dd25e4.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/85fe8fed-8ff3-4a60-900a-9ec9cf88648a.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/cdf82d7c-99a6-4ffb-8b32-911c25caee81.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/4ed96386-85aa-442e-b662-150e395c133c.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/1f23edff-4e41-48ee-87ae-5e259f081859.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/603cf9a9-2b08-49b3-9a74-3f5771aa6a2b.png",
+        "https://enem.dev/2020-reaplicacao/questions/156/e5a1692b-0197-40f4-b055-d04a304ea400.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": null,
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/156/cdf82d7c-99a6-4ffb-8b32-911c25caee81.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/156/4ed96386-85aa-442e-b662-150e395c133c.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/156/1f23edff-4e41-48ee-87ae-5e259f081859.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/156/603cf9a9-2b08-49b3-9a74-3f5771aa6a2b.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2020-reaplicacao/questions/156/e5a1692b-0197-40f4-b055-d04a304ea400.png",
+            "isCorrect": false
+        }
+    ]
+}

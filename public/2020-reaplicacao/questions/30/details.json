@@ -1,0 +1,45 @@
+{
+    "title": "Questão 30 - ENEM 2020",
+    "index": 30,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/30/fec56c40-b26a-4031-8b21-456e7a7a874a.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/30/fec56c40-b26a-4031-8b21-456e7a7a874a.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "No texto, o trecho “Cê tá muito louco, véio” caracteriza um\nuso social da linguagem mais comum a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "jovens em situação de conversa informal.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "pessoas conversando num cinema.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "homens com problemas de visão.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "idosos numa roda de bate-papo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "crianças brincando de viajar.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

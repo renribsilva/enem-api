@@ -1,0 +1,43 @@
+{
+    "title": "Questão 8 - ENEM 2021",
+    "index": 8,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Gírias das redes sociais caem na boca do povo\nNem adianta fazer a egípcia! Entendeu? Veja o glossário\n\ncom as principais expressões da internet\n\nLacrou, biscoiteiro, crush. Quem nunca se deparou\ncom ao menos uma dessas palavras não passa\nmuito tempo nas redes sociais. Do dia para a noite,\npalavras e frases começaram a definir sentimentos\ne acontecimentos, e o sucesso desse tour foi parar\nno vocabulário de muita gente. O dialeto já não se\nrestringe só à web. O contato constante com palavras\ndo ambiente on-line acaba rompendo a barreira entre o\nmundo virtual e o mundo real. Quando menos se espera,\ncomeçamos a repetir, em conversas do dia a dia, o que\naprendemos na internet. A partir daí, juntamos palavras\njá conhecidas do nosso idioma às novas expressões.\n\nGlossário de expressões\n\nBiscoiteiro: alguém que faz de tudo para ter atenção\no tempo inteiro, para ter curtidas.\n\nChamar no probleminha: conversar no privado.\nCrush: alguém que desperta interesse.\nDivou: estar muito produzida, sair bem em uma foto,\nassim como uma diva.\n\nFazer a egípcia: ignorar algo.\nLacrou/sambou: ganhar uma discussão com bons\nargumentos a ponto de não haver possibilidade de resposta.\n\nStalkear: investigar sobre a vida de alguém nas redes\nsociais.\n\nDisponível em: https://odia.ig.com.br. Acesso em: 19 jun. 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Embora migrando do ambiente on-line para o vocabulário\ndas pessoas fora da rede, essas expressões não são\nconsideradas como características do uso padrão da\nlíngua porque",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "definem sentimentos e acontecimentos corriqueiros na web.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "constituem marcas específicas de uma determinada variedade.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "passam a integrar a fala das pessoas em conversas cotidianas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "são empregadas por quem passa muito tempo nas redes sociais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "complementam palavras e expressões já conhecidas do português.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

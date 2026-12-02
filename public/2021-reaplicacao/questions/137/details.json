@@ -1,0 +1,45 @@
+{
+    "title": "Questão 137 - ENEM 2021",
+    "index": 137,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma moça estacionou seu carro na interseção da\nRua 1 com a Avenida A. Ela está hospedada em um hotel\nna Rua 3, posicionado a exatos 40 metros de distância\nda Avenida A, contados a partir da Avenida A em direção\nà Avenida B.\n\nNo mapa está representado um plano cartesiano cujo\neixo das abscissas coincide com a Avenida A e o das\nordenadas, com a Rua 1, sendo a origem (0, 0) o local\nonde se encontra estacionado o veículo. Os quarteirões\nformados pelos cruzamentos dessas vias formam\n\n![](https://enem.dev/2021-reaplicacao/questions/137/d49343c0-1d76-40f6-a2c6-54887be24cab.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/137/d49343c0-1d76-40f6-a2c6-54887be24cab.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A ordenada do ponto que representa a localização do\nhotel é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "− 60.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "− 40.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "0.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "40.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "60.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

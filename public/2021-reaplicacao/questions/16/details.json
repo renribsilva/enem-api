@@ -1,0 +1,45 @@
+{
+    "title": "Questão 16 - ENEM 2021",
+    "index": 16,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\n![](https://enem.dev/2021-reaplicacao/questions/16/4a9b8466-6f36-4180-95f5-c02eac0977c9.png)\n\nArtista Efigênia Ramos Rolim vestindo uma de suas criações.\n\nDisponível em: www.fundacaoculturaldecuritiba.com.br. Acesso em: 18 jun. 2019.\n\nTEXTO II\n\nArtista popular, inquieta e sonhadora, mais conhecida\ncomo a “Rainha do Papel de Bala”, Efigênia Ramos\nRolim dá vida à sua arte usando o lixo como matéria-\n-prima para construir objetos artísticos que refletem seu\nolhar fantástico do cotidiano. Sua produção inclui peças\nde vestuário, carrinhos de madeira customizados e um\ngrande número de personagens realizados com material\nreciclado que remetem a histórias irreais, surgidas da\nsua imaginação. Já teve sua obra exposta ao lado de\nnomes como Arthur Bispo do Rosário e recebeu a Ordem\ndo Mérito Cultural do Ministério da Cultura, a mais alta\nhonraria concedida pelo órgão aos artistas brasileiros.\n\nDisponível em: http://bienaldecuritiba.com.br. Acesso em: 18 jun. 2019 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/16/4a9b8466-6f36-4180-95f5-c02eac0977c9.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "A artista Efigênia Ramos Rolim destaca-se por produzir\npeças que, ao serem vestidas,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "ironizam a forma idealizada de beleza em que roupas de grife são apresentadas por modelos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "refletem sua admiração pelo mundo da moda, apesar dos limites de sua realidade financeira.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "salientam a difícil condição financeira dos idosos no Brasil no acesso aos bens de consumo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "fazem uma crítica social às comunidades que vivem nos arredores dos aterros sanitários.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "dão sentido estético a materiais do cotidiano descartados pela sociedade de consumo.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

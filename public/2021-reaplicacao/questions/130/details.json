@@ -1,0 +1,43 @@
+{
+    "title": "Questão 130 - ENEM 2021",
+    "index": 130,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Um estudo demonstrou que o bisfenol A, composto usado na fabricação de materiais plásticos, associado a uma\nlonga lista de doenças, impediu a ação das desiodases, enzimas que atuam na transformação do hormônio T4 em T3.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Esses hormônios são produzidos na(s) glândula(s)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "paratireoides.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "pancreática.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "tireoide.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "hipófise.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "adrenal.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 43 - ENEM 2021",
+    "index": 43,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\nOs séculos de escravidão são um aspecto triste da\nhistória brasileira. Tabu e vergonha, quando se pensa\nnas dores e humilhações desumanas por que passaram\nhomens e mulheres negros trazidos da África; mas\ntambém — por que não? — orgulho, quando se evocam\nas lutas e estratégias de resistência e sobrevivência\ndos escravos, ex-escravos e descendentes. Histórias\ntransmitidas de geração em geração, como narrativas\nque dão sentido e identidade.\n\nPovos remanescentes de quilombolas são grupos\nunidos por esse passado comum, que têm território como\nbase da reprodução física, social, econômica e cultural\nde sua coletividade. São reconhecidos na Constituição\nde 1988 como detentores de direitos territoriais coletivos\ne fazem parte do conjunto dos povos e comunidades\ntradicionais.\n\nLOSCHI, M. Território e tradição. Retratos: a revista do IBGE, n. 2, ago. 2017 (adaptado).\n\nTEXTO II\n\nexiba ao pai\nnossos corações\nferidos de angústia\nnossas costas chicoteadas\nontem\nno pelourinho da escravidão\nhoje\nno pelourinho da discriminação\nsabes que em cada coração de negro\nhá um quilombo pulsando\nem cada barraco\noutro palmares crepita\nos fogos de Xangô iluminando\nnossa luta\natual e passada\n\nNASCIMENTO, A. Axés do sangue e da esperança. Retratos: a revista do IBGE,\nn. 2, ago. 2017.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Na comparação entre os textos I e II, percebe-se que\nambos apresentam, em relação à história dos africanos\nescravizados, um(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "saudosismo do local de origem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "culpabilização do homem europeu.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "valorização da memória dos antepassados.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "apelo à religiosidade das pessoas mais velhas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "reconhecimento dos direitos desses sujeitos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

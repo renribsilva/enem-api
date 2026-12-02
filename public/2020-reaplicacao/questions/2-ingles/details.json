@@ -1,0 +1,45 @@
+{
+    "title": "Questão 2 - ENEM 2020",
+    "index": 2,
+    "year": 2020,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/2-ingles/282560f5-713f-42a7-8ed6-a6bd4162b21a.png)\n\nDisponível em: www.cartoonstock.com. Acesso em: 21 ago. 2017.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/2-ingles/282560f5-713f-42a7-8ed6-a6bd4162b21a.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Considerando-se o uso difundido do inglês na atualidade, o cartum remete à",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "necessidade de uniformização linguística.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "tendência de simplificação de enunciados longos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "preservação do emprego de estruturas formais da língua.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "valorização de um modo de expressão em detrimento de outro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "variação na forma de falar para atingir um propósito comunicativo.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

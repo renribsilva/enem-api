@@ -1,0 +1,43 @@
+{
+    "title": "Questão 170 - ENEM 2021",
+    "index": 170,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Em determinado mês, o consumo de energia elétrica\nda residência de uma família foi de 400 kWh. Achando\nque o valor da conta estava alto, os membros da família\ndecidiram diminuí-lo e estabeleceram a meta de reduzir o\nconsumo em 40%. Começaram trocando a geladeira, de\nconsumo mensal igual a 90 kWh, por outra, de consumo\nmensal igual a 54 kWh, e realizaram algumas mudanças\nna rotina de casa:\n\n• reduzir o tempo de banho dos moradores,\neconomizando 30 kWh por mês;\n• reduzir o tempo em que o ferro de passar roupas\nfica ligado, economizando 14 kWh por mês;\n• diminuir a quantidade de lâmpadas acesas no\nperíodo da noite, conseguindo uma redução de\n10 kWh mensais.\nNo entanto, observaram que, mesmo assim, não\natingiriam a meta estabelecida e precisariam decidir\noutras maneiras para diminuir o consumo de energia.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "De modo a atingir essa meta, o consumo mensal de\nenergia, em quilowatt-hora, ainda precisa diminuir",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "250.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "150.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "126.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "90.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "70.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

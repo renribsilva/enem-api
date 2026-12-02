@@ -1,0 +1,46 @@
+{
+    "title": "Questão 17 - ENEM 2021",
+    "index": 17,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/17/8f0309d9-fc89-4380-b2c7-0787855f1a0d.png)\n\nTOHAKU, H. Floresta de pinheiros. Nanquim sobre papel, 1,56 m x\n\n3,47 m. Museu Nacional de Tóquio, Japão, 1595.\n\nDisponível em: https://medium.com. Acesso em: 19 jun. 2019.\n\nTEXTO II\nArte japonesa\nO zen (chán, em chinês) enfatiza a autoconfiança\ne a meditação, rejeitando os estudos tradicionais das\nescrituras budistas e a realização de complicados rituais.\nO zen foi introduzido no Japão no século XIII por monges\njaponeses que viajaram à China a fim de estudar as mais\nrecentes doutrinas. A simplicidade e a autodisciplina\nrígida ensinadas pelos mestres zen atraíram a classe\ndos samurais (guerreiros), e muitos templos zen foram\nconstruídos no Japão entre os séculos XIII e XV.\n\nARICHI, M. In: FARTHING, S. (Ed.). Tudo sobre arte. Rio de Janeiro:\nSextante, 2011 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/17/8f0309d9-fc89-4380-b2c7-0787855f1a0d.png",
+        "https://enem.dev/2021-reaplicacao/questions/17/18b41f51-c595-43ba-9583-e64348e376f7.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A obra Floresta de pinheiros, do artista Hasegawa Tohaku,\nexpressa influências do zen-budismo ao",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "apresentar uma cena completa ao espectador.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "criar uma atmosfera propícia à contemplação.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "transmitir os valores de um ideal guerreiro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "desafiar os paradigmas estéticos vigentes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/17/18b41f51-c595-43ba-9583-e64348e376f7.png",
+            "isCorrect": false
+        }
+    ]
+}

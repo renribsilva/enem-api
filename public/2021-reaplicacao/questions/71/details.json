@@ -1,0 +1,43 @@
+{
+    "title": "Questão 71 - ENEM 2021",
+    "index": 71,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A antiga condição de emprego construía, por assim\ndizer, a vida humana, que podia ser planejada. Tanto os\ntrabalhadores como os donos de fábrica sabiam muito\nbem que iriam se encontrar novamente amanhã, no ano\nseguinte, pois os dois lados dependiam um do outro.\nE porque todos sabiam disso podiam brigar uns com os\noutros, mas no final tendiam a concordar com um modus\nvivendi. Bem, nada disso existe hoje. A maioria das pessoas\nnão pode planejar seu futuro muito tempo adiante.\n\nPALLARES-BURKE, M. L. G. Entrevista com Zygmunt Bauman.\nTempo Soc., n. 1, 2004 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "No trecho da entrevista, o sociólogo Zygmunt Bauman\nanalisa as modificações no mundo do trabalho e suas\nrepercussões no que se refere à",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "conflituosidade das classes sociais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "fragilidade da representação sindical.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "padronização dos métodos produtivos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "instabilidade das relações contemporâneas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "consolidação do processo de estratificação.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

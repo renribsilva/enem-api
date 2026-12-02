@@ -1,0 +1,43 @@
+{
+    "title": "Questão 94 - ENEM 2021",
+    "index": 94,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Probióticos são microrganismos vivos utilizados na\npromoção da saúde, uma vez que ajudam na reposição\nda microbiota intestinal. No entanto, recomendações\nmédicas indicam que probióticos de origem bacteriana\nnão devem ser consumidos ao mesmo tempo que\nantibióticos, sendo necessário um intervalo entre a\ningestão de um e outro.\nO consumo concomitante desses promotores da saúde\npoderá causar a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "obstrução do fluxo intestinal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "anulação do efeito dos antibióticos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "intoxicação pelo excesso dos fármacos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "desorganização do sistema imunológico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "redução da densidade de bactérias simbióticas.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

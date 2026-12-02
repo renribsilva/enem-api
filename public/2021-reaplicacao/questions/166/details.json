@@ -1,0 +1,46 @@
+{
+    "title": "Questão 166 - ENEM 2021",
+    "index": 166,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Cinco atletas que participarão de uma maratona\ntreinam frequentemente. As distâncias percorridas por\neles no último treino estão registradas, em quilômetro, no\n\n![](https://enem.dev/2021-reaplicacao/questions/166/df72c9af-9df1-476c-adb7-f8f8d39ac0dd.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/166/df72c9af-9df1-476c-adb7-f8f8d39ac0dd.png",
+        "https://enem.dev/2021-reaplicacao/questions/166/476a54a6-407d-4549-9d43-e12a5f5847ea.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Um sexto atleta, que também participará da maratona,\npretende realizar um treino percorrendo uma distância\nigual à média das distâncias percorridas pelos cinco\natletas no último treino por eles realizado.\nA distância, em quilômetro, que esse sexto atleta deverá\npercorrer em seu treino é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "41,8.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "42,4.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "42,6.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "42,8.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/166/476a54a6-407d-4549-9d43-e12a5f5847ea.png",
+            "isCorrect": false
+        }
+    ]
+}

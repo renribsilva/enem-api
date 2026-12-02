@@ -1,0 +1,46 @@
+{
+    "title": "Questão 85 - ENEM 2017",
+    "index": 85,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/85/a08b9a23-ce9c-4de2-9c81-9b06997651cd.png)\n\n![](https://enem.dev/2017-reaplicacao/questions/85/abf2a909-a100-46f9-9fc0-05d408f76dbd.png)",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/85/a08b9a23-ce9c-4de2-9c81-9b06997651cd.png",
+        "https://enem.dev/2017-reaplicacao/questions/85/abf2a909-a100-46f9-9fc0-05d408f76dbd.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O padrão da pirâmide etária ilustrada apresenta demanda\nde investimentos socioeconômicos para a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "redução da mortalidade infantil.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "promoção da saúde dos idosos.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "resolução do déficit habitacional.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "garantia da segurança alimentar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "universalização da educação básica.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

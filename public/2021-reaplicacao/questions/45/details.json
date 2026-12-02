@@ -1,0 +1,45 @@
+{
+    "title": "Questão 45 - ENEM 2021",
+    "index": 45,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Circuito Praça da Liberdade\n\n![](https://enem.dev/2021-reaplicacao/questions/45/fd233527-514b-4676-8a3b-0af6cc31a953.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/45/fd233527-514b-4676-8a3b-0af6cc31a953.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Partindo a pé do Museu Mineiro pelo trajeto mais curto até a próxima atração com tradução em Libras, serviço de\nalimentação e venda de livros, o leitor do mapa passará em frente ao(à)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Escola de Design.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Academia Mineira de Letras.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Museu das Minas e do Metal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Espaço do Conhecimento UFMG.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Casa do Patrimônio Cultural de Minas Gerais.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

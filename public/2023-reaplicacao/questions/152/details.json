@@ -1,0 +1,43 @@
+{
+    "title": "Questão 152 - ENEM 2023",
+    "index": 152,
+    "year": 2023,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Especialistas do Instituto Internacional de Águas de\nEstocolmo estimam que cada pessoa necessita de, no\nmínimo, 1 000 m3 de água por ano, para consumo, higiene e\ncultivo de alimentos. Sabe-se também que o Rio Amazonas\ndespeja 200 000 m3 de água no mar por segundo.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Scientific America Brasil, set. 2008.",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "16 minutos e 40 segundos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2 horas, 46 minutos e 40 segundos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "1 dia, 3 horas, 46 minutos e 40 segundos.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "11 dias, 13 horas, 46 minutos e 40 segundos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "3 meses, 25 dias, 17 horas, 46 minutos e 40 segundos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

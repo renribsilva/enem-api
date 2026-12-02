@@ -1,0 +1,50 @@
+{
+    "title": "Questão 171 - ENEM 2022",
+    "index": 171,
+    "year": 2022,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [
+        "https://enem.dev/2022-reaplicacao/questions/171/58ee43c3-6f62-46b0-a62b-0a15010882ca.png",
+        "https://enem.dev/2022-reaplicacao/questions/171/57730db2-b75c-4ab0-ac8f-1f7afa1db586.png",
+        "https://enem.dev/2022-reaplicacao/questions/171/68d0a28e-d657-44dc-b0b9-040cc65d23e0.png",
+        "https://enem.dev/2022-reaplicacao/questions/171/41f3620e-ff37-412a-884c-ee438e98e091.png",
+        "https://enem.dev/2022-reaplicacao/questions/171/466e478d-ff06-444d-b85c-99a2160b07f4.png",
+        "https://enem.dev/2022-reaplicacao/questions/171/ff62eb58-f368-42a7-8866-a5dd819a9c8b.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "![](https://enem.dev/2022-reaplicacao/questions/171/58ee43c3-6f62-46b0-a62b-0a15010882ca.png)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/171/57730db2-b75c-4ab0-ac8f-1f7afa1db586.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/171/68d0a28e-d657-44dc-b0b9-040cc65d23e0.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/171/41f3620e-ff37-412a-884c-ee438e98e091.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/171/466e478d-ff06-444d-b85c-99a2160b07f4.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/171/ff62eb58-f368-42a7-8866-a5dd819a9c8b.png",
+            "isCorrect": false
+        }
+    ]
+}

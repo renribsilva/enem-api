@@ -1,0 +1,48 @@
+{
+    "title": "Questão 174 - ENEM 2019",
+    "index": 174,
+    "year": 2019,
+    "language": null,
+    "discipline": "matematica",
+    "context": "![](https://enem.dev/2019-reaplicacao/questions/174/dbacd8de-139a-430a-90bf-8897a9505ccb.png)\n\nUma empresa, investindo na segurança, contrata\numa firma para instalar mais uma câmera de segurança\nno teto de uma sala. Para iniciar o serviço, o representante\nda empresa informa ao instalador que nessa sala já\nestão instaladas duas câmeras e, a terceira, deverá ser\ncolocada de maneira a ficar equidistante destas. Além\ndisso, ele apresenta outras duas informações:\n\n(i) um esboço em um sistema de coordenadas\ncartesianas, do teto da sala, onde estão inseridas\nas posições das câmeras 1 e 2, conforme\n\n![](https://enem.dev/2019-reaplicacao/questions/174/da2c47cc-0ad4-4a0a-a9ab-0b5759ffe6ec.png)\n\n(ii) cinco relações entre as coordenadas (x ; y) da\nposição onde a câmera 3 deverá ser instalada.\n\nR1: y = x\nR2: y = -3x + 5\nR3: y = -3x + 10\n\n![](https://enem.dev/2019-reaplicacao/questions/174/f0323551-0a8b-4b79-973b-be472824e8ea.png)\n\nR4: y = x +\n\n![](https://enem.dev/2019-reaplicacao/questions/174/6fa0d749-527d-428c-bbb4-758f177602d6.png)\n\nR5: y = x +\n\nO instalador, após analisar as informações e as\ncinco relações, faz a opção correta dentre as relações\napresentadas para instalar a terceira câmera.",
+    "files": [
+        "https://enem.dev/2019-reaplicacao/questions/174/dbacd8de-139a-430a-90bf-8897a9505ccb.png",
+        "https://enem.dev/2019-reaplicacao/questions/174/da2c47cc-0ad4-4a0a-a9ab-0b5759ffe6ec.png",
+        "https://enem.dev/2019-reaplicacao/questions/174/f0323551-0a8b-4b79-973b-be472824e8ea.png",
+        "https://enem.dev/2019-reaplicacao/questions/174/6fa0d749-527d-428c-bbb4-758f177602d6.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "A relação escolhida pelo instalador foi a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "R1.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "R2.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "R3.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "R4.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "R5.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

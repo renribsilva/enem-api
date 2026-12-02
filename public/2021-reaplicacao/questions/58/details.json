@@ -1,0 +1,45 @@
+{
+    "title": "Questão 58 - ENEM 2021",
+    "index": 58,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/58/44e777a9-497f-45bb-b603-21b5b0984f77.png)\n\nElevado",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/58/44e777a9-497f-45bb-b603-21b5b0984f77.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "No infográfico, a interferência antrópica nos elementos da natureza é marcada pela",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "elevação da temperatura na área industrial.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "alteração na modelagem do terreno florestal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "concentração de ar poluído em aterro sanitário.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "impermeabilização do solo em local pouco povoado.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "preservação da vegetação intocada no espaço arborizado.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

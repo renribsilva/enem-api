@@ -1,0 +1,43 @@
+{
+    "title": "Questão 25 - ENEM 2021",
+    "index": 25,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Na tarefa diária de fazer jornalismo, bons títulos que\napresentem de maneira clara o conteúdo da matéria são\numa arte. Um leitor tem apontado, insistentemente, ao\nlongo deste ano, títulos com sentido ambíguo em O Povo.\nNo dia 8 de agosto, na editoria Brasil, o título destacava:\n“Justiça suspende processo por homicídio de acidente em\nMariana”. Mais uma vez, ele apontou: “Do jeito como está\nescrito, ficou a dúvida: o acidente de Mariana cometeu\nou sofreu o homicídio? Matou ou morreu?”. O leitor ainda\ndeu a sugestão de como poderia ser: “Poderia ter sido\nassim: Suspenso o processo por homicídio resultante do\nacidente em Mariana”. Entendo que a insistência do leitor\nem apontar ambiguidades nos títulos é uma maneira\nde cobrar mais atenção com eles. É nossa obrigação,\ncomo jornalistas, oferecer títulos precisos e coerentes,\nmesmo que o espaço para escrevê-los seja delimitado\npor colunas e caracteres.\n\nDisponível em: www.opovo.com.br. Acesso em: 10 dez. 2017 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Esse texto é de uma coluna de jornal escrita por um\nombudsman, profissional que, de maneira independente,\ncritica o material publicado e responde às queixas dos\nleitores. Quais trechos do texto ratificam o papel desse\nprofissional?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "“Do jeito como está escrito, ficou a dúvida” e “No dia 8 de agosto, na editoria Brasil”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "“Entendo que a insistência” e “É nossa obrigação, como jornalistas”.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "“Na tarefa diária de fazer jornalismo” e “Suspenso o processo por homicídio”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "“O leitor ainda deu a sugestão” e “apontar ambiguidades nos títulos”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "“o acidente de Mariana cometeu ou sofreu o homicídio?” e “Matou ou morreu?”.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

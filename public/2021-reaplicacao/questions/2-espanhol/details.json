@@ -1,0 +1,43 @@
+{
+    "title": "Questão 2 - ENEM 2021",
+    "index": 2,
+    "year": 2021,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "Las empanadas nos pican la lengua\n\nUno de los alimentos más tradicionales en la\ngastronomía paisa tendrá su festival este fin de semana en\nSan Antonio de Pereira. Esta preparación tiene también su\nhistoria en los dichos paisas.\n\nEn las fiestas de Tambogrande, el pueblo del cuento\nEl Zarco de Tomás Carrasquilla, “se levantan las toldas\nde comestibles y bebestibles”. Allí el autor mencionaba,\nademás de las cazuelas, el mondongo y el chorizo, a la\nempanada: “Ya hinchan el éter sereno de esas noches de\nverano los efluvios provocativos de la empanada”.\n\nDe este pequeño alimento amarillo que enamora el\npaladar de más de uno, hay poemas, escritos y dichos\npopulares. Para Adriana Ortiz, magíster en Lingüística de\nla Universidad de Antioquia, los alimentos, la religión y en\ngeneral la cultura de una población se pueden rastrear por\nsus refranes.\n\n“Estas expresiones reflejan la vida, las relaciones\ny lo que se piensa del otro. En Antioquia los dichos usan\nbastante la comida”.\n\nDisponível em: www.elcolombiano.com. Acesso em: 19 ago. 2017.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O texto apresenta alguns pratos típicos de Antioquia, uma\nregião colombiana. Depreende-se dessa reportagem que,\npara sua população, os alimentos da gastronomia paisa",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "causam ardência quando ingeridos em excesso.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "são celebrados em festivais próprios para cada prato.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "transcendem a culinária, do âmbito cultural ao linguístico.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "retratam a paixão de poetas, de escritores e da população em geral.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "possuem um sabor acentuado quando consumidos nas noites de verão.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

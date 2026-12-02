@@ -1,0 +1,43 @@
+{
+    "title": "Questão 26 - ENEM 2021",
+    "index": 26,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Não cobra assinatura. Não cobra para fazer o\ndownload. Não tem anúncios. Não tem compras dentro\ndo aplicativo. Mas, então, como o WhatsApp ganha\ndinheiro? Ou melhor, que tipo de magia fez o Facebook\ndecidir comprar o app por R$ 19 bilhões, em 2014?\n\nQuando fundado em 2009, o WhatsApp cobrava\nUS$ 1 por instalação em alguns países. Em outros, a\nempresa cobrava US$ 1 por ano como forma simbólica de\nassinatura. E, em alguns outros, o app era completamente\ngratuito, caso do Brasil.\n\nEm agosto de 2014, ano da compra pelo Facebook,\ncerca de 600 milhões de pessoas usavam o aplicativo de\nmensagens. Até setembro do mesmo ano, os relatórios\nfinanceiros do Facebook apontavam que o faturamento\nda empresa não ultrapassava a casa do US$ 1,3 milhão,\nmenos de um centésimo do valor da compra. Se você\npensou “então o WhatsApp não dá dinheiro”, isso\nfaz algum sentido. O que levou o Facebook a gastar\ntanto, então?\n\nEspecialistas apontam o “big data” — campo da\ntecnologia que lida com grandes volumes de dados digitais\n— como impulsionador da compra. Com mais informações,\na empresa pode analisar melhor o comportamento\ndos usuários.\n\nEm agosto de 2016, o WhatsApp começou a\ncompartilhar dados com o Facebook. O objetivo?\nFomentar relações entre as bases de Facebook,\nWhatsApp e Instagram — sugerir amizades em uma rede\ncom base em contatos da outra, por exemplo — mas,\nprincipalmente, otimizar a recomendação de publicidade.\nAfinal, é aí que está o maior volume de faturamento do\nFacebook atualmente.\n\nDisponível em: https://noticias.uol.com.br. Acesso em: 4 jun. 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "As estratégias descritas no texto para a obtenção de\nlucro de forma indireta fundamentam-se no(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "reconhecimento da mudança de comportamento dos usuários.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "necessidade de monopolizar o mercado de redes sociais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "importância de arriscar na compra de concorrentes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "valor das informações no mundo contemporâneo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "impacto social de oferecer soluções gratuitas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

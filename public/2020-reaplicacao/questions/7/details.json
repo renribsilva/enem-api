@@ -1,0 +1,45 @@
+{
+    "title": "Questão 7 - ENEM 2020",
+    "index": 7,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/7/f3b74277-cf20-4f6c-b686-9db0b1ba1af2.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/7/f3b74277-cf20-4f6c-b686-9db0b1ba1af2.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Considerando-se os contextos de uso de “Todas chora”,\nessa expressão é um exemplo de variante linguística",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "típica de pessoas despreocupadas em seguir as regras de escrita.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "usada como recurso para atrair a atenção de interlocutores e consumidores.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "transposta de situações de interação típicas de ambientes rurais do interior do Brasil.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "incompatível com ambientes frequentados por usuários da norma-padrão da língua.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "condenável em produtos voltados para uma clientela exigente e interessada em novidades.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

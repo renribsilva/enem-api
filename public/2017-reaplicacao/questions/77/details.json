@@ -1,0 +1,43 @@
+{
+    "title": "Questão 77 - ENEM 2017",
+    "index": 77,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A luta contra o racismo, no Brasil, tomou um\nrumo contrário ao imaginário nacional e ao consenso\ncientífico, formado a partir dos anos 1930. Por um\nlado, o Movimento Negro Unificado, assim como as\ndemais organizações negras, priorizaram em sua luta a\ndesmistificação do credo da democracia racial, negando\no caráter cordial das relações raciais e afirmando que, no\nBrasil, o racismo está entranhado nas relações sociais.\nO movimento aprofundou, por outro lado, sua política de\nconstrução de identidade racial, chamando de “negros”\ntodos aqueles com alguma ascendência africana, e não\napenas os “pretos.ˮ\n\nGUIMARES, A. S. A. Classes, raças e democracia. São Paulo: Editora 34, 2012.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A estratégia utilizada por esse movimento tinha como\nobjetivo",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "eliminar privilégios de classe.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "alterar injustiças econômicas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "combater discriminações étnicas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "identificar preconceitos religiosos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "reduzir as desigualdades culturais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

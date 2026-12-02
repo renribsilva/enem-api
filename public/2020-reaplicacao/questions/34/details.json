@@ -1,0 +1,45 @@
+{
+    "title": "Questão 34 - ENEM 2020",
+    "index": 34,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/34/075064de-2032-4375-8649-667ba8b1578a.png)\n\nNOVAES, C. O menino sem imaginação. São Paulo: Ática, 1993.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/34/075064de-2032-4375-8649-667ba8b1578a.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O gênero capa de livro tem, entre outras, a função de antecipar uma possível leitura a ser feita da obra em questão. Pela leitura dessa capa, infere-se que seu criador teve como propósito",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "criticar a alienação das crianças promovida pela forte presença das mídias de massa em seu cotidiano.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "alertar os pais sobre a má influência das tecnologias para o desenvolvimento infantil.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "satirizar o nível de criatividade de meninos isolados do convívio com seu grupo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "condenar o uso recorrente de aparatos eletrônicos pelos jovens na atualidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "censurar o comportamento dos pais em relação à educação dada aos filhos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

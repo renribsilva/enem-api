@@ -1,0 +1,45 @@
+{
+    "title": "Questão 178 - ENEM 2021",
+    "index": 178,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Utiliza-se o termo download para designar o processo\npelo qual um arquivo é transferido de algum sítio da\ninternet para o dispositivo do usuário (computador, tablet,\ncelular). Quando a transferência é interrompida, diz-se\nque o download travou. O esboço do gráfico representa\na evolução do download de um arquivo que demorou\n16 segundos para ser concluído.\n\n![](https://enem.dev/2021-reaplicacao/questions/178/3672c0fe-edce-4dc5-99cb-c67752d83577.png)\n\n0 3 6 10 12 13 16\nTempo (s)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/178/3672c0fe-edce-4dc5-99cb-c67752d83577.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Por quanto tempo, em segundo, esse download ficou\ntravado?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "9",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "5",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "3",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "2",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "0",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

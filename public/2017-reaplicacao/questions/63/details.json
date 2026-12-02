@@ -1,0 +1,43 @@
+{
+    "title": "Questão 63 - ENEM 2017",
+    "index": 63,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "No Brasil, assim como em vários outros países, os\nmodernos movimentos LGBT representam um desafio\nàs formas de condenação e perseguição social contra\ndesejos e comportamentos sexuais anticonvencionais\nassociados à vergonha, imoralidade, pecado,\ndegeneração, doença. Falar do movimento LGBT implica,\nportanto, chamar a atenção para a sexualidade como\nfonte de estigmas, intolerância, opressão.\n\nSIMÕES, J. Homossexualidade e movimento LGBT: estigma, diversidade e cidadania.\nIn: BOTELHO, A.; SCHWARCZ, L. M. Cidadania, um projeto em construção.\nSão Paulo: Claro Enigma, 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "O movimento social abordado justifica-se pela defesa do\ndireito de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "organização sindical.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "participação partidária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "manifestação religiosa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "formação profissional.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "afirmação identitária.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

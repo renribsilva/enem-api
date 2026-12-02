@@ -1,0 +1,43 @@
+{
+    "title": "Questão 77 - ENEM 2021",
+    "index": 77,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O nacionalismo curdo é um nacionalismo muito\nantigo. Os curdos são um povo que tem uma língua\nprópria, uma cultura, uma história, uma tradição.\nO Curdistão já existe no papel, num tratado do início\ndos anos 1920, mas que depois foi quebrado porque\nnão interessava nem aos turcos, nem ao Irã e,\nprincipalmente, à Grã-Bretanha e à França, que eram as\npotências dominantes na região. Então, o nacionalismo\ncurdo é consequência dessa história.\n\nRAUPP, E.; SPARREMBERGER, V. Entrevista com Luiz Antônio Araújo: perspectivas\nsobre o Oriente Médio. Novas Fronteiras: Revista Acadêmica de Relações\nInternacionais da ESPM-Sul, n. 1, jan.-jun. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Um empecilho para a autodeterminação da nação em\nquestão é o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "limite imposto pelo espaço natural.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "controle religioso sobre reservas petrolíferas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "imposição do idioma pelo colonizador europeu.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "distribuição da população por diferentes países.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "divisão do território por fundamentalistas islâmicos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

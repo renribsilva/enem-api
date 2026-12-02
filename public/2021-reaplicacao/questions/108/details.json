@@ -1,0 +1,43 @@
+{
+    "title": "Questão 108 - ENEM 2021",
+    "index": 108,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Uma informação genética (um fragmento de\nDNA) pode ser inserida numa outra molécula de DNA\ndiferente, como em vetores de clonagem molecular, que\nsão os responsáveis por transportar o fragmento de\nDNA para dentro de uma célula hospedeira. Por essa\nbiotecnologia, podemos, por exemplo, produzir insulina\nhumana em bactérias. Nesse caso, o fragmento do DNA\n(gene da insulina) será transcrito e, posteriormente,\ntraduzido na sequência de aminoácidos da insulina\nhumana dentro da bactéria.\n\nLOPES, D. S. A. et al. A produção de insulina artificial através da tecnologia do DNA recombinante\npara o tratamento de diabetes mellitus. Revista da Universidade Vale do Rio Verde,\nv. 10, n. 1, 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "De onde podem ser retirados esses fragmentos de DNA?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Núcleo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "Ribossomo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Citoplasma.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Complexo golgiense.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Retículo endoplasmático rugoso.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

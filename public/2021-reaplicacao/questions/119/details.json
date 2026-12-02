@@ -1,0 +1,46 @@
+{
+    "title": "Questão 119 - ENEM 2021",
+    "index": 119,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A balança de braços iguais (balança A) faz a medição\npor meio da comparação com massas de referência\ncolocadas em um dos pratos. A balança de plataforma\n(balança B) determina a massa indiretamente pela força\nde compressão aplicada pelo corpo sobre a plataforma.\n\n![](https://enem.dev/2021-reaplicacao/questions/119/856591bd-f755-485a-9f6f-062b94e8fe58.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/119/dba81643-b5a4-4f07-8a2a-114f476585b6.png)\n\nAs balanças A e B são usadas para determinar a\nmassa de um mesmo corpo. O procedimento de medição\nde calibração foi conduzido em um local da superfície\nterrestre e forneceu o valor de 5,0 kg para ambas\nas balanças. O mesmo procedimento de medição é\nconduzido para esse corpo em duas situações.\n\nSituação 1: superfície lunar, onde o módulo da\naceleração da gravidade é 1,6 m/s². A balança A forneceu\no valor m₁, e a balança B forneceu o valor m₂.\nSituação 2: interior de um elevador subindo com\naceleração constante de módulo 2 m/s², próximo à\nsuperfície da Terra. A balança A forneceu o valor m₃, e a\nbalança B forneceu o valor m₄.\n\nDisponível em: http://fisica.tubalivre.com. Acesso em: 23 nov. 2013 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/119/856591bd-f755-485a-9f6f-062b94e8fe58.png",
+        "https://enem.dev/2021-reaplicacao/questions/119/dba81643-b5a4-4f07-8a2a-114f476585b6.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Em relação ao resultado do procedimento de calibração,\nos resultados esperados para a situação 1 e 2 são,\nrespectivamente,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "m₁ = 5,0 kg e m₂ < 5,0 kg; m₃ = 5,0 kg e m₄ > 5,0 kg.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "m₁ = 5,0 kg e m₂ = 5,0 kg; m₃ = 5,0 kg e m₄ = 5,0 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "m₁ < 5,0 kg e m₂ < 5,0 kg; m₃ = 5,0 kg e m₄ = 5,0 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "m₁ = 5,0 kg e m₂ = 5,0 kg; m₃ < 5,0 kg e m₄ < 5,0 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "m₁ < 5,0 kg e m₂ = 5,0 kg; m₃ > 5,0 kg e m₄ = 5,0 kg.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

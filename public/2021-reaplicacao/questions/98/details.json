@@ -1,0 +1,43 @@
+{
+    "title": "Questão 98 - ENEM 2021",
+    "index": 98,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A presença de substâncias ricas em enxofre em áreas de mineração provoca preocupantes impactos ambientais.\nUm exemplo dessas substâncias é a pirita (FeS₂), que, em contato com o oxigênio atmosférico, reage formando uma\nsolução aquosa ferruginosa, conhecida como drenagem ácida de minas, segundo a equação química:\n\n4 FeS₂ (s) + 15 O₂ (g) + 2 H₂O (l)\n\nEm situações críticas, nas quais a concentração do ácido sulfúrico atinge 9,8 g/L, o pH alcança valores menores\nque 1,0. Uma forma de reduzir o impacto da drenagem ácida de minas é tratá-la com calcário (CaCO\numa amostra comercial de calcário, com pureza igual a 50% em massa, foi disponibilizada para o tratamento.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Qual é a massa de calcário, em gramas, necessária para neutralizar um litro de drenagem ácida de minas, em\nseu estado crítico, sabendo-se que as massas molares do CaCO\nrespectivamente?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "0,2",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "5,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "10,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "20,0",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "200,0",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

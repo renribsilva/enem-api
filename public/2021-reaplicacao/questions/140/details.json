@@ -1,0 +1,43 @@
+{
+    "title": "Questão 140 - ENEM 2021",
+    "index": 140,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um agricultor utilizava toda a área de uma região\nplana, em formato retangular, com 50 m de largura e\n240 m de comprimento, para o plantio de mudas. Seguindo\nrecomendações técnicas, cada muda é plantada no\ncentro de uma pequena região retangular de 10 cm de\nlargura por 20 cm de comprimento.\n\nEsse agricultor decidiu ampliar a área destinada\nao plantio de mudas, utilizando agora um terreno,\ntambém plano, em formato retangular, com 100 m\nde comprimento por 200 m de largura. As mudas\ndeverão ser plantadas respeitando-se as mesmas\nrecomendações técnicas.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Com o aumento da área destinada ao plantio, a quantidade\nmáxima de mudas que poderão ser plantadas a mais é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "100 000.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "400 000.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "600 000.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "1 000 000.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "1 600 000.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

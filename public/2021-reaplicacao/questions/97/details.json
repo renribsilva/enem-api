@@ -1,0 +1,48 @@
+{
+    "title": "Questão 97 - ENEM 2021",
+    "index": 97,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "As plantas realizam fotossíntese pela captura do gás carbônico atmosférico e, juntamente com a água e a luz\nsolar, produzem os carboidratos. No esquema está apresentada a equação desse processo, em que as letras\nrepresentam os coeficientes estequiométricos da reação.\n\n![](https://enem.dev/2021-reaplicacao/questions/97/0a49dd18-f493-4d14-82a2-ff39abd768e7.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/97/8b6c318f-c9b8-4d55-81b6-b89fff840d96.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/97/7a080b10-d080-41d4-a876-dc213363fdc6.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/97/daeb1e97-754a-4b0b-b709-25ebeb1019c4.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/97/0a49dd18-f493-4d14-82a2-ff39abd768e7.png",
+        "https://enem.dev/2021-reaplicacao/questions/97/8b6c318f-c9b8-4d55-81b6-b89fff840d96.png",
+        "https://enem.dev/2021-reaplicacao/questions/97/7a080b10-d080-41d4-a876-dc213363fdc6.png",
+        "https://enem.dev/2021-reaplicacao/questions/97/daeb1e97-754a-4b0b-b709-25ebeb1019c4.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Quais são os valores dos coeficientes x e y da equação balanceada de produção do carboidrato e oxigênio?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "x = 7n; y = 20n",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "x = 10n; y = 8n",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "x = 10n; y = 14n",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "x = 12n; y = 10n",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "x = 14n; y = 6n",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 61 - ENEM 2017",
+    "index": 61,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/61/a3c57b15-6d50-4ceb-a248-75d94c57a96c.png)\n\nSUERTEGARAY, D. M. A. Org. . Terra: feições ilustradas. Porto Alegre: UFRGS, 2008.",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/61/a3c57b15-6d50-4ceb-a248-75d94c57a96c.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "As características morfológicas do terreno estão\nrepresentadas no bloco diagrama, que mostra uma região\nacometida por processos erosivos decorrentes da",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "resistência geológica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "instabilidade do terreno.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "profundidade do solo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "intervenção antrópica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "ação de cursos de água.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

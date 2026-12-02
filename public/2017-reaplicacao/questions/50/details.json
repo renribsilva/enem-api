@@ -1,0 +1,43 @@
+{
+    "title": "Questão 50 - ENEM 2017",
+    "index": 50,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A segurança alimentar perseguida por cada agrupamento humano ao longo da história passa a depender\natualmente de algumas poucas corporações multinacionais que passam a deter uma posição privilegiada nas novas\nrelações sociais e de poder. Essa concentração de dependência no ano de 2001 se aplica a cada um dos quatro\nprincipais grãos — trigo, arroz, milho e soja, — de forma que cerca de 90% da alimentação da população mundial\nprocede de apenas 15 espécies de plantas e de 8 espécies de animais.\n\nPORTO-GONÇALVES, C. W. Geografia da riqueza, fome e meio ambiente. In: OLIVEIRA, A. U.; MARQUES, M. I. M. Org. .\nterritório de vida, de luta e de construção da justiça social. São Paulo: Casa Amarela; Paz e Terra, 2004 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Uma medida de segurança alimentar que contesta o modelo descrito é o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "estímulo à mecanização rural.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ampliação de áreas de plantio.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "incentivo à produção orgânica.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "manutenção da estrutura fundiária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "formalização do trabalhador do campo.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

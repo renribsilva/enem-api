@@ -1,0 +1,45 @@
+{
+    "title": "Questão 14 - ENEM 2021",
+    "index": 14,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Sou leitor da revista e, acompanhando a\nentrevista da juíza Kenarik Bouijikian, observo que\nhá uma informação passível de contestação histórica.\n\nque proibia a entrada de africanos escravizados no\nBrasil (Lei Eusébio de Queirós), e sabemos que mais de\n500 mil entraram no país mesmo após a promulgação\nda lei”. Sou professor de História e, apesar de,\napós a Lei Eusébio de Queirós, de 1850, africanos\nescravizados terem entrado clandestinamente no\npaís, o número me parece exagerado. É possível que\nmeio milhão de africanos tenham entrado ilegalmente\napós uma lei antitráfico de 1831, a Lei Feijó, que\nexatamente por seu não cumprimento passou a ser no\nanedotário jurídico chamada de “lei para inglês ver”.\nComo a afirmação está entre parênteses, me parece\nter sido uma nota equivocada do entrevistador, e não\nda juíza entrevistada. De toda sorte, há a ilegalidade\ndo trânsito de escravizados para o Brasil apesar da\nexistência de uma lei restritiva.\n\nJ.C.C.\n\n, n. 229, nov. 2017 (adaptado).\nCult",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/14/5b10cabd-7245-46c6-9043-5a59a07e0c90.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A função social da carta do leitor está contemplada nesse\ntexto porque, em relação a uma publicação em edição\nanterior de uma revista, ele apresenta um(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "posicionamento relacionado a uma informação contida em uma entrevista.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "relato de acontecimentos históricos norteadores de uma entrevista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "sistematização de dados apresentados em uma entrevista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "descrição de uma entrevista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/14/5b10cabd-7245-46c6-9043-5a59a07e0c90.png",
+            "isCorrect": false
+        }
+    ]
+}

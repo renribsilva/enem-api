@@ -1,0 +1,43 @@
+{
+    "title": "Questão 50 - ENEM 2021",
+    "index": 50,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "TEXTO I\n\nUma estranha loucura apossa-se das classes\noperárias das nações onde impera a civilização capitalista.\nEsta loucura é o amor pelo trabalho, a paixão moribunda\npelo trabalho, levada até o esgotamento das forças vitais\ndo indivíduo e sua prole.\n\nLAFARGUE, P. O direito à preguiça. São Paulo: Hucitec, 2000.\n\nTEXTO II\n\nVivemos numa época em que as pessoas são tão\ntrabalhadoras que ficam estúpidas.\n\nWILDE, O. apud MASI, D. O futuro do trabalho. Rio de Janeiro:\nJosé Olympio; Brasília: UnB, 1999.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "De acordo com os textos, a reflexão sobre o mundo\ndo trabalho no século XIX aponta para o conceito\nsociológico de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "alienação.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "higienismo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "passividade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "emancipação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "mercantilização.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

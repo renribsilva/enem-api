@@ -1,0 +1,43 @@
+{
+    "title": "Questão 134 - ENEM 2021",
+    "index": 134,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Segundo a propaganda de uma rede de hotéis,\n“milhões de toneladas de detergentes são lançados\nna natureza para a lavagem de toalhas utilizadas\numa única vez”. Num projeto para reduzir os impactos\nambientais da lavagem de toalhas, além de incentivar\na sua reutilização, a rede implementou melhorias no\nprocesso de lavagem e substituição dos surfactantes\nsintéticos por biossurfactantes.\nA vantagem do uso de biossurfactantes na rede de hotéis seria",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "aumentar a maciez e durabilidade das toalhas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "diminuir o consumo de água utilizada na lavagem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "economizar com a compra de produtos de limpeza.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "incrementar a desinfecção no processo de lavagem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "reduzir a contaminação ambiental por resíduos de limpeza.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

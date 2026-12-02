@@ -1,0 +1,43 @@
+{
+    "title": "Questão 91 - ENEM 2020",
+    "index": 91,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Em 20 de julho de 1969, Neil Armstrong tornou-se o primeiro homem a pisar na superfície da Lua. Ele foi seguido\npor Edwin Aldrin, ambos da missão Apollo 11. Eles, e os astronautas que os seguiram, experimentaram a ausência de\natmosfera e estavam sujeitos às diferenças gravitacionais. A aceleração da gravidade na Lua tem 1/6 do valor na Terra.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Em relação às condições na Terra, um salto oblíquo na superfície da Lua teria alcance",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "menor, pois a força normal com o solo é menor.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "menor, pois a altura do salto seria maior.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "igual, pois o impulso aplicado pelo astronauta é o mesmo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "maior, pois a aceleração da gravidade é seis vezes menor.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "maior, pois na ausência de atmosfera não há resistência do ar.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

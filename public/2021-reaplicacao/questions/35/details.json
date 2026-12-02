@@ -1,0 +1,45 @@
+{
+    "title": "Questão 35 - ENEM 2021",
+    "index": 35,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/35/f9c95c89-2de4-4263-82ad-42416442c3d9.png)\n\nHAUSMANN, R. O crítico de arte. Litografia e fotocolagem em\npapel, 32 cm x 25,5 cm. Tate Collection, Londres, 1919.\n\nDisponível em: https://medium.com. Acesso em: 19 jun. 2019.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/35/f9c95c89-2de4-4263-82ad-42416442c3d9.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Produzida em 1919, a obra O crítico de arte, de\nHausmann, utiliza procedimentos de composição que\nrevelam a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "visão satírica do artista em relação às convenções da arte burguesa.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "necessidade de reconhecimento social de uma nova estética.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "valorização da vanguarda artística pelo mercado de arte.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "beleza da arte em meio às turbulências do pós-guerra.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "fragilidade da formação acadêmica dos novos artistas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 48 - ENEM 2021",
+    "index": 48,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Uma nova modalidade de conservação surgiu da\nassociação entre movimentos sociais que lutam pelo\ndireito de acesso à terra e aos recursos naturais por\ncamponeses, pescadores, ribeirinhos, povos da floresta e\nde setores do ambientalismo do Terceiro Mundo para os\nquais a crise ambiental está profundamente associada à\ncrise do modelo de desenvolvimento, à miséria crescente\ne à degradação ambiental. O ambientalismo nos países\ndo Norte surge com a rejeição do industrialismo e dos seus\nvalores consumistas. Muito raramente incluem o problema\nda pobreza e, principalmente, a má distribuição de renda.\n\nNesse sentido, parte considerável do ambientalismo dos\nanos 1960 e 1970, nos países industrializados, nasceu\ncom a opulência das nações ricas.\n\nDIEGUES, A. C. O mito da natureza intocada. São Paulo: Hucitec;\nNupaub-USP/CEC, 2008 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/48/e410b5e1-6a63-444c-860a-554e9e5a7cd4.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "De acordo com a análise do texto, tanto nos países centrais\nquanto nos periféricos, os movimentos ambientalistas\ntiveram como origem o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "crescimento e aprofundamento de mecanismos de cooperação científica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ampliação e radicalização dos movimentos socialistas internacionais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "polarização e cisão do modelo geopolítico de dominação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "expansão e exaustão do padrão socioeconômico vigente.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/48/e410b5e1-6a63-444c-860a-554e9e5a7cd4.png",
+            "isCorrect": false
+        }
+    ]
+}

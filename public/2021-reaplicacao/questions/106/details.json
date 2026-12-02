@@ -1,0 +1,43 @@
+{
+    "title": "Questão 106 - ENEM 2021",
+    "index": 106,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "A Floresta Amazônica é uma “bomba” que suga água\ndo ar vindo do oceano Atlântico e do solo, e a faz circular\npela América do Sul, causando, em regiões distantes, as\nchuvas pelas quais os paulistas desejavam em 2014.\n\nGUIMARÃES, M. Dança da chuva: a escassez de água que alarma o país tem relação\níntima com as florestas. Pesquisa Fapesp, n. 226, dez. 2014 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O desmatamento compromete essa função da floresta,\npois sem árvores",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "diminui o total de água armazenada nos caules.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "diminui o volume de solos ocupados por raiz.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "diminui a superfície total de transpiração.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "aumenta a evaporação de rios e lagos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "aumenta o assoreamento dos rios.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

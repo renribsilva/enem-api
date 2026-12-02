@@ -1,0 +1,43 @@
+{
+    "title": "Questão 40 - ENEM 2017",
+    "index": 40,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Ao longo dos anos 1980, um canal esportivo de\ntelevisão fracassou em implantar o basquete como esporte\nmundial, e uma empresa de materiais esportivos teve de\nlidar, fora do seu programa, com um esporte que lhe era\nestranho. Correndo atrás do prejuízo, ambas corrigiram\na rota e vieram a fazer da incorporação do futebol a seu\nprograma um objetivo estratégico alcançado com sucesso.\nO ajuste do interesse econômico à realidade cultural, no\nentanto, não deixa de dizer algo sobre ela: é significativo\nque o mais mundial dos esportes não faça sentido para\nos Estados Unidos, e que os esportes que fazem mais\nsentido para os Estados Unidos estejam longe de fazer\nsentido para o mundo. O futebol ofereceu uma curiosa e\nnada desprezível contraparte simbólica à hegemonia do\nimaginário norte-americano.\n\nWISNIK, J. M. Veneno remédio: o futebol e o Brasil.\nSão Paulo: Cia. das Letras, 2008 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "De acordo com o texto, em décadas passadas, a\ndificuldade das empresas norte-americanas indica a\ninfluência de um viés cultural e econômico na",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "popularização do futebol no país frente à concorrência com o basquete.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "conquista da alta lucratividade por meio do futebol no cenário norte-americano.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "implantação do basquete como esporte mundial frente à força cultural do futebol.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "importância dada por empresas esportivas ao futebol, similar àquela dada ao basquete.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "tentativa de fazer com que o futebol transmitido pela TV seja consumido por sua população.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

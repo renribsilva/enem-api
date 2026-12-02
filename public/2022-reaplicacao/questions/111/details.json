@@ -1,0 +1,45 @@
+{
+    "title": "Questão 111 - ENEM 2022",
+    "index": 111,
+    "year": 2022,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [
+        "https://enem.dev/2022-reaplicacao/questions/111/743a8e5b-35ba-4387-a04b-78fcae8f2b84.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Em virtude do frio intenso, um casal adquire uma\ntorneira elétrica para instalar na cozinha. Um eletricista\né contratado para fazer um novo circuito elétrico para a\ncozinha, cuja corrente será de 30 A, com a finalidade de\nalimentar os terminais da torneira elétrica. Ele utilizou\num par de fios de cobre, de área da seção reta igual a\n4 mm² e de 28 m de comprimento total, desde o quadro\nde distribuição (onde ficam os disjuntores) até a cozinha.",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2022-reaplicacao/questions/111/743a8e5b-35ba-4387-a04b-78fcae8f2b84.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "213 V.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "216 V.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "219 V.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "220 V.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "title": "Questão 117 - ENEM 2025",
+    "index": 117,
+    "year": 2025,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "As usinas termoelétricas que utilizam carvão mineral com\nalto teor de enxofre podem emitir grandes quantidades de\nSO₂ para a atmosfera. Suponha que, a alguns quilômetros\nde uma usina termoelétrica, ocorreu uma precipitação de\nchuva de uma nuvem contendo 1 000 toneladas de água.\nÉ possível considerar que: (i) essa nuvem tenha absorvido todo o\nSO₂ produzido pela usina; (ii) esse SO₂ foi totalmente convertido\nem H₂SO₄, como mostrado pela sequência de equações a seguir;\ne (iii) esse ácido encontra-se totalmente ionizado no interior\nda nuvem. Nessa situação, o valor de pH da água da chuva foi\nigual a 4,0.\n\ng g\n\n![](https://enem.dev/2025-reaplicacao/questions/117/c8589ac2-e4b4-4a12-9ec6-54d3be6250cf.png)\n\n![](https://enem.dev/2025-reaplicacao/questions/117/e183452b-8ea6-4ecc-b8de-bc96dadc016e.png)",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/117/c8589ac2-e4b4-4a12-9ec6-54d3be6250cf.png",
+        "https://enem.dev/2025-reaplicacao/questions/117/e183452b-8ea6-4ecc-b8de-bc96dadc016e.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A massa de SO₂ emitida por essa usina foi mais próxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,6 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "3,2 kg.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "4,0 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "4,9 kg.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "6,4 kg.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

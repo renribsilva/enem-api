@@ -1,0 +1,43 @@
+{
+    "title": "Questão 52 - ENEM 2021",
+    "index": 52,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Com direitos civis, mas sem direitos políticos, além\ndas mulheres, milhões de camponeses iletrados, em\nsua maioria não brancos, num contexto altamente\nracista e racializado, milhares de imigrantes estrangeiros\nrecém-chegados e de ex-escravos recém-libertos não\ndeixaram, apesar disso, de agir politicamente e de influir\ndecisivamente no devir da república em formação.\n\nMATTOS, H. A vida política. In: SCHWARCZ, L. M. (Org.). A abertura para o mundo:\n1889-1930. Rio de Janeiro: Objetiva, 2012.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Um meio pelo qual esses grupos exerceram a cidadania,\nnas primeiras décadas do regime político mencionado,\nfoi o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "prática do sufrágio livre e universal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "programa de democratização do ensino.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "aliança de oligarquias partidárias estaduais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "irrupção de levantes populares espontâneos.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "discurso de inspiração social-darwinista e eugenista.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

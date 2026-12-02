@@ -1,0 +1,43 @@
+{
+    "title": "Questão 11 - ENEM 2020",
+    "index": 11,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Brasil tem quase 3 mil lixões ou aterros irregulares,\n\ndiz levantamento\n\nApesar da lei que acabou com lixões, vazadouros\n\nfuncionam normalmente.\n\nO Brasil ainda despeja 30 milhões de toneladas de\nlixo por ano, de forma inadequada, expondo os cidadãos\nao risco de doenças. E isso, apesar da lei que determinou\no fim dos lixões. Corta, descasca, abre a embalagem,\njoga fora os restos, espreme, corta mais, descasca mais,\nabre outra embalagem. Quantas vezes essas cenas se\nrepetem por dia em milhões de lares brasileiros?\n\nDisponível em: http://g1.globo.com. Acesso em: 11 dez. 2017.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O recurso linguístico que interrompe o fluxo argumentativo para incluir o leitor na problemática do texto é a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "apresentação de dados estatísticos imprecisos sobre os lixões.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "descrição de ambientes destruídos pelos descartes incorretos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "enumeração de atividades ilustrativas de ações cotidianas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "discussão das leis sobre a redução dos lixões nas cidades.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "explicitação dos riscos de doenças via contaminação.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 4 - ENEM 2021",
+    "index": 4,
+    "year": 2021,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "Anyway\nYou can spend your whole life building\nSomething from nothin’\nOne storm can come and blow it all away\nBuild it anyway\nYou can chase a dream that seems so out of reach\nAnd you know it might not ever come your way\nDream it anyway\n[…]\nThis world’s gone crazy and it’s hard to believe\nThat tomorrow will be better than today\nBelieve it anyway\nYou can love someone with all your heart\nFor all the right reasons\nIn a moment they can choose to walk away\nLove ’em anyway\n\nMcBRIDE, M. Disponível em: www.elyrics.net. Acesso em: 8 fev. 2013 (fragmento).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Com base na palavra “anyway”, que é título da canção,\nentende-se que o fragmento",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "destaca o valor das construções sólidas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "revela o temor pelos rumos da humanidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "compartilha a certeza de um futuro tranquilo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "expõe a descrença nas relações amorosas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "incentiva a persistência diante das dificuldades.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

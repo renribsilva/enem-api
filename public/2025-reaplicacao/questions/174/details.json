@@ -1,0 +1,43 @@
+{
+    "title": "Questão 174 - ENEM 2025",
+    "index": 174,
+    "year": 2025,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Pedro elaborou uma maquete de sua escola. A escala utilizada nessa maquete foi 1 : 100. Ao considerar que a maquete de\nPedro ficou muito grande, Artur elaborou, com base na maquete de Pedro, uma menor aplicando a escala 4 : 1.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Em relação à escola, a maquete elaborada por Artur está na escala",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1 : 25.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "1 : 60.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "1 : 140.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "1 : 250.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "1 : 400.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

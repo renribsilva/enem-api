@@ -1,0 +1,43 @@
+{
+    "title": "Questão 112 - ENEM 2020",
+    "index": 112,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "As plantas, em sua fase de crescimento, necessitam de grande quantidade de carbono, sequestrado pela fotossíntese, para a produção de biomassa. O sequestro de carbono pelas plantas é aumentado",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "reciclando papel.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "mantendo intactas as florestas nativas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "fazendo o replantio das áreas degradadas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "evitando a queima de madeira e de áreas de floresta.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "substituindo a madeira de bens duráveis por materiais alternativos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 92 - ENEM 2021",
+    "index": 92,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Ao longo do processo evolutivo, adaptações\nanatômicas e fisiológicas permitiram a sobrevivência de\nplantas às condições dos diferentes ambientes habitados.\nO quadro apresenta exemplos de cinco plantas com\n\n![](https://enem.dev/2021-reaplicacao/questions/92/763ea39f-4c38-40f4-8a9d-37f9696e5dc8.png)\n\nFAHN, A.; CUTLER, D. Xerophytes. Berlin: Gebruder Borntraeger, 1992 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/92/763ea39f-4c38-40f4-8a9d-37f9696e5dc8.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Qual dessas plantas é adaptada a ambientes com\ndisponibilidade restrita de água?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "II",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "III",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "IV",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "V",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

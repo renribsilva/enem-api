@@ -1,0 +1,49 @@
+{
+    "title": "Questão 156 - ENEM 2021",
+    "index": 156,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma fórmula para calcular o Índice de Massa\nCorporal (IMC) foi publicada pelo Departamento de\nNutrição da Universidade de São Paulo. O estudo\npropõe uma equação capaz de identificar os falsos\nmagros que, apesar de exibirem uma silhueta esguia,\napresentam altos níveis de gordura, e os falsos gordos,\nque têm um IMC alto em decorrência de ganho de\nmassa muscular, e não de gordura.\n\nA equação considera a massa do indivíduo, além do\npeso e da estatura. A fórmula é expressa pela soma do\ntriplo da massa (M), em quilograma, com o quádruplo do\npercentual de gordura (G), tudo dividido pela altura (H),\nem centímetro.\n\nDisponível em: http://drauziovarella.com.br. Acesso em: 27 nov. 2012 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/156/cf3eb961-e870-40e0-8ef0-510f3f92843a.png",
+        "https://enem.dev/2021-reaplicacao/questions/156/be5467c7-abc2-4058-ab50-831ba0e63b28.png",
+        "https://enem.dev/2021-reaplicacao/questions/156/690cdb59-9aa0-464c-afe7-2a307b9a09c0.png",
+        "https://enem.dev/2021-reaplicacao/questions/156/65d9000c-aba8-4920-b7f5-d0eae0d499f1.png",
+        "https://enem.dev/2021-reaplicacao/questions/156/669111b3-ba07-468c-b86a-4c8eac3a55df.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A expressão algébrica que representa a nova maneira de\ncalcular o IMC é dada por",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/156/cf3eb961-e870-40e0-8ef0-510f3f92843a.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/156/be5467c7-abc2-4058-ab50-831ba0e63b28.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/156/690cdb59-9aa0-464c-afe7-2a307b9a09c0.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/156/65d9000c-aba8-4920-b7f5-d0eae0d499f1.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/156/669111b3-ba07-468c-b86a-4c8eac3a55df.png",
+            "isCorrect": false
+        }
+    ]
+}

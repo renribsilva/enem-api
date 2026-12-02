@@ -1,0 +1,43 @@
+{
+    "title": "Questão 28 - ENEM 2017",
+    "index": 28,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Este mês, a reportagem de capa veio do meu\numbigo. Ou melhor, veio de um mal-estar que comecei a\nsentir na barriga. Sou meio italiano, pizzaiolo dos bons,\nherdei de minha avó uma daquelas velhas máquinas de\nmacarrão a manivela. Cresci à base de farinha de trigo.\nAí, do nada, comecei a ter alergias respiratórias que\ntambém pareciam estar ligadas à minha dieta. Comecei\na peregrinar por médicos. Os exames diziam que não\ntinha nada errado comigo. Mas eu sentia, pô. Encontrei\na resposta numa nutricionista: eu tinha intolerância a\nglúten e a lactose. Arrivederci, pizza. Tchau, cervejinha.\n\nNotei também que as prateleiras dos mercados de\nrepente ficaram cheias de produtos que pareciam ser\nfeitos para mim: leite, queijo e iogurte sem lactose, bolo,\nbiscoito e macarrão sem glúten. E o mais incrível é que\nesse setor do mercado parece ser o que está mais cheio\nde gente. E não é só no Brasil. Parece ser em todo\nOcidente industrializado. Inclusive na Itália.\n\nO tal glúten está na boca do povo, mas não está\nfácil entender a real. De um lado, a imprensa popular faz\num escarcéu, sem no entanto explicar o tema a fundo.\nDe outro, muitos médicos ficam na defensiva, insinuando\nque isso tudo não passa de modismo, sem fundamento\ncientífico. Mas eu sei muito bem que não é só modismo\n— eu sinto na barriga.\n\nO tema é um vespeiro — e por isso julgamos que era\nhora de meter a colher, para separar o joio do trigo e dar\nrespostas confiáveis às dúvidas que todo mundo tem.\n\nBURGIERMAN, D. R. Tem algo grande aí. Superinteressante, n. 335, jul. 2014 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O gênero editorial de revista contém estratégias\nargumentativas para convencer o público sobre a\nrelevância da matéria de capa. No texto, considerando a\nmaneira como o autor se dirige aos leitores, constitui uma\ncaracterística da argumentação desenvolvida o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "relato pessoal, que especifica o debate do assunto abordado.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "exemplificação concreta, que desconstrói a generalidade dos fatos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "referência intertextual, que recorre a termos da gastronomia.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "crítica direta, que denuncia o oportunismo das indústrias alimentícias.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "vocabulário coloquial, que representa o estilo da revista.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

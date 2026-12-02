@@ -1,0 +1,43 @@
+{
+    "title": "Questão 51 - ENEM 2021",
+    "index": 51,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Foi no século XVIII, nas terras de uma fazenda, que\nsurgiu a Vila Distinta e Real de Sobral. O desenvolvimento\nda localidade se deu por estar próxima ao Rio Acaraú,\nque ligava os estados de Pernambuco, Piauí e Maranhão.\nO tombamento de Sobral trouxe, ainda, como peculiaridade\nno Ceará o envolvimento dos moradores. Quem passa\npela cidade pode ver construções que trazem os estilos\ncoloniais, ecléticos, art déco e vernaculares.\n\nNo interior do Ceará, município de Sobral guarda a arte colonial brasileira. Disponível em:\nhttp://portal.iphan.gov.br. Acesso em: 14 jul. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "A condição atribuída ao complexo arquitetônico da cidade,\nconforme mencionada no texto, proporcionou a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "harmonização de espaços sociais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "valorização de reservas ecológicas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "ampliação de conjuntos residenciais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "manutenção de comunidades de pescadores.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "preservação de artefatos de memória.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

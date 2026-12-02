@@ -1,0 +1,43 @@
+{
+    "title": "Questão 44 - ENEM 2021",
+    "index": 44,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Espaço e memória\nO termo “Na minha casa...” é uma metáfora que guarda múltiplas acepções para o conjunto de pessoas, de\nadeptos, dos que creem nos orixás. Múltiplos deuses que a diáspora negra trouxe para o Brasil. Refere-se ao espaço\nonde as comunidades edificaram seus templos, referência de orgulho, aludindo ao patrimônio cultural de matriz\nafricana, reelaborado em novo território.\n\nO espaço é fundamental na constituição da história de um povo. Halbwachs (1941, p. 85), ao afirmar que “não\nhá memória coletiva que não se desenvolva em um quadro espacial”, aponta para a importância de aspecto tão\nsignificativo no desenvolvimento da vida social.\n\nLugar para onde está voltada a memória, onde aqueles que viveram a condição-limite de escravo podiam\npensar-se como seres humanos, exercer essa humanidade e encontrar os elementos que lhes conferiam e\ngarantiam uma identidade religiosa diferenciada, com características próprias, que constituiu um “patrimônio\nsimbólico do negro brasileiro (a memória cultural da África), afirmou-se aqui como território político-mítico-religioso\npara sua transmissão e preservação” (SODRÉ, 1988, p. 50).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Na construção desse texto acadêmico, o autor se vale de estratégia argumentativa bastante comum a esse gênero\ntextual, a intertextualidade, cujas marcas são",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "aspas, que representam o questionamento parcial de um ponto de vista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "citações de autores consagrados, que garantem a autoridade do argumento.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "construções sintáticas, que privilegiam a coordenação temporal de argumentos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "comparações entre dois pontos de vista, que são antagônicos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "parênteses, que representam uma digressão para as considerações do autor.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

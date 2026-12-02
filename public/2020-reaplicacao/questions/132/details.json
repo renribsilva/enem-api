@@ -1,0 +1,43 @@
+{
+    "title": "Questão 132 - ENEM 2020",
+    "index": 132,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Uma atividade que vem crescendo e tem se\ntornado uma fonte de renda para muitas pessoas é o\nrecolhimento das embalagens feitas com alumínio. No\nBrasil, atualmente, mais de 95% dessas embalagens\nsão recicladas para fabricação de outras novas.\n\nDisponível em: http://abal.org.br. Acesso em: 11 mar. 2013.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "O interesse das fábricas de embalagens no uso desse material reciclável ocorre porque o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "reciclagem resolve o problema de desemprego da população local.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "produção de embalagens a partir de outras já usadas é mais fácil e rápida.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "alumínio das embalagens feitas de material reciclado é de melhor qualidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "compra de matéria-prima para confecção de embalagens de alumínio não será mais necessária.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "custo com a compra de matéria-prima para a produção de embalagens de alumínio é reduzido.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

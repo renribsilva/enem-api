@@ -1,0 +1,43 @@
+{
+    "title": "Questão 85 - ENEM 2021",
+    "index": 85,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Queremos tratar da tirania de animais humanos sobre\nanimais não humanos. Essa tirania causou e ainda causa\ndor e sofrimento apenas comparáveis aos que resultaram\nde séculos de violência de seres humanos brancos sobre\nseres humanos negros. A luta contra ela é tão importante\nquanto outras disputas morais e sociais.\n\nSINGER, P. Libertação animal. São Paulo: Martins Fontes, 2013.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O trecho apresenta características de uma importante\ncorrente da ética contemporânea que se designa:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Ecoética — visão superior da natureza.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Bioética — implicação biológica das ações.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Antiespecismo — definição igualitária das espécies.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "Existencialismo — valorização crescente da subjetividade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Relativismo — compreensão diferenciada das alteridades.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

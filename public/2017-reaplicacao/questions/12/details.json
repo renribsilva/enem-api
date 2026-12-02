@@ -1,0 +1,43 @@
+{
+    "title": "Questão 12 - ENEM 2017",
+    "index": 12,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Entrei numa lida muito dificultosa. Martírio sem fim o de não entender nadinha do que vinha nos livros e do que o\nmestre Frederico falava. Estranheza colosso me cegava e me punha tonto. Acho bem que foi desse tempo o mal que\nme acompanha até hoje de ser recanteado e meio mocorongo. Com os meus, em casa, conversava por trinta, tinha\nladineza e entendimento. Na rua e na escola — nada; era completamente afrásico. As pessoas eram bichos do outro\nmundo que temperavam um palavreado grego de tudo.\n\nJá sabia ajuntar as sílabas e ler por cima toda coisa, mas descrencei e perdi a influência de ir à escola, porque\ndiante dos escritos que o mestre me passava e das lições marcadas nos livros, fiquei sendo um quarta-feira de marca\nmaior. Alívio bom era quando chegava em casa.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "O narrador relata suas experiências na primeira escola que frequentou e utiliza construções linguísticas próprias de\ndeterminada região, constatadas pelo",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "registro de palavras como “estranheza” e “cegava”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "emprego de regência não padrão em “chegar em casa”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "uso de dupla negação em “não entender nadinha”.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "emprego de palavras como “descrencei” e “ladineza”.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "uso do substantivo “bichos” para retomar “pessoas”.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

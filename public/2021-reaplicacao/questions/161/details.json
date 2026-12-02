@@ -1,0 +1,45 @@
+{
+    "title": "Questão 161 - ENEM 2021",
+    "index": 161,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um técnico gráfico constrói uma nova folha a partir\ndas medidas de uma folha A0. As medidas de uma folha\nA0 são 595 mm de largura e 840 mm de comprimento.\nA nova folha foi construída do seguinte modo: acrescenta\numa polegada na medida da largura e 16 polegadas na\nmedida do comprimento. Esse técnico precisa saber a\nrazão entre as medidas da largura e do comprimento,\nrespectivamente, dessa nova folha.\n\nConsidere 2,5 cm como valor aproximado para uma\npolegada.\n\nQual é a razão entre as medidas da largura e do\ncomprimento da nova folha?",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/161/0340ec7b-dc66-439a-b18f-67bcf734349e.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "__",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/161/0340ec7b-dc66-439a-b18f-67bcf734349e.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "_____ 1 240",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "____ 856",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "____ 880",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "_____ 4 840",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

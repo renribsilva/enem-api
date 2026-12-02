@@ -1,0 +1,43 @@
+{
+    "title": "Questão 24 - ENEM 2021",
+    "index": 24,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Letramento entra em cena\nHouve uma significativa mudança conceitual com\na entrada em cena da ideia de letramento ou níveis de\nalfabetismo, a partir da década de 1980. Trocando em\nmiúdos, deixou-se de lado a divisão entre indivíduos\nalfabetizados (capacitados para codificar e decodificar\nos elementos linguísticos) e analfabetos. O letramento\nimplica associar escrita e leitura a práticas sociais que\ntenham sentido para aqueles que as utilizam, além de\npressupor níveis de domínio das práticas que exigem\nessas habilidades.\n\nBARROS, R. Disponível em: http://revistaeducacao.uol.com.br.\nAcesso em: 1 ago. 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A ideia de letramento compreende a alfabetização de\nforma processual. Pela leitura e análise do texto, para\nque o cidadão entre efetivamente no mundo da escrita, a\nescola deve dar condições a ele de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "dar sentido ao que é lido.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "decodificar as palavras.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "expressar-se oralmente.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "assinar o próprio nome.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "soletrar as palavras.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

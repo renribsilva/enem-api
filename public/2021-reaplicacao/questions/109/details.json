@@ -1,0 +1,45 @@
+{
+    "title": "Questão 109 - ENEM 2021",
+    "index": 109,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Alunos de um curso de ciências biológicas, em uma aula\nde campo, avaliaram as características dos ecossistemas\naquáticos. Dentre as anotações realizadas pelo grupo de\nalunos estavam as seguintes afirmações sobre um lago:",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/109/5c87ce83-6f1f-4c94-818c-1d3b26f4d6dc.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "I. Grande quantidade de peixes mortos, com\nintensa decomposição da matéria orgânica.\nII. Número elevado de algas impedindo a chegada\nda luz às camadas inferiores da coluna-d’água.\nIII. Esgoto doméstico sendo lançado no lago.\nIV. Bolhas emergindo do fundo do lago.\nV. O lago é isolado do oceano por um extenso\ncordão arenoso.\nCom base nas afirmações dos alunos, conclui-se que\nesse lago está passando por um processo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "autodepuração.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "potabilização.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "eutrofização.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "oxigenação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/109/5c87ce83-6f1f-4c94-818c-1d3b26f4d6dc.png",
+            "isCorrect": false
+        }
+    ]
+}

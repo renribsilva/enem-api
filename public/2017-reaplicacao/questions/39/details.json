@@ -1,0 +1,45 @@
+{
+    "title": "Questão 39 - ENEM 2017",
+    "index": 39,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/39/decdcb6a-1d96-4a3e-819a-5bfefb68dfec.png)\n\nDAHMER, A. Disponível em: www.malvados.com.br. Acesso em: 15 maio 2013.",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/39/decdcb6a-1d96-4a3e-819a-5bfefb68dfec.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Importantes recursos de reflexão e crítica próprios\ndo gênero textual, esses quadrinhos possibilitam\npensar sobre o papel da tecnologia nas sociedades\ncontemporâneas, pois",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "indicam a solidão existencial dos usuários das redes sociais virtuais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "criticam a superficialidade das relações humanas mantidas pela internet.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "retratam a dificuldade de adaptação de pessoas mais velhas às relações virtuais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "ironizam o crescimento da conexão virtual oposto à falta de vínculos reais entre as pessoas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "denunciam o enfraquecimento das relações humanas nos mundos virtual e real contemporâneos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 72 - ENEM 2021",
+    "index": 72,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O Equador foi o primeiro país do mundo a introduzir\nos direitos da natureza numa constituição. O movimento\nindígena-camponês-ambientalista rejeitou a exploração\ndo petróleo nos contrafortes andino-amazônicos (Parque\nNacional de Yasuny). A reivindicação foi acatada pelo\ngoverno de Rafael Correa e esta é a primeira proposta\nconcreta que não se faz como compensação dos países\nricos a algum país pobre, enquanto continuam explorando\ne lançando gases do efeito estufa na atmosfera.\n\nPORTO-GONÇALVES, C. W.; QUENTAL, P. América Latina e colonialidade do poder. In:\nHAESBAERT, R. (Org.). Globalização e fragmentação no mundo contemporâneo.\nNiterói: Eduff, 2013 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/72/642644cb-ee9e-422d-9684-040f0aaf9628.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A ação do governo equatoriano foi resultado de uma\nmobilização marcada pelo(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "protagonismo dos povos originários.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "imposição dos magistrados locais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "redução dos recursos minerais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "empreendedorismo comercial global.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/72/642644cb-ee9e-422d-9684-040f0aaf9628.png",
+            "isCorrect": false
+        }
+    ]
+}

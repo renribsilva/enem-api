@@ -1,0 +1,45 @@
+{
+    "title": "Questão 47 - ENEM 2021",
+    "index": 47,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A imagem ou modelo, ou seja, toda construção da\nrealidade, é um instrumento de poder e isso desde as\norigens do homem. Uma imagem, um guia de ação, que\ntomou as mais diversas formas. Até fizemos da imagem\num objeto em si e adquirimos, com o tempo, o hábito de\nagir mais sobre as imagens, simulacros dos objetos, do\nque sobre os próprios objetos. Poderíamos imaginar o\nestudo dos sistemas de representação em ligação com\nas classes que detinham o poder ao longo da história.\n\nRAFFESTIN, C. Por uma geografia do poder. São Paulo: Ática, 1993 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/47/9b25a862-e4e5-4fc0-a5d7-f3d5ac822ee4.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A cartografia moderna, na perspectiva descrita no texto,\npassou a representar a Terra dando ênfase aos(às)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "escalas de tamanho grande.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "áreas de domínio hegemônico.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "aspectos da teoria geocêntrica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "projeções cilíndricas equivalentes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/47/9b25a862-e4e5-4fc0-a5d7-f3d5ac822ee4.png",
+            "isCorrect": false
+        }
+    ]
+}

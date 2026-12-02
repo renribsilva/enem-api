@@ -1,0 +1,43 @@
+{
+    "title": "Questão 13 - ENEM 2021",
+    "index": 13,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "— … E o amor não é só o que o senhor Sousa\nCosta pensa. Vim ensinar o amor como deve ser. Isso é\nque pretendo, pretendia ensinar pra Carlos. O amor\nsincero, elevado, cheio de senso prático, sem loucuras.\nHoje, minha senhora, isso está se tornando uma\nnecessidade desde que a filosofia invadiu o terreno do\namor! Tudo o que há de pessimismo pela sociedade\nde agora! Estão se animalizando cada vez mais.\nPela influência às vezes até indireta de Schopenhauer, de\nNietzsche… embora sejam alemães. Amor puro, sincero,\nunião inteligente de duas pessoas, compreensão mútua.\nE um futuro de paz conseguido pela coragem de aceitar\no presente.\n\nRosto polido por lágrimas saudosas, quem vira\nFräulein chorar!…\n\n— … É isso que eu vim ensinar pra seu filho, minha\nsenhora. Criar um lar sagrado! Onde é que a gente\nencontra isso agora?\n\nANDRADE, M. Amar, verbo intransitivo. Rio de Janeiro: Agir, 2008.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Confrontada pela dona da casa, a personagem alemã\nexplica as razões de sua presença ali. Em seu discurso,\no amor é concebido por um viés que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "defende a idealização dos sentimentos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "explica filosoficamente suas peculiaridades.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "questiona a possibilidade de sua compreensão.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "demarca as influências culturais sobre suas práticas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "reforça o papel da família na transmissão de seus valores.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 15 - ENEM 2020",
+    "index": 15,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2020-reaplicacao/questions/15/6a5384a8-8ba6-4734-8734-6cedecec0c78.png)\n\nMORAIS, G. Disponível em: www.gusmorais.com. Acesso em: 1 ago. 2013.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/15/6a5384a8-8ba6-4734-8734-6cedecec0c78.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Os quadrinhos apresentam a sequência de certos dispositivos eletrônicos criados no decorrer da história, destacando",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "a alienação provocada pelo uso excessivo da tecnologia nas sociedades urbanas contemporâneas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "o estágio mais recente da evolução tecnológica para o armazenamento de dados digitais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "os diferentes tipos de dispositivos usados atualmente para a gravação de dados digitais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "o desperdício de matéria-prima proveniente da indústria tecnológica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "a comparação entre evolução humana e tecnológica.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

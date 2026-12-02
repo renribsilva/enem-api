@@ -1,0 +1,43 @@
+{
+    "title": "Questão 87 - ENEM 2017",
+    "index": 87,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A utilização dos métodos da Revolução Verde (RV)\nfez com que aumentasse dramaticamente a produção\nmundial de alimentos nas quatro últimas décadas, tanto\nassim que agora se produz comida suficiente para\nalimentar todas as pessoas do mundo. Mas o fundamental\né que, apesar de todo esse avanço, a fome continua a\nassolar vastas regiões do planeta.\n\nLACEY, H.; OLIVEIRA, M. B. Prefácio. In: SHIVA, V. Biopirataria:\na pilhagem da natureza e do conhecimento. Petrópolis: Vozes, 2001.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O texto considera que para erradicar a fome é necessário",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "distribuir a renda.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "expandir a lavoura.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "estimular a migração.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "aumentar a produtividade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desenvolver a infraestrutura.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

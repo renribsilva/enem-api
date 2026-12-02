@@ -1,0 +1,45 @@
+{
+    "title": "Questão 102 - ENEM 2022",
+    "index": 102,
+    "year": 2022,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Os combustíveis são materiais utilizados na produção\nde energia que, dependendo da sua composição, podem\nproduzir diferentes substâncias. Por exemplo, numa\nqueima completa, o hidrogênio se transforma em H₂O; e\no carbono, em CO₂.\n\nO quadro apresenta as entalpias de combustão de\n\n![](https://enem.dev/2022-reaplicacao/questions/102/22465187-bcec-49f6-92c5-9f95e0d86855.png)\n\nATKINS, P.; JONES, L.; LAVERMAN, L. Princípios de química: questionando a vida\nmodernaeomeio ambiente.São Paulo: Bookman,2018 (adaptado).",
+    "files": [
+        "https://enem.dev/2022-reaplicacao/questions/102/22465187-bcec-49f6-92c5-9f95e0d86855.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Visando a redução do impacto ambiental, qual dos\ncombustíveis listados libera maior quantidade de energia\ncom menor produção de CO₂?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Carbono.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Etino.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Propano.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "Butano.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Octano.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

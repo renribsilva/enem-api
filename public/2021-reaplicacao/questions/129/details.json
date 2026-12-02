@@ -1,0 +1,43 @@
+{
+    "title": "Questão 129 - ENEM 2021",
+    "index": 129,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Em campos limpos do Cerrado, sobressaem cerca de 25 milhões de cupinzeiros com até 2,5 m de altura, que\npodem se tornar iluminados nas noites de primavera. Isso ocorre pela bioluminescência em larvas de uma espécie\nde vaga-lume que, após eclodirem dos ovos, cavam buracos no cupinzeiro, onde passam a viver. Ao emitirem\nintensa luz esverdeada, as larvas atraem insetos alados, dos quais se alimentam.\n\nParque Nacional das Emas",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Entre as larvas do vaga-lume e os insetos alados estabelece-se uma relação ecológica de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "predação.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "inquilinismo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "mutualismo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "parasitismo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "competição.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

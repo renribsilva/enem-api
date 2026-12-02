@@ -1,0 +1,50 @@
+{
+    "title": "Questão 98 - ENEM 2019",
+    "index": 98,
+    "year": 2019,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "![](https://enem.dev/2019-reaplicacao/questions/98/55da5772-245f-4f36-ba34-af73bcb69609.png)\n\nO 2-BHA é um fenol usado como antioxidante para\nretardar a rancificação em alimentos e cosméticos que\ncontêm ácidos graxos insaturados. Esse composto\ncaracteriza-se por apresentar uma cadeia carbônica\naromática mononuclear, apresentando o grupo\nsubstituinte terc-butil na posição orto e o grupo metóxi\nna posição para.",
+    "files": [
+        "https://enem.dev/2019-reaplicacao/questions/98/55da5772-245f-4f36-ba34-af73bcb69609.png",
+        "https://enem.dev/2019-reaplicacao/questions/98/4a8094e5-c6e3-44ce-a8fc-079b43c3855d.png",
+        "https://enem.dev/2019-reaplicacao/questions/98/c9f8a432-7d93-4239-836f-c7c76c14bf7f.png",
+        "https://enem.dev/2019-reaplicacao/questions/98/b1a4ebd3-dbea-43c7-a72f-968ff36354f1.png",
+        "https://enem.dev/2019-reaplicacao/questions/98/56297882-284d-4216-912a-b72ce26384b5.png",
+        "https://enem.dev/2019-reaplicacao/questions/98/a4e1db76-1aba-40e8-9699-093ac87f0b0b.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "A fórmula estrutural do fenol descrito é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/98/4a8094e5-c6e3-44ce-a8fc-079b43c3855d.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/98/c9f8a432-7d93-4239-836f-c7c76c14bf7f.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/98/b1a4ebd3-dbea-43c7-a72f-968ff36354f1.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/98/56297882-284d-4216-912a-b72ce26384b5.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/98/a4e1db76-1aba-40e8-9699-093ac87f0b0b.png",
+            "isCorrect": true
+        }
+    ]
+}

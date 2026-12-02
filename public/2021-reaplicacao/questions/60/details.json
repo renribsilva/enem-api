@@ -1,0 +1,45 @@
+{
+    "title": "Questão 60 - ENEM 2021",
+    "index": 60,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A partir da década de 1990, parte significativa da\nagricultura brasileira sofreu grandes transformações com\na adoção de novas tecnologias de informação, menor\nintervenção estatal e maior regulação das empresas\nmundiais de insumos e comércio agrícola. Trata-se da\nemergência de uma agricultura científica e globalizada.\n\nFEDERICO, S. Agricultura científica globalizada e fronteira agrícola no mundo\nmoderno. Disponível em: www.confins.revues.org. Acesso em: 11 fev. 2015 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/60/c463534e-a0e0-4b7d-9f5a-6344524a3b31.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "No campo brasileiro, as transformações descritas no\ntexto tiveram como efeito o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "primazia do cultivo orgânico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "superação do modelo exportador.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "valorização de saberes tradicionais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "abrandamento dos conflitos violentos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/60/c463534e-a0e0-4b7d-9f5a-6344524a3b31.png",
+            "isCorrect": true
+        }
+    ]
+}

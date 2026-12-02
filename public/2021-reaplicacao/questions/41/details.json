@@ -1,0 +1,45 @@
+{
+    "title": "Questão 41 - ENEM 2021",
+    "index": 41,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Muitos imigrantes de Hunsrück, localizada no\nsudoeste da Alemanha, chegaram ao Brasil no século 19\ntrazendo consigo uma variante do alemão, o hunsrückisch.\nEm contato com o português, essa variante se fundiu\ncom algumas palavras, dando origem a uma nova língua\nfalada no Brasil há quase 200 anos, considerada uma\nlíngua de imigração.\n\nA partir de 2007, línguas de imigração se tornaram\nlínguas cooficiais em 19 municípios, sendo ensinadas nas\nescolas municipais. Em 2012, o hunsrückisch se tornou\npatrimônio histórico e cultural do Rio Grande do Sul,\nfalado também em Santa Catarina e no Espírito Santo.\n\nDisponível em: www.dw.com. Acesso em: 11 jun. 2019 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/41/707d4c12-4fca-4cce-8a59-bb7c86b44da4.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Ao informar que o hunsrückisch é falado em algumas\nregiões do país, o texto revela que o Brasil",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "foi subordinado à cultura alemã.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "é caracterizado pelo plurilinguismo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "foi consagrado por sua diversidade linguística.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "foi beneficiado pelo ensino bilíngue em seu território.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/41/707d4c12-4fca-4cce-8a59-bb7c86b44da4.png",
+            "isCorrect": false
+        }
+    ]
+}

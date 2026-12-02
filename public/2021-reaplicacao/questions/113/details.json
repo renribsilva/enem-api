@@ -1,0 +1,43 @@
+{
+    "title": "Questão 113 - ENEM 2021",
+    "index": 113,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "No manual de instruções de um conjunto de\n30 lâmpadas idênticas, usadas para enfeite, está\nespecificado que o conjunto deve ser ligado em uma\nrede elétrica de 120 V resultando em uma corrente\ntotal de 4,5 A. No entanto, o manual não informa a\npotência nominal de cada lâmpada para a aquisição de\nlâmpadas individuais de reposição em caso de queima.\nDepois de ligar o conjunto, percebe-se que, ao retirar\nqualquer lâmpada, um terço das demais não acende.\nQual a potência nominal de cada lâmpada?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "4 W",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "18 W",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "55 W",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "180 W",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "540 W",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 105 - ENEM 2021",
+    "index": 105,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Um produto, obtido industrialmente da eletrólise de\nsolução aquosa de cloreto de sódio, tem sido amplamente\nempregado na indústria, por exemplo, na fabricação de\npapéis, tecidos e sabões. Normalmente, esse produto é\nusado na desobstrução de encanamentos e sumidouros,\npois é capaz de reagir com gorduras. No entanto, a sua\nmanipulação exige cuidados, pois é altamente corrosivo,\npodendo, em contato com a pele, provocar vermelhidão,\nirritação ou “queimaduras” de tecidos vivos. Além disso, se\no frasco do produto for abandonado aberto por um longo\nperíodo de tempo, ele pode absorver CO₂, convertendo-se\nem um sal.\nEsse produto industrial é o",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "cloro molecular, Cl₂.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "ácido clorídrico, HCl.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "ácido sulfúrico, H₂SO₄.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "hidróxido de sódio, NaOH.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "carbonato de sódio, Na₂CO₃.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

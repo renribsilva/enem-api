@@ -1,0 +1,45 @@
+{
+    "title": "Questão 19 - ENEM 2021",
+    "index": 19,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\nPara que seja caracterizada como bullying, e\nnão como uma agressão ocasional, a ação praticada\ne sofrida pela vítima deve responder a alguns\ncritérios: a agressividade (física, verbal, social) e a\nintencionalidade do ato, ou seja, o desejo de causar\ndor e constrangimento; a frequência da agressão, uma\nvez que o bullying é um ato repetitivo; e a desigualdade\nna relação de poder, manifestada pela diferença de\nforça física ou social entre o agressor e a vítima.\n\nABDALLA, S. Bullying na escola: uma ameaça que não é brincadeira. Disponível em:\nwww.gazetadopovo.com.br. Acesso em: 9 ago. 2017 (adaptado).\n\n![](https://enem.dev/2021-reaplicacao/questions/19/850f8179-c2d3-4e10-bde3-a3f2a8c02a6f.png)\n\nAcesso em: 9 ago. 2017.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/19/850f8179-c2d3-4e10-bde3-a3f2a8c02a6f.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "De acordo com as características apresentadas nos textos,\ndepreende-se que o bullying nas aulas de educação física\nescolar tem sido resultante das",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "atitudes constantes de desrespeito à diversidade nas práticas corporais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "lesões provocadas durante jogos de contato por estudantes agressivos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "disputas entre os alunos para ocuparem posições de destaque nas equipes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "assimetrias entre meninos e meninas durante a vivência das atividades propostas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "práticas de inclusão de alunos com menos habilidade motora nos jogos coletivos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

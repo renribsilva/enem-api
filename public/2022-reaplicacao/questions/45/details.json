@@ -1,0 +1,43 @@
+{
+    "title": "Questão 45 - ENEM 2022",
+    "index": 45,
+    "year": 2022,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "A anorexia é um transtorno alimentar caracterizado por\ngrande perda de peso, ausência de menstruação e distúrbio\nna vivência do peso ou da forma corporal. Fatores familiares,\npsicológicos, socioculturais e fisiológicos interagem entre\nsi, predispondo, precipitando e/ou mantendo o transtorno.\nAnoréxicos têm medo doentio de engordar e experienciam\numa grande necessidade de controle sobre o peso e a\nforma do corpo. Dietas exíguas, uso de laxantes, diuréticos\ne indução de vômito são estratégias para manter o peso e\na forma corporal. O exercício também é uma estratégia\npara perder e controlar o peso, sendo praticado de maneira\nritualizada e excessiva. O objetivo é alcançar um corpo\nideal condizente com os padrões de beleza, eliminando as\npoucas calorias que o sujeito se permite ingerir.\n\nCUMMING, G. et al. Experiências e expectativas em práticas de atividades físicas de\npessoas com anorexia nervosa. Movimento, n. 2, 2009 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Uma causa determinante que contribui para a anorexia,\nvinculada ao exercício físico, é o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "busca por um modelo de corpo e beleza estereotipado socialmente.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "conjunto de fatores familiares, psicológicos e socioculturais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "utilização de medicamentos e dietas restritivas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "recorrência da provocação do vômito.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "medo exagerado de ganhar peso.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 70 - ENEM 2021",
+    "index": 70,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Existe um processo cada vez maior de globalização da\nmão de obra especializada. Isto é, não só da mão de obra\nespecializadíssima, mas da mão de obra que vem sendo\nexcepcionalmente requisitada no mundo inteiro e, portanto,\nnão seguirá as regras normais de leis de imigração, do\nsalário e das condições de trabalho.\n\nCASTELLS, M. A sociedade em rede. São Paulo: Paz e Terra, 1999.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "De acordo com o texto, na globalização, o tratamento ao\nmigrante laboral condiciona-se pelo(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "origem nacional.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "padrão financeiro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "pertencimento étnico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "desemprego estrutural.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "qualificação profissional.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

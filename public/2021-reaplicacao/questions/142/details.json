@@ -1,0 +1,45 @@
+{
+    "title": "Questão 142 - ENEM 2021",
+    "index": 142,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma operadora de telefonia oferece cinco planos de\nserviços. Em cada plano, para cada mês, o cliente paga\num valor V que lhe dá direito a telefonar por M minutos\npara clientes da mesma operadora. Quando a duração\ntotal das chamadas para clientes da mesma operadora\nexcede M minutos, é cobrada uma tarifa T1 por cada\nminuto excedente nesse tipo de chamada. Além disso,\né cobrado um valor T2, por minuto, nas chamadas para\nclientes de outras operadoras, independentemente do\nfato de os M minutos terem ou não sido usados. A tabela\napresenta o valor de V, M, T1 e T2 para cada um dos\n\nA\n\nB\n\n![](https://enem.dev/2021-reaplicacao/questions/142/a97e0565-b0d7-4c18-8510-ef7bca505481.png)\n\nC\n\nD\n\nE",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/142/a97e0565-b0d7-4c18-8510-ef7bca505481.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Se um cliente dessa operadora planeja telefonar\ndurante 75 minutos para amigos da mesma operadora e\n50 minutos para amigos de outras operadoras, o plano\nque ele deverá escolher, a fim de pagar menos, é o",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Plano A.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Plano B.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Plano C.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Plano D.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Plano E.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

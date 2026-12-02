@@ -1,0 +1,45 @@
+{
+    "title": "Questão 54 - ENEM 2021",
+    "index": 54,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Entre as muitas batalhas, destaca-se aquela voltada\npara a dessegregação dos ônibus de Montgomery,\nAlabama. O estopim foi a prisão da costureira Rosa\nParks, que se recusou a ceder seu assento a um homem\nbranco. O boicote aos ônibus teve início em dezembro\nde 1955. A população negra preferia andar quilômetros\na pé, todos os dias, a sofrer as humilhações de um\ntransporte segregado.\n\nDisponível em: http://cienciahoje.uol.com.br. Acesso em: 30 mar. 2015 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/54/08265f07-6994-401e-9e1b-6960578b61be.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "O tema do texto refere-se a um movimento social que,\nna longa duração da história norte-americana, exigia a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "concretização de princípios socialistas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "abolição do trabalho compulsório.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "proteção da militância política.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "legitimação do voto feminino.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/54/08265f07-6994-401e-9e1b-6960578b61be.png",
+            "isCorrect": true
+        }
+    ]
+}

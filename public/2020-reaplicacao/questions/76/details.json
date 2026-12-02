@@ -1,0 +1,43 @@
+{
+    "title": "Questão 76 - ENEM 2020",
+    "index": 76,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Doze mil quilômetros separam Acra, a capital de\nGana, do Vale do Silício, Califórnia, Estados Unidos,\ncentro da revolução tecnológica do século XXI. Há, no\nentanto, outra distância maior do que a geográfica. Acra\ne o Vale do Silício estão no extremo de um ciclo de vida.\nComputadores, tablets e celulares nascem da cabeça de\nnerds sob o sol californiano e morrem e são descompostos\nno distrito de Agbogbloshie, periferia africana.\n\nLOPES, K. O lixão pontocom da África. Disponível em:\n\nwww.cartacapital.com.br. Acesso em: 10 abr. 2015.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A situação descrita é um exemplo de um modelo de desenvolvimento tecnológico que revela um processo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "diminuição de empregos formais na área de reciclagem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "redução do consumo consciente entre as nações envolvidas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "negligenciamento da logística reversa por esse setor industrial.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "desmantelamento das propostas de tratamento dos resíduos sólidos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desestruturação dos serviços de assistência técnica em países emergentes.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

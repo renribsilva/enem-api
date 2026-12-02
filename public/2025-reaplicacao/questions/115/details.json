@@ -1,0 +1,45 @@
+{
+    "title": "Questão 115 - ENEM 2025",
+    "index": 115,
+    "year": 2025,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "O manual de uso e instalação de um aquecedor solar traz,\n\n![](https://enem.dev/2025-reaplicacao/questions/115/a8765837-4b91-4256-be0c-8deb42c42c0c.png)\n\nA potência de apoio refere-se à potência de um resistor,\ninstalado no interior do reservatório, que serve para aquecer a\nágua nos dias nublados e chuvosos. Considere que esse resistor\né acionado quando a água atinge uma temperatura de 25 °C\ne é desligado quando a temperatura atinge 35 °C. Considere o\ncalor específico da água igual a 1 000 cal ⋅ kg⁻¹ ⋅ °C⁻¹, 1 cal igual\na 4,2 joules e a densidade da água equivalente a 1 kg ⋅ L⁻¹.",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/115/a8765837-4b91-4256-be0c-8deb42c42c0c.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Com o reservatório cheio, a quantidade de energia dissipada\nnesse resistor, em watt-hora, é mais próxima de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,1 × 10³ Wh.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2,0 × 10³ Wh.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "4,7 × 10³ Wh.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "4,2 × 10⁴ Wh.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "1,7 × 10⁷ Wh.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

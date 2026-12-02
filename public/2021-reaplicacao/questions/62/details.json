@@ -1,0 +1,43 @@
+{
+    "title": "Questão 62 - ENEM 2021",
+    "index": 62,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Alguns escravos morreram em consequência da\nviolência essencial à sua captura na África, muitos outros\nnas jornadas entre os lugares que habitavam no interior\ne os portos dos oceanos Atlântico e Índico, ou enquanto\naguardavam o embarque, muito mais ainda no mar,\noutros nos mercados de escravos brasileiros, e mais\nainda durante o processo de ajustamento físico e mental\nao sistema escravista no Brasil.\n\nCONRAD, R. E. Tumbeiros: o tráfico de escravos para o Brasil.\nSão Paulo: Brasiliense, 1985.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "As formas de violência relacionadas ao tráfico negreiro no\nBrasil colonial destacadas no texto derivam da",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "intensificação do expansionismo ultramarino.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "exploração das atividades indígenas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "supressão da catequese jesuítica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "extinção dos contratos comerciais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "contração da economia ibérica.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

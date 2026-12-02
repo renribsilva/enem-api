@@ -1,0 +1,43 @@
+{
+    "title": "Questão 89 - ENEM 2021",
+    "index": 89,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Os verdadeiros filósofos, tornados senhores da cidade,\nsejam eles muitos ou um só, desprezam as honras como\nas de hoje, por julgá-las indignas de um homem livre e sem\nvalor algum, mas, ao contrário, têm em alta conta a retidão\ne as honras que dela decorrem e, julgando a justiça como\nalgo muito importante e necessário, pondo-se a serviço\ndela e fazendo-a crescer, administram sua cidade.\n\nPLATÃO. A República. São Paulo: Martins Fontes, 2006 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "No contexto da filosofia platônica, o texto expressa uma\nperspectiva aristocrática acerca do exercício do poder,\numa vez que este é legitimado pelo(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "prática da virtude.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "consenso da elite.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "decisão da maioria.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "riqueza do indivíduo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "pertencimento de sangue.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

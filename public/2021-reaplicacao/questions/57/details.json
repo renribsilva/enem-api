@@ -1,0 +1,43 @@
+{
+    "title": "Questão 57 - ENEM 2021",
+    "index": 57,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Os agrotóxicos estão entre os principais instrumentos do atual modelo da agricultura brasileira, centrado em ganhos\nde produtividade. Tendem a acumular-se no solo e na biota, e seus resíduos podem chegar às águas superficiais, por\nescoamento, e às subterrâneas, por lixiviação. O uso intensivo dos agrotóxicos está associado a agravos à saúde da\npopulação, tanto dos consumidores dos alimentos quanto dos trabalhadores que lidam diretamente com os produtos,\nà contaminação de alimentos e à degradação do meio ambiente.\n\nIBGE. Indicadores de desenvolvimento sustentável:",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Uma ação com potencial para atenuar os problemas socioambientais apresentados é a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "adoção de energias limpas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "fiscalização de fontes hídricas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "utilização de controle biológico.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "formação de cooperativas rurais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "conservação de parques naturais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

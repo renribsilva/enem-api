@@ -1,0 +1,43 @@
+{
+    "title": "Questão 116 - ENEM 2021",
+    "index": 116,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Um marceneiro esqueceu um pacote de pregos ao\nrelento, expostos à umidade do ar e à chuva. Com isso,\nos pregos de ferro, que tinham a massa de 5,6 g cada,\nacabaram cobertos por uma camada espessa de ferrugem\n(Fe₂O₃ ·H₂O), uma substância marrom insolúvel, produto\nda oxidação do ferro metálico, que ocorre segundo a\nequação química:\n\n2 Fe (s) + 3_ O (g) + H O (l) —→→ Fe O ·H O (s)\n\n232",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "2²\nConsidere as massas molares (g/mol): H = 1; O = 16;\nFe = 56.\nQual foi a massa de ferrugem produzida ao se oxidar a\nmetade (50%) de um prego?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "4,45 g",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "8,90 g",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "17,80 g",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "72,00 g",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "144,00 g",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "title": "Questão 176 - ENEM 2021",
+    "index": 176,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Coloquei uma pizza no forno às 8 h, momento em que\no cachorro saiu para o quintal. Após 15 minutos, o telefone\ntocou, atendi e fiquei 4 minutos conversando. Ah, lembrei\nque, 5 minutos antes de o telefone tocar, meu vizinho tocou\na campainha, eu atendi e ele disse que iria pegar uma\nencomenda no correio. Eu pedi para que ele pegasse a\nminha também. Nossa conversa durou 3 minutos e, após\n30 minutos, ele voltou com a minha encomenda. Eu abri a\nporta para atendê-lo, quando o cachorro aproveitou para\nentrar em casa. Nossa conversa durou apenas 2 minutos,\nmas a pizza não queimou, porque eu já tinha tirado do\nforno 15 minutos antes de me despedir do vizinho.\n\nOs quadrinhos, dispostos em ordem aleatória,\nrepresentam momentos da situação descrita e formam a\nbase do raciocínio usado para determinar o tempo que a\npizza ficou no forno.\n\n1 2\n\n![](https://enem.dev/2021-reaplicacao/questions/176/370ab5ae-b0e2-4516-b417-5d78e83b6fa2.png)\n\n3 4\n\n![](https://enem.dev/2021-reaplicacao/questions/176/87731cab-2bc5-48e8-88a3-88f78ac8fbf0.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/176/370ab5ae-b0e2-4516-b417-5d78e83b6fa2.png",
+        "https://enem.dev/2021-reaplicacao/questions/176/87731cab-2bc5-48e8-88a3-88f78ac8fbf0.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": null,
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "ordem cronológica das ações relatadas no texto,",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2; 4; 3; 5; 1.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "5; 3; 4; 2; 1.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "5; 4; 3; 1; 2.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "5; 4; 3; 2; 1.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

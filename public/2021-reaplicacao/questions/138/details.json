@@ -1,0 +1,43 @@
+{
+    "title": "Questão 138 - ENEM 2021",
+    "index": 138,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um ciclista faz um treino para uma prova, em um\ncircuito oval, cujo percurso é de 800 m. Nesse treino,\nrealiza 20 voltas. Ele divide seu treino em 3 etapas.\nNa primeira etapa, inicializa seu cronômetro e realiza\nas cinco primeiras voltas com velocidade média de\n4 m/s. Na segunda etapa, faz mais cinco voltas, mas com\nvelocidade média 25% maior que a da etapa anterior.\nNa última etapa, finaliza o treino mantendo a velocidade\nmédia da primeira etapa.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Ao final do treino, o cronômetro estará marcando, em\nsegundo,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2 600.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2 800.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3 000.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "3 800.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "4 000.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

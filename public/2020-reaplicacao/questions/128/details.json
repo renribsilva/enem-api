@@ -1,0 +1,45 @@
+{
+    "title": "Questão 128 - ENEM 2020",
+    "index": 128,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Nos chuveiros elétricos, a água entra em contato com\numa resistência aquecida por efeito Joule. A potência\ndissipada pelo aparelho varia em função da tensão à qual\nestá ligado e do valor da resistência elétrica escolhida\ncom a chave seletora. No quadro estão indicados valores\nde tensão e as possíveis resistências para cinco modelos\nde chuveiro. Nesse quadro, o valor das resistências é\n\nA\n\nB\n\n![](https://enem.dev/2020-reaplicacao/questions/128/855a4b20-cb9f-4542-86f6-018c2b4895ae.png)\n\nC\n\nD\n\nE",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/128/855a4b20-cb9f-4542-86f6-018c2b4895ae.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Qual chuveiro apresenta a maior potência elétrica?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "A",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "B",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "C",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "D",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "E",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

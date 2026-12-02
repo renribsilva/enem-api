@@ -1,0 +1,43 @@
+{
+    "title": "Questão 26 - ENEM 2020",
+    "index": 26,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Um dos aspectos essenciais da mídia virtual é a\ncentralidade da escrita, pois a tecnologia digital depende\ntotalmente da escrita. Assim, nesta era eletrônica não se\npode mais postular como propriedade típica da escrita\na relação assíncrona, caracterizada pela defasagem\ntemporal entre produção e recepção, pois os bate-papos\nvirtuais são síncronos, ou seja, realizados em tempo real\ne essencialmente escritos. Assim, se com o telefonema\ntornou-se um dia impossível continuar postulando a\ncopresença física dos interlocutores como característica\nexclusiva da oralidade, já que era possível interagir\noralmente estando em espaços diversos, hoje se retira\ndela também a concomitância temporal.\n\nMARCUSCHI, L. A. Disponível em: http://www.progesp.ufba.br. Acesso em: 9 jul. 2012.\n\n2ª aplicação\nLC - 1° dia | Caderno 1 - AZUL - Página 12",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "O trecho discute algumas mudanças que surgiram com os avanços das tecnologias de comunicação e informação, fazendo uma comparação entre o telefonema e os bate-papos virtuais. Ao comparar esses dois meios de comunicação, constata-se que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "tanto a escrita quanto a oralidade, atualmente, são modalidades realizadas sempre em tempo real.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "tanto o telefonema quanto o bate-papo virtual são considerados gêneros com características exclusivas da oralidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "enquanto o telefonema exige a presença física dos interlocutores, o bate-papo virtual não apresenta essa característica.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "tanto o telefonema quanto o bate-papo virtual mudaram algumas concepções sobre a oralidade e a escrita: essa quanto ao tempo e aquela quanto ao espaço.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "enquanto a conversação não mais exige que os interlocutores estejam no mesmo local graças ao advento do telefone, os bate-papos virtuais não têm mais a escrita como essencial.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 1 - ENEM 2021",
+    "index": 1,
+    "year": 2021,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "No se raje, chicanita (para Missy Anzaldúa)\nNo se raje, mi prietita,\napriétese la faja aguántese.\nSu linaje es antiquísimo,\nsus raíces como las de los mesquites,\nbien plantadas, horadando bajo tierra\na esa corriente, el alma de tierra madre —\ntu origen.\n[…]\nY sí, nos han quitado las tierras.\nYa no nos queda ni el camposanto\ndonde enterraron a Don Urbano tu vis-visabuelo.\nTiempos duros como pastura los cargamos\nderechitas caminamos.\nPero nunca quitarán ese orgullo\nde ser mexicana — chicana — tejana\nni el espíritu indio.\nY cuando los gringos se acaban —\nmira como se matan unos a los otros —\naquí vamos a parecer\nQuizá muriéndonos de hambre como siempre\npero una nueva especie\npiel entre negra y bronces\nsegunda pestaña bajo la primera\ncon el poder de mirar al sol ojos desnudos.\nY vivas, m’ijita, retevivas.\n\nANZALDÚA, G. Borderlands/la frontera: the new mestiza.\nSan Francisco: Aunt Lute Books, 1987 (fragmento).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O poema expressa os sentimentos de uma chicana nos\nEstados Unidos. Nesse cenário, o eu lírico faz um apelo\nfundamentado na",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "criação de uma sociedade chicana livre das dificuldades.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "necessidade dos chicanos de valorizarem suas origens.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "possibilidade de recuperação das terras chicanas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "morte de chicanos pela ganância dos invasores.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "revolta contra a atitude resignada dos chicanos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

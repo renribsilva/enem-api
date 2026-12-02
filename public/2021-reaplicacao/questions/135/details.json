@@ -1,0 +1,43 @@
+{
+    "title": "Questão 135 - ENEM 2021",
+    "index": 135,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Uma das principais vítimas do acelerado processo\nde deterioração causado pela poluição e pela pesca\npredatória nos oceanos são os recifes, que estão\nencontrando nas modernas impressoras 3D um poderoso\naliado para sua recuperação. Cópias quase perfeitas de\nrecifes produzidas em laboratório estão sendo colocadas\nno fundo dos mares para recompor o que foi destruído.\nAs primeiras unidades estão submersas há quase um\nano e já foram povoadas por peixes, algas e milhares\nde outras espécies marinhas que dependem dos recifes\npara se alimentar e procriar.\n\nNUNES, A. C. Natureza recriada em impressora 3D. Disponível em: www.istoe.com.br.\nAcesso em: 25 jun. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Essa nova técnica para a proliferação das algas é\necologicamente importante porque esses organismos",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "são autótrofos, atuando como base da cadeia alimentar marinha.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "atuam como consumidores, possibilitando a continuidade alimentar no hábitat.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "apresentam diferentes pigmentos, promovendo diversidades de cores nos recifes artificiais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "produzem substâncias gelatinosas, mantendo a integridade dos ninhos existentes nos recifes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "são decompositores de parte dos recifes artificiais, formando cavidades que servirão de ninhos para animais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

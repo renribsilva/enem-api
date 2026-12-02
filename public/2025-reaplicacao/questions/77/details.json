@@ -1,0 +1,43 @@
+{
+    "title": "Questão 77 - ENEM 2025",
+    "index": 77,
+    "year": 2025,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O clima no Antropoceno\n\nSe o aquecimento global aumentar pelo menos 2 °C,\nas projeções para uma ampla área do Brasil é de mais\nchuvas concentradas. No Sudeste e no Sul, onde vive 60% da\npopulação brasileira, tem ocorrido um aumento claro no nível\nde pluviosidade média e de episódios extremos de chuvas\ndesde os anos 1960, tendências que devem se intensificar nas\npróximas décadas caso o planeta aqueça 2 °C.\n\nPIVETTA, M. Revista Pesquisa Fapesp, n. 307, set. 2021 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O problema apontado no texto demanda o planejamento das cidades para",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "diversificar parques industriais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "reestruturar redes de drenagem.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "redimensionar áreas de comércio.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "padronizar modais de transporte público.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "flexibilizar regras de verticalização urbana.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

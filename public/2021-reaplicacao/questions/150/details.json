@@ -1,0 +1,45 @@
+{
+    "title": "Questão 150 - ENEM 2021",
+    "index": 150,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "A senha de um cofre é uma sequência formada por\noito dígitos, que são algarismos escolhidos de 0 a 9.\nAo inseri-la, o usuário se esqueceu dos dois últimos\ndígitos que formam essa senha, lembrando somente\nque esses dígitos são distintos.\nDigitando ao acaso os dois dígitos esquecidos, a\nprobabilidade de que o usuário acerte a senha na primeira\ntentativa é",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/150/5b08bcab-80cd-49f7-9678-3d9b2e56a8d0.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "__",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/150/5b08bcab-80cd-49f7-9678-3d9b2e56a8d0.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "__",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "__",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "___ 100",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "___ 100",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

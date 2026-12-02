@@ -1,0 +1,43 @@
+{
+    "title": "Questão 15 - ENEM 2017",
+    "index": 15,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "— Recusei a mão de minha filha, porque o senhor é...\nfilho de uma escrava.\n\n— Eu?\n\n— O senhor é um homem de cor!... Infelizmente esta\né a verdade...\n\nRaimundo tornou-se lívido. Manoel prosseguiu, no fim\nde um silêncio:\n\n— Já vê o amigo que não é por mim que lhe recusei\nAna Rosa, mas é por tudo! A família de minha mulher\nsempre foi muito escrupulosa a esse respeito, e como ela\né toda a sociedade do Maranhão! Concordo que seja uma\nasneira; concordo que seja um prejuízo tolo! O senhor\nporém não imagina o que é por cá a prevenção contra os\nmulatos!... Nunca me perdoariam um tal casamento; além\ndo que, para realizá-lo, teria que quebrar a promessa que\nfiz a minha sogra, de não dar a neta senão a um branco\nde lei, português ou descendente direto de portugueses!\n\nAZEVEDO, A. O mulato. São Paulo: Escala, 2008.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Influenciada pelo ideário cientificista do Naturalismo,\na obra destaca o modo como o mulato era visto pela\nsociedade de fins do século XIX. Nesse trecho, Manoel\ntraduz uma concepção em que a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "miscigenação racial desqualificava o indivíduo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "condição econômica anulava os conflitos raciais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "discriminação racial era condenada pela sociedade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "escravidão negava o direito da negra à maternidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "união entre mestiços era um risco à hegemonia dos brancos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

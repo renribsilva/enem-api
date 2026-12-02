@@ -1,0 +1,43 @@
+{
+    "title": "Questão 20 - ENEM 2021",
+    "index": 20,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "O esporte moderno, como o futebol, desenvolve-\n-se, nos dias de hoje, com base nos princípios da\nsociedade moderna ocidental, industrializada nos\nmoldes capitalistas. Ele é uma instância da ação do\npoder econômico e do poder político, figurando também\nno rol dos instrumentos de manutenção da ordem\nvigente e da manobra e comunicação com as massas.\n\nPAULA, H. E. Cabeça de ferro, peito de aço, perna de pau: a construção do corpo\nesportista brincante. Motriz, n. 2, 1996 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Jogadores e jogadoras podem se tornar elementos\ntransformadores das ordens esportiva e social, na medida\nem que exerçam festivamente a sua criatividade para",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "desempenharem sua prática de forma competitiva.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "fazerem o futebol ser considerado como um “esporte",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "do povo”. realizarem profi ssionalmente o desempenho de suas",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "atividades. produzirem materiais esportivos específi cos à sua",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "prática. expressarem criticamente as suas opiniões em relação ao futebol.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

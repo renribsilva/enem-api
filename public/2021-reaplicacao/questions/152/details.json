@@ -1,0 +1,43 @@
+{
+    "title": "Questão 152 - ENEM 2021",
+    "index": 152,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Uma loja que vende tintas tem uma máquina que efetua misturas de variadas cores para obter diferentes\ntonalidades. Um cliente havia comprado 7 litros de tinta de uma tonalidade, proveniente da mistura das cores verde e\nbranco, na proporção de 5 para 2, respectivamente. Tendo sido insuficiente a quantidade de tinta comprada, o cliente\nretorna à loja para comprar mais 3,5 litros da mesma mistura de tintas, com a mesma tonalidade que havia comprado\nanteriormente.\nA quantidade de tinta verde, em litro, que o funcionário dessa loja deverá empregar na mistura com a tinta branca para\nconseguir a mesma tonalidade obtida na primeira compra é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,4.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "1,5.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "1,7.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "2,3.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "2,5.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

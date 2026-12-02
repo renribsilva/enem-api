@@ -1,0 +1,45 @@
+{
+    "title": "Questão 125 - ENEM 2021",
+    "index": 125,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "O Brasil possui um nível de irradiação solar tão alto\nque mesmo no local menos ensolarado do país é possível\ngerar mais eletricidade solar que no local mais ensolarado\nda Alemanha, que investe muito no desenvolvimento e\nimplantação de plantas fotovoltaicas.\n\nNo ano de 2013, a quantidade de energia elétrica\ngerada em toda a Alemanha a partir de células solares,\ncuja eficiência média é de 15%, somou 30 000 GWh\nem uma área estimada de 170 km². Por sua vez, no\nchamado cinturão solar brasileiro, a irradiação chega\na atingir 2 200 kWh/m² anuais. Uma alternativa de\ngeração de energia elétrica nessa região é a instalação\nde células solares como as da Alemanha, que podem\nabastecer milhões de residências. No Brasil, nos últimos\nanos, o consumo médio residencial foi da ordem de\n2 000 kWh anuais.\n\nPIERRO, B. Para aproveitar o sol. Pesquisa Fapesp, n. 258, ago. 2017 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/125/713a5aea-50bc-474f-8529-622aad9d6d25.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O número de residências, em milhões, que poderiam\nser abastecidas caso fossem instalados, no cinturão\nsolar brasileiro, painéis solares com área e eficiência\nequivalentes aos utilizados na Alemanha é mais\npróximo de:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2,3",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "15",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "28",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "56,1",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/125/713a5aea-50bc-474f-8529-622aad9d6d25.png",
+            "isCorrect": false
+        }
+    ]
+}

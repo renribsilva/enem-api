@@ -1,0 +1,43 @@
+{
+    "title": "Questão 51 - ENEM 2020",
+    "index": 51,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Por força da industrialização da cultura, desde o\ncomeço do filme já se sabe como ele termina, quem é\nrecompensado e, ao escutar a música, o ouvido treinado\né perfeitamente capaz, desde os primeiros compassos,\nde adivinhar o desenvolvimento do tema e sente-se feliz\nquando ele tem lugar como previsto.\n\nADORNO, T. W.; HORKHEIMER, M. Dialética do esclarecimento:\n\nfragmentos filosóficos. Rio de Janeiro: Jorge Zahar, 2009.",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A crítica ao tipo de criação mencionada no texto teve como alvo, no campo da arte, a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "burocratização do processo de difusão.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "valorização da representação abstrata.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "padronização das técnicas de composição.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "sofisticação dos equipamentos disponíveis.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "ampliação dos campos de experimentação.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

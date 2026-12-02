@@ -1,0 +1,43 @@
+{
+    "title": "Questão 5 - ENEM 2021",
+    "index": 5,
+    "year": 2021,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "Colección Material de Lectura: un acierto literario\nFetiche literario, documento histórico e instrumento de\niniciación a la lectura. Todo esto es la colección Material\nde Lectura de la UNAM, que desde hace 40 años ofrece\na los jóvenes “una probadita” de lo más representativo\nde la poesía, el cuento y el ensayo contemporáneos de\nIberoamérica.\n\nEstos pequeños folletos de colores, de 11 por\n20 centímetros, con un promedio de 45 páginas, han\nconquistado a diversas generaciones de jóvenes desde\n1977, año en que los lanzó la Coordinación de Difusión\nCultural de la máxima casa de estudios del país.\n\nY ahora, detalla en entrevista la escritora Rosa Beltrán\n(1960), la versión impresa se sigue vendiendo, “incluso se\nagota en las ferias del libro”, y la digital es la más leída en\neste formato en toda la universidad, con cinco millones de\nlectores frecuentes en su sitio de consulta gratuita.\n\nBAUTISTA, V. Disponível em: www.excelsior.com.mx. Acesso em: 24 ago. 2017.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Há mais de quatro décadas, a Universidade Nacional\nAutônoma do México (Unam) tem levado gerações de\nuniversitários à leitura de clássicos da literatura ibero-\n-americana por meio de sua coleção Material de Lectura.\nA esse respeito, conclui-se que esse texto tem a função de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "contextualizar historicamente a coleçãoMaterial de Lectura.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "definir o formato das publicações impressas no âmbito universitário.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "aumentar as vendas digitais das obras da coleção Material de Lectura.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "enfatizar a importância da realização de feiras de livros nas universidades.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "celebrar o êxito da coleçãoMaterial de Lectura no âmbito da universidade.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

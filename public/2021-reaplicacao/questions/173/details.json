@@ -1,0 +1,45 @@
+{
+    "title": "Questão 173 - ENEM 2021",
+    "index": 173,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "O rendimento de um carro bicombustível (abastecido\ncom álcool ou gasolina), popularmente conhecido como\ncarro flex, quando abastecido com álcool é menor do que\nquando abastecido com gasolina, conforme o gráfico,\nque apresenta o rendimento médio dos carros populares.\n\n![](https://enem.dev/2021-reaplicacao/questions/173/d4a28a0f-b00c-42a9-9285-7a4fd57bc2e8.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/173/d4a28a0f-b00c-42a9-9285-7a4fd57bc2e8.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Suponha que um cidadão fez uma viagem, cujo\npercurso foi de 1 009 km, em um carro popular flex,\ntendo abastecido o carro nos primeiros 559 km com\ngasolina e, no restante do percurso, com álcool.\nConsidere que no momento do abastecimento não\nhavia mais combustível no tanque.\nQual o valor mais próximo do rendimento médio do carro\nao concluir todo o percurso de 1 009 km?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "9,90 km/L",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "10,43 km/L",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "10,84 km/L",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "11,00 km/L",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "12,11 km/L",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

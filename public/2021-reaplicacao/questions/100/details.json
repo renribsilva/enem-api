@@ -1,0 +1,49 @@
+{
+    "title": "Questão 100 - ENEM 2021",
+    "index": 100,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/100/9e89c795-31b5-4343-a44d-930dd47a30d9.png",
+        "https://enem.dev/2021-reaplicacao/questions/100/9d8b4b36-9ee2-4abc-bf0b-4c2ba8567530.png",
+        "https://enem.dev/2021-reaplicacao/questions/100/2fa273a5-62fd-4fe3-a5d8-655a3b679904.png",
+        "https://enem.dev/2021-reaplicacao/questions/100/ca7a2d8e-2118-47df-a0e1-31f120669061.png",
+        "https://enem.dev/2021-reaplicacao/questions/100/e8f7906d-3f0b-4e44-abc7-7b72f8379924.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Grande parte da atual frota brasileira de veículos de\npasseio tem tecnologia capaz de identificar e processar\ntanto o etanol quanto a gasolina. Quando queimados, no\ninterior do motor, esses combustíveis são transformados\nem produtos gasosos, num processo com variação\nde entalpia menor que zero (∆H < 0). Esse processo\nnecessita de uma energia de ativação, a qual é fornecida\npor uma centelha elétrica.\nO gráfico que esboça a variação da energia potencial no\nprogresso da reação é representado por:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/100/9e89c795-31b5-4343-a44d-930dd47a30d9.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/100/9d8b4b36-9ee2-4abc-bf0b-4c2ba8567530.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/100/2fa273a5-62fd-4fe3-a5d8-655a3b679904.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/100/ca7a2d8e-2118-47df-a0e1-31f120669061.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/100/e8f7906d-3f0b-4e44-abc7-7b72f8379924.png",
+            "isCorrect": true
+        }
+    ]
+}

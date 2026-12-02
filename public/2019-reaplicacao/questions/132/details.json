@@ -1,0 +1,51 @@
+{
+    "title": "Questão 132 - ENEM 2019",
+    "index": 132,
+    "year": 2019,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "![](https://enem.dev/2019-reaplicacao/questions/132/5ba6a385-1da3-4c70-9a78-1a406ce6c4fc.png)\n\n![](https://enem.dev/2019-reaplicacao/questions/132/785710dc-ce25-49dd-a366-88ebe739a092.png)",
+    "files": [
+        "https://enem.dev/2019-reaplicacao/questions/132/5ba6a385-1da3-4c70-9a78-1a406ce6c4fc.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/785710dc-ce25-49dd-a366-88ebe739a092.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/35a7172e-9542-4e52-ae06-80baeaf063f4.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/213e53c7-28d6-46b8-a6ed-db3946365bcc.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/b57fe373-d7fe-41d9-b337-dc5a1276b3b7.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/37a380ca-4462-49e8-9bab-6783d40d6a1e.png",
+        "https://enem.dev/2019-reaplicacao/questions/132/99dd91d4-411d-4e1e-8e28-b0c886fcd5a5.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A representação gráfica da trajetória seguida pelo foguete, antes e depois de passar pelo ponto",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/132/35a7172e-9542-4e52-ae06-80baeaf063f4.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/132/213e53c7-28d6-46b8-a6ed-db3946365bcc.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/132/b57fe373-d7fe-41d9-b337-dc5a1276b3b7.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/132/37a380ca-4462-49e8-9bab-6783d40d6a1e.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2019-reaplicacao/questions/132/99dd91d4-411d-4e1e-8e28-b0c886fcd5a5.png",
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 82 - ENEM 2021",
+    "index": 82,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Ata Geral da Conferência de Bruxelas,\n2 de julho de 1890\n\nAs potências declaram que os meios mais eficazes\npara combater a escravatura no interior da África são os\nseguintes:\n\n1º — A organização progressiva dos serviços\nadministrativos judiciais, religiosos e militares nos\nterritórios da África, colocados sob a soberania ou sob\nprotetorado das nações civilizadas;\n\n2º — O estabelecimento gradual no interior, pelas\npotências de quem dependem os territórios, de estações\nfortemente ocupadas, de maneira que a sua ação\nprotetora ou repressiva possa se fazer sentir com eficácia\nnos territórios assolados pela caçada ao homem.\n\nDisponível em: www.fd.unl.pt. Acesso em: 21 jan. 2015.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "No contexto da colonização da África do século XIX, o\nrecurso ao argumento civilizatório apresentado no texto\nbuscava legitimar o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "estabelecimento de governos para a constituição de Estados nacionais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "submissão de espaços para alterar as relações de produção.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "delimitação de jurisdições para bloquear a expansão capitalista.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "defesa do continente para encerrar as contínuas guerras civis.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "reconhecimento da alteridade para preservar as práticas tribais.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

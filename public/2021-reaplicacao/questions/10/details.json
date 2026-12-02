@@ -1,0 +1,43 @@
+{
+    "title": "Questão 10 - ENEM 2021",
+    "index": 10,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\nA gestão da ignorância\nNovas tecnologias mudaram a forma de pensar, planejar\ne também de se relacionar dentro das empresas. Agora, o\nque vale é ter flexibilidade, colaboração, segurança digital\ne confiança nas relações. Mas quais são as oportunidades\npara crescer nesse ambiente cada vez mais disruptivo?\n\nCAMANHO, R. Revista da ESPN, n. 4, out.-nov.-dez. 2017 (adaptado).\n\nTEXTO II\n\nA falsa sensação de segurança\nO número de usuários cresce, e, paralelo a isso, a falsa\nsensação de que a conexão digital é completamente segura\ne livre de ameaças. Profissionais de TI têm enfrentado\nproblemas com falhas de segurança. E isso porque, em certos\ncenários, apenas um antivírus e/ou firewall bem configurados\nnão são mais suficientes para mitigar os riscos atuais.\n\nMOGAMI, S. Guia de produtos para infraestrutura de data centers.\nRTI Redes, Telecom e Instalações, n. 213, fev. 2018.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Ao abordarem a temática da tecnologia, os textos I e II\napresentam como ponto comum",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "o aumento dos riscos de disseminação de vírus.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "o incremento do número de usuários das redes sociais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "a falta de conhecimento para lidar com problemas da web.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "os avanços alcançados no campo da gestão de problemas de TI.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "a preocupação com a vulnerabilidade inerente ao ambiente digital.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

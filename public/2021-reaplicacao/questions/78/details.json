@@ -1,0 +1,43 @@
+{
+    "title": "Questão 78 - ENEM 2021",
+    "index": 78,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A “África” tem sido incessantemente recriada e\ndesconstruída. A “África” tem sido um ícone contestado,\ntem sido usada e abusada, tanto pela intelectualidade\nquanto pela cultura de massas; tanto pelo discurso da\nelite quanto pelo discurso popular sobre a nação e os\npovos que, supostamente, criaram e se misturaram\nno Novo Mundo; e, por último, tanto pela política\nconservadora como pela progressista.\n\nSANSONE, L. Da África ao afro: uso e abuso da África entre os intelectuais e na cultura\npopular brasileira durante o século XX. Afro-Ásia, v. 27, 2002.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "As diferentes significações atribuídas à África, citadas no\ntexto, são consequências do(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "identidade folclórica da população.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "desenvolvimento científico da região.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "multiplicidade linguística do território.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "desconhecimento histórico do continente.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "invisibilidade antropológica da comunidade.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

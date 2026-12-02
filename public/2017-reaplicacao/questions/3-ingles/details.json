@@ -1,0 +1,45 @@
+{
+    "title": "Questão 3 - ENEM 2017",
+    "index": 3,
+    "year": 2017,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/3-ingles/004bddd3-c02d-486e-9517-cd312dc076c2.png)\n\nDisponível em: www.time.com. Acesso em: 30 jul. 2012 (adaptado).",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/3-ingles/004bddd3-c02d-486e-9517-cd312dc076c2.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "A proposta da capa da revista, associando aspectos verbais e visuais, transmite a seguinte mensagem:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "O combate aos problemas decorrentes do aquecimento global é visto como uma guerra.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "O aquecimento global é mundialmente considerado um problema insuperável e irreversível.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "O problema do aquecimento global poderá ser solucionado com a ajuda do Exército.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "As grandes guerras provocaram devastação, o que contribuiu para o aquecimento global.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "O Exército está trabalhando no processo de reposição de árvores em áreas devastadas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

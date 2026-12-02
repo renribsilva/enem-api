@@ -1,0 +1,45 @@
+{
+    "title": "Questão 29 - ENEM 2025",
+    "index": 29,
+    "year": 2025,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2025-reaplicacao/questions/29/fb0a72c7-4cb3-473a-8c66-42a22af2da53.png)\n\nDAHMER, A. Disponível em: https://cartum.folha.uol.com.br. Acesso em: 2 jan. 2024 (adaptado).",
+    "files": [
+        "https://enem.dev/2025-reaplicacao/questions/29/fb0a72c7-4cb3-473a-8c66-42a22af2da53.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Ao retratar as plataformas de busca de relacionamento virtual, essa tirinha articula linguagem verbal e não verbal para",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "destacar padrões de relacionamentos amorosos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "nivelar as atitudes de usuários de aplicativo na internet.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "questionar o uso excessivo de aplicativos de encontros.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "criticar comportamentos superficiais na sociedade atual.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "provocar reflexão sobre a veracidade das informações on-line.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

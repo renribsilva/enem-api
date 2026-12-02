@@ -1,0 +1,43 @@
+{
+    "title": "Questão 29 - ENEM 2021",
+    "index": 29,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Piquititim\nSe eu fosse um passarim\nDestes bem avoadô\nDestes bem piquititim\nAssim que nem beija-flor\nAvoava do gaim e assentava sem assombro\nNas grimpinha do seu ombro\nMode beijá seus beicim\nE se ocê deixasse as veiz\nCom um fio do seu cabelim\nNo prazo de quaiz um mês\nEu fazia nosso nin\nAí sei que dessa veiz\nEm poquim tempo dispoiz\nNóis largava de ser dois\nPra ser quatro, cinco ou seis\n\nCARNEIRO, H.; MORAIS, J. E. Disponível em: www.palcomp3.com.br. Acesso em: 3 jul. 2019.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "A estratégia linguística predominante na configuração\nregional da linguagem representada na letra de canção é o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "ausência da marca de concordância nominal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "redução da sílaba final de determinadas palavras.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "emprego de vocabulário característico da fauna brasileira.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "uso da regra variável de concordância verbal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "supressão do R na sílaba final dos vocábulos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

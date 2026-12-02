@@ -1,0 +1,43 @@
+{
+    "title": "Questão 4 - ENEM 2021",
+    "index": 4,
+    "year": 2021,
+    "language": "espanhol",
+    "discipline": "linguagens",
+    "context": "Dobru, mi Suriname, nuestro Caribe\nUn profesor de holandés, idioma oficial de Suriname,\nno cesaba de hacer, en una de las clases, sarcásticos\ncomentarios en detrimento de la lengua popular de sus\nhabitantes, el Sranantongo, asegurando que era demasiado\npobre para escribir en ella poesía. El entonces estudiante\nde secundaria, indignado con las injustas censuras que le\ndolían bien hondo, le llevó al otro día un poema, escrito por\nél en ese código lingüístico, que desmentían las absurdas\naseveraciones del censor. La abuela del joven bardo\nmontó en cólera cuando supo que los versos se referían a\nsu supuesta muerte aunque terminó divirtiéndose mucho\nalegando que el nieto la había matado en vida.\n\nLos rasgos del carácter, ya se sabe, se dejan ver desde\nla infancia y Robin “Dobru” Raveles, quien se convertiría\ndespués en un ferviente luchador por la identidad cultural\ny política de Suriname, y más tarde en el Poeta Nacional\nde ese país caribeño, anunciaba con sus actos, desde\nsu niñez, que sería un hombre singular. La vida de este\nescritor, que a tres meses de obtener su título universitario\nde Derecho fue expulsado de la carrera por lanzar críticas\nal gobierno colonialista que dominaba su país, e internado\npor esa causa en prisión, ha sido recogida por la doctora\nCynthia Abrahams en el título Robin “Dobru” Raveles, que\ntuvo por estos días, en la Feria Internacional del Libro de La\nHabana, su espacio en la Sala Nuestra América para ser\npresentado, siendo ello la primera participación de Suriname\nen el evento.\n\nSAUTIÉ RODRÍGUEZ, M. Disponível em: www.granma.cubaweb.cu.\nAcesso em: 20 fev. 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O texto traz alguns apontamentos biográficos sobre Robin\n“Dobru” Raveles, poeta nacional do Suriname. Segundo\nesses apontamentos, a criação poética de “Dobru” foi\nmarcada pela",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "obra literária de sua avó na língua surinamesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "orientação surgida na Feira do Livro de Havana.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "valorização do Sranantongo como língua de cultura.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "defesa dos aportes da presença colonial holandesa.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "injustiça do bloqueio econômico padecido por Cuba.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

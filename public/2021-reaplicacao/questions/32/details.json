@@ -1,0 +1,43 @@
+{
+    "title": "Questão 32 - ENEM 2021",
+    "index": 32,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Uma coisa ninguém discute: se Zacarias morreu, o\nseu corpo não foi enterrado.\n\nA única pessoa que poderia dar informações certas\nsobre o assunto sou eu. Porém estou impedido de\nfazê-lo porque os meus companheiros fogem de mim,\ntão logo me avistam pela frente. Quando apanhados\nde surpresa, ficam estarrecidos e não conseguem\narticular uma palavra.\n\nEm verdade morri, o que vem ao encontro da\nversão dos que creem na minha morte. Por outro\nlado, também não estou morto, pois faço tudo o que\nantes fazia e, devo dizer, com mais agrado do que\nanteriormente.\n\nRUBIÃO, M. O pirotécnico Zacarias. São Paulo: Ática, 1974.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Murilo Rubião é um expoente da narrativa fantástica na\nliteratura brasileira. No fragmento, a singularidade do\nmodo como o autor explora o absurdo manifesta-se no(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "expressão direta e natural de uma situação insólita.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "relato denso e introspectivo sobre a experiência da morte.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "efeito paradoxal da irregularidade na organização temporal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "discrepância entre a falta de emotividade e o evento angustiante.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "alternância entre os pontos de vista do narrador e do personagem.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

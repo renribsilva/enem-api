@@ -1,0 +1,43 @@
+{
+    "title": "Questão 119 - ENEM 2020",
+    "index": 119,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Um anatomista vegetal, examinando os tecidos de\numa espécie de angiosperma, evidenciou a presença de:\n\nI.\nepiderme com cutícula fina;\n\nII.\t aerênquima bem desenvolvido;\n\nIII.\t feixes vasculares pouco desenvolvidos;\n\nIV.\t estômatos na face superior das folhas.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Em que local pode ser encontrado esse vegetal?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Em uma restinga, ambiente com solo arenoso e alta",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Em um ambiente aquático, onde há grande",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "No cerrado, ambiente com solo pobre em nutrientes e",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Em uma floresta, ambiente com boa disponibilidade",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Em um afloramento rochoso, ambiente com pouco",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

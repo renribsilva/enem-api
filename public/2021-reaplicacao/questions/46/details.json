@@ -1,0 +1,43 @@
+{
+    "title": "Questão 46 - ENEM 2021",
+    "index": 46,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "A riqueza que fez de Manaus uma cidade cosmopolita\nfoi gerada por uma árvore da floresta, a seringueira. No final\ndo século XIX, a borracha, flexível e à prova-d’água, causou\nfuror em um mundo em plena expansão industrial, mas\nacostumado a lidar apenas com madeira e ferro. O látex,\nsuco que emana da seringueira e é a matriz da borracha,\nrespondia em 1920 por um quarto de todas as exportações\nbrasileiras e saía daAmazônia em barcos a vapor direto para\na Europa e os Estados Unidos, onde fábricas produziam de\nespartilho a mola para porta e zepelins.\n\nNational Geographic, n. 143, fev. 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "A atividade econômica mencionada no texto propiciou\nao Brasil e à Europa desempenhar, respectivamente, os\npapéis de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "instrutor de mão de obra estrangeira — formador de profissionais especializados.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "fornecedor de produtos manufaturados — distribuidor da produção artesanal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "renovador de técnicas extrativistas — despachador de insumos industriais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "provedor de matéria-prima — produtor de inovação tecnológica.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "criador de trocas comerciais — inventor de câmbios mercantis.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

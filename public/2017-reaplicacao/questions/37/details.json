@@ -1,0 +1,43 @@
+{
+    "title": "Questão 37 - ENEM 2017",
+    "index": 37,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Inspiração no lixo\n\nO paulistano Jaime Prades, um dos precursores do\ngrafite e da arte urbana, chegou ao lixo por sua intensa\nrelação com as ruas de São Paulo. “A partir da década\nde 1980, passei a perceber o desastre que é a ecologia\nurbana. Quando a gente fala em questão ambiental,\nsempre se refere à natureza, mas a crise ambiental\nurbana é forte”, diz Prades. Inspirado pela obra de\nFrans Krajcberg, há quatro anos Jaime Prades decidiu\nconstruir uma árvore gigante no Parque do Ibirapuera\nou em outro local público, feita com sobras de madeira\ngarimpadas em caçambas. “Elas são como os intestinos\nda cidade, são vísceras expostas”, conta Prades. “Percebi\nque cada pedaço de madeira carregava a memória\nda árvore de onde ela veio. Percebi que não estava só\nreciclando, e sim resgatando”. Sua árvore gigante ainda\nnão vingou, mas a ideia evoluiu. Agora, ele pretende criar\numa plataforma na internet para estimular outros artistas a\nfazer o mesmo. “Teríamos uma floresta virtual planetária,\nna qual se colocariam essas questões de forma poética,\ncriando uma discussão enriquecedora.”\n\nVIEIRA, A. National Geographic Brasil, n. 65-A, 2015.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O texto tematiza algumas transformações das funções da\narte na atualidade. No trabalho citado, do artista Jaime\nPrades, considera-se a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "reflexão sobre a responsabilidade ambiental do homem.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "valorização da poética em detrimento do conteúdo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "preocupação com o belo encontrado na natureza.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "percepção da obra como suporte da memória.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "reutilização do lixo como forma de consumo.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

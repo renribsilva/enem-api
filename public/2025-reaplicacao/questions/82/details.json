@@ -1,0 +1,43 @@
+{
+    "title": "Questão 82 - ENEM 2025",
+    "index": 82,
+    "year": 2025,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Sem negar que Deus prevê todos os acontecimentos futuros,\nentretanto nós queremos livremente aquilo que queremos.\nPorque, se o objeto da presciência divina é a nossa vontade,\né essa mesma vontade assim prevista que se realizará. Haverá,\npois, um ato de vontade livre, já que Deus vê esse ato livre com\nantecedência.\n\nAGOSTINHO. O livre-arbítrio. São Paulo: Paulus, 1995 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Refletindo sobre o Deus onisciente e suas criaturas, o autor sustenta a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "existência do saber divino em cooperação com o conhecimento humano.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "prevalência da liberdade humana diante da facticidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "precedência da cognição transcendental sobre o agir humano.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "conformação da natureza humana perante os acontecimentos no mundo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "autonomia do indivíduo a despeito das necessidades inerentes à condição humana.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 104 - ENEM 2021",
+    "index": 104,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Alguns recipientes de cozinha apresentam\ncondutividade térmica apropriada para acondicionar e\nservir alimentos. Assim, os alimentos acondicionados\npodem manter a temperatura, após o preparo, por um\ntempo maior. O quadro contém a condutividade térmica (k)\nde diferentes materiais utilizados na produção desses\n\nMaterial ·C) k(\n\n![](https://enem.dev/2021-reaplicacao/questions/104/b9ac0c90-439e-4bb2-a8bb-1b396a49408b.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/104/b9ac0c90-439e-4bb2-a8bb-1b396a49408b.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Considerando recipientes de mesma espessura, qual o\nmaterial recomendado para manter o alimento aquecido\npor um maior intervalo de tempo?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "II",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "III",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "IV",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "V",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

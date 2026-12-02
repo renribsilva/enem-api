@@ -1,0 +1,43 @@
+{
+    "title": "Questão 74 - ENEM 2021",
+    "index": 74,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Hoje o Rio de Janeiro é famoso pela bela alcunha de\n“Cidade Maravilhosa”, mas seu passado esconde apelidos\nmuito menos lisonjeiros. “Porto Sujo” e “Cidade da Morte”\neram os nomes que os estrangeiros usavam para se referir\nà capital fluminense antes da Reforma Pereira Passos.\nMuitos navios passaram a evitar a Baía de Guanabara por\nmedo. Em um episódio dramático, em 1895, 333 marinheiros\ndo navio italiano Lombardia, que tinha 340 tripulantes,\ncontraíram febre amarela, e 234 morreram.\n\nBIAS, M. Passado a limpo. Disponível em: www.revistadehistoria.com.br.\nAcesso em: 14 abr. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Os termos pelos quais a cidade era conhecida no passado,\nantes da reforma mencionada no texto, são explicados\npela associação entre os seguintes fatores:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Endividamento e dependência financeira.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Insalubridade e ocupação desordenada.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Criminalidade e decadência moral.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Pobreza e corrupção política.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Imigração e êxodo rural.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

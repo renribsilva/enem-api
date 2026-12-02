@@ -1,0 +1,45 @@
+{
+    "title": "Questão 59 - ENEM 2021",
+    "index": 59,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Em regiões antes consideradas periféricas, a exemplo\ndo Centro-Oeste, sob o impulso da técnica, há condições\npara atividades com alto nível de capital, tecnologia e\norganização, dando lugar a fenômenos de descentralização\nseletiva. Ainda que as atividades de comando tendam a se\nmanter concentradas, a rede de atividades produtivas mais\nmodernas tende a se expandir territorialmente.\n\nBERNARDES, J. A. As estratégias do capital no complexo da soja. In: CASTRO, I. E.;\nGOMES, P. C. C.; CORREA, R. L. (Org.). Brasil: questões atuais da reorganização\ndo território. Rio de Janeiro: Bertrand Brasil, 2008 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/59/bac59f3d-4c30-411a-82a1-738c8772de1d.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "O processo característico do espaço rural responsável\npela forma descrita de ocupação produtiva do Centro-\n-Oeste brasileiro foi o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "difusão de sistemas extensivos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "propagação do cultivo itinerante.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "introdução de práticas ecológicas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "fortalecimento do trabalho familiar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/59/bac59f3d-4c30-411a-82a1-738c8772de1d.png",
+            "isCorrect": true
+        }
+    ]
+}

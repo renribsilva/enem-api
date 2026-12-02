@@ -1,0 +1,45 @@
+{
+    "title": "Questão 132 - ENEM 2021",
+    "index": 132,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "As notas musicais, assim como a grande maioria\ndos sons encontrados na natureza, são complexas e\nformadas pela superposição de várias ondas senoidais.\nA figura apresenta três componentes harmônicas e a\ncomposição resultante, construídas na mesma escala,\npara um instrumento sonoro. Essa composição carrega\numa “assinatura sônica” ou timbre do corpo que a produz.\n\n![](https://enem.dev/2021-reaplicacao/questions/132/afb7cd0b-e497-4b6f-bb2a-4d0f21423087.png)\n\nRODRIGUES, F. V. Fisiologia da música: uma abordagem comparativa (Revisão). Revista da\nBiologia, v. 2, jun. 2008. Disponível em: www.ib.usp.br. Acesso em: 22 jun. 2012 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/132/afb7cd0b-e497-4b6f-bb2a-4d0f21423087.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Essas componentes harmônicas apresentam iguais",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "amplitude e velocidade.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "amplitude e frequência.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "frequência e velocidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "amplitude e comprimento de onda.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "frequência e comprimento de onda.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

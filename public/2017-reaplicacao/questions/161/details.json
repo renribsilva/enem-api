@@ -1,0 +1,43 @@
+{
+    "title": "Questão 161 - ENEM 2017",
+    "index": 161,
+    "year": 2017,
+    "language": null,
+    "discipline": "matematica",
+    "context": "No primeiro ano do ensino médio de uma escola,\né hábito os alunos dançarem quadrilha na festa junina.\nNeste ano, há 12 meninas e 13 meninos na turma, e para\na quadrilha foram formados 12 pares distintos, compostos\npor uma menina e um menino. Considere que as meninas\nsejam os elementos que compõem o conjunto ^ e os\nmeninos, o conjunto _, de modo que os pares formados\nrepresentem uma função Ñ de ^ em _.",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Com base nessas informações, a classificação do tipo de\nfunção que está presente nessa relação é",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Ñ é injetora, pois para cada menina pertencente ao conjunto ^ está associado um menino diferente pertencente ao conjunto _.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "Ñ é sobrejetora, pois cada par é formado por uma menina pertencente ao conjunto ^ e um menino pertencente ao conjunto _, sobrando um menino sem formar par.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Ñ é injetora, pois duas meninas quaisquer pertencentes ao conjunto ^ formam par com um mesmo menino pertencente ao conjunto _, para envolver a totalidade de alunos da turma.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Ñ é bijetora, pois dois meninos quaisquer pertencentes ao conjunto _ formam par com uma mesma menina pertencente ao conjunto ^.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Ñ é sobrejetora, pois basta que uma menina do conjunto ^ forme par com dois meninos pertencentes ao conjunto _, assim nenhum menino ficará sem par.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

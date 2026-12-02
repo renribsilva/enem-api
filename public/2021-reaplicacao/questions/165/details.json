@@ -1,0 +1,46 @@
+{
+    "title": "Questão 165 - ENEM 2021",
+    "index": 165,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "O presidente de um time de futebol contratou, para\na temporada de 2016, um atacante e um meio-campista.\nPara isso, ele recebeu do departamento de futebol dois\nquadros.\n\nO primeiro quadro contém o número de gols marcados\npor três candidatos a atacantes, nas três temporadas\n\n![](https://enem.dev/2021-reaplicacao/questions/165/8d5182ab-d76d-4534-b0f9-246910c6d09e.png)\n\nO segundo quadro contém o número de assistências\nque resultaram em gol, feitas por dois candidatos a\nmeios-campistas, nas três temporadas anteriores.\n\n![](https://enem.dev/2021-reaplicacao/questions/165/3069b874-14f5-4057-a90c-5de84b78f3f7.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/165/8d5182ab-d76d-4534-b0f9-246910c6d09e.png",
+        "https://enem.dev/2021-reaplicacao/questions/165/3069b874-14f5-4057-a90c-5de84b78f3f7.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Após fazer uma análise das médias de gols de\ncada atacante e das médias de assistências de cada\nmeio-campista nas últimas três temporadas, o presidente\ncontratou o atacante e o meio-campista com maior média\nde gols e assistências, respectivamente, nessas três\ntemporadas.\nO atacante e o meio-campista escolhidos por esse\npresidente foram, respectivamente,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "I e IV.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "I e V.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "II e IV.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "II e V.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "III e IV.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

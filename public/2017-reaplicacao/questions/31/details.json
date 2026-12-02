@@ -1,0 +1,43 @@
+{
+    "title": "Questão 31 - ENEM 2017",
+    "index": 31,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "A madrasta retalhava um tomate em fatias, assim\nfinas, capaz de envenenar a todos. Era possível entrever\no arroz branco do outro lado do tomate, tamanha a sua\ntransparência. Com a saudade evaporando pelos olhos,\neu insistia em justificar a economia que administrava\nseus gestos. Afiando a faca no cimento frio da pia, ela\ncortava o tomate vermelho, sanguíneo, maduro, como\nse degolasse cada um de nós. Seis. O pai, amparado\npela prateleira da cozinha, com o suor desinfetando o\nar, tamanho o cheiro do álcool, reparava na fome dos\nfilhos. Enxergava o manejo da faca desafiando o tomate\ne, por certo, nos pensava devorados pelo vento ou\ntempestade, segundo decretava a nova mulher. Todos os\ndias — cotidianamente — havia tomate para o almoço.\nEles germinavam em todas as estações. Jabuticaba,\nmanga, laranja, floresciam cada uma em seu tempo.\nTomate, não. Ele frutificava, continuamente, sem\ndemandar adubo além do ciúme. Eu desconhecia se era\nmais importante o tomate ou o ritual de cortá-lo. As fatias\ndelgadas escreviam um ódio e só aqueles que se sentem\nintrusos ao amor podem tragar.\n\nQUEIRÓS, B. C. Vermelho amargo. São Paulo: Cosac Naify, 2011.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Ao recuperar a memória da infância, o narrador destaca\na importância do tomate nos almoços da família e a ação\nda madrasta ao prepará-lo. A insistência nessa imagem é\num procedimento estético que evidencia a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "saudade do menino em relação à sua mãe.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "insegurança do pai diante da fome dos filhos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "raiva da madrasta pela indiferença do marido.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "resistência das crianças quanto ao carinho da madrasta.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "convivência conflituosa entre o menino e a esposa do pai.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

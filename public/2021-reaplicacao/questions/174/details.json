@@ -1,0 +1,43 @@
+{
+    "title": "Questão 174 - ENEM 2021",
+    "index": 174,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": null,
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Considere que o modelo matemático utilizado no\nestudo da velocidade V, de uma partícula de um fluido\nescoando em um tubo, seja diretamente proporcional à\ndiferença dos quadrados do raio R da secção transversal\ndo tubo e da distância x da partícula ao centro da secção\nque a contém. Isto é, V(x) = K²(R² − x²), em que K é uma\nconstante positiva.\nO valor de x, em função de R, para que a velocidade de\nescoamento de uma partícula seja máxima é de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "0.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "R.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "2R.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "KR.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "K²R².",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 118 - ENEM 2021",
+    "index": 118,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O ácido sulfúrico (H₂SO₄) é um dos ácidos mais\nutilizados em indústrias e em laboratórios. O resíduo\nácido gerado pelo seu uso pode provocar sérios danos ao\nmeio ambiente. Em um laboratório, gerou-se uma grande\nquantidade de resíduo ácido a partir do ácido sulfúrico,\no qual necessita ser neutralizado para o seu descarte.\nO técnico desse laboratório tem à sua disposição cinco\nsubstâncias: CaO, K₂SO₄, NaHSO₄, CH₃CH₂OH e\nC₅H₉CONH₂.\nQual dessas substâncias é a adequada para realizar esse\ntratamento?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "CaO",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "K₂SO₄",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "NaHSO₄",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "CH₃CH₂OH",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "C₅H₉CONH₂",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

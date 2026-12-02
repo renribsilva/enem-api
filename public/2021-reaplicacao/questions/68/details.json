@@ -1,0 +1,43 @@
+{
+    "title": "Questão 68 - ENEM 2021",
+    "index": 68,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "TEXTO I\n\nO uso do Cerrado pelas populações indígenas estava\nligado a um caráter conservacionista e sagrado. A caça\ne a pesca eram realizadas apenas para a subsistência.\nA coleta recolhia apenas o que o Cerrado oferecia.\nA agricultura com a produção de milho e tubérculos abria\napenas alguns clarões nas áreas de florestas decíduas.\nO Cerrado era o fundamento central da existência dessas\ntribos. Isso significa a sacralização dos elementos deste\nbioma pelos grupos indígenas.\n\nSILVA, E. B. D.; BORGES, J. A. Dos usos e reocupações do Cerrado goiano:\nagroecologia como alternativa. XI EREGEO, Jataí-GO, 2009 (adaptado).\n\nTEXTO II\n\nO desenvolvimento sustentável é aquele que atende\nàs necessidades do presente sem comprometer a\ncapacidade de as gerações futuras atenderem suas\npróprias necessidades.\n\nCOMISSÃO das Nações Unidas sobre Meio Ambiente e Desenvolvimento. Nosso futuro\ncomum [Relatório Brundtland]. Rio de Janeiro: Fundação Getúlio Vargas, 1988.",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Qual característica presente no Texto II amplia a\nconcepção de conservação ambiental apresentada no\nTexto I?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Mercantilização da natureza.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Valorização cultural da paisagem.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "Organização da produção familiar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Manutenção da cobertura vegetal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Preocupação com os descendentes.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

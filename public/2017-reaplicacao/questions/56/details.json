@@ -1,0 +1,43 @@
+{
+    "title": "Questão 56 - ENEM 2017",
+    "index": 56,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O racismo institucional é a negação coletiva de\numa organização em prestar serviços adequados para\npessoas por causa de sua cor, cultura ou origem étnica.\nPode estar associado a formas de preconceito\ninconsciente, desconsideração e reforço de estereótipos\nque colocam algumas pessoas em situações de\ndesvantagem.\n\nGIDDENS, A. Sociologia. Porto Alegre: Penso, 2012 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "O argumento apresentado no texto permite o\nquestionamento de pressupostos de universalidade e\njustifica a institucionalização de políticas antirracismo.\nNo Brasil, um exemplo desse tipo de política é a",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "reforma do Código Penal.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "elevação da renda mínima.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "adoção de ações afirmativas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "revisão da legislação eleitoral.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "censura aos meios de comunicação.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

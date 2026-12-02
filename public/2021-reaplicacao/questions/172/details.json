@@ -1,0 +1,45 @@
+{
+    "title": "Questão 172 - ENEM 2021",
+    "index": 172,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Os preços médios da gasolina, etanol e diesel\nsofreram variações que foram registradas pela Agência\nNacional de Petróleo, Gás Natural e Biocombustíveis\n(ANP), para a gasolina, em seis datas compreendidas no\nperíodo entre 15 de outubro de 2015 e 13 de janeiro de\n\n![](https://enem.dev/2021-reaplicacao/questions/172/d57e1872-8233-43f6-b06e-27571afde2b3.png)\n\nDisponível em: www.sistemasaltograndense.com. Acesso em: 30 nov. 2017 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/172/d57e1872-8233-43f6-b06e-27571afde2b3.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Considerando-se os intervalos do período com valores\ninformados no gráfico, o maior aumento, em valor\nabsoluto do preço da gasolina, ocorreu no intervalo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "15/out. a 5/nov.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "5/nov. a 3/dez.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3/dez. a 9/dez.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "9/dez. a 30/dez.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "30/dez. a 13/jan./16.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

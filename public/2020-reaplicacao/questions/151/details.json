@@ -1,0 +1,45 @@
+{
+    "title": "Questão 151 - ENEM 2020",
+    "index": 151,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Um síndico precisa pintar os muros, portões e calçamento de um edifício. Os pintores solicitaram três galões\nde tinta T1 para os muros, um galão de tinta T2 para os portões e dois galões de tinta T3 para o calçamento. Ele\npesquisou o preço das tintas em cinco lojas diferentes, obtendo os seguintes valores, em real.\n\n![](https://enem.dev/2020-reaplicacao/questions/151/39fb3218-8555-45a4-a429-e9308f78c2cc.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/151/39fb3218-8555-45a4-a429-e9308f78c2cc.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O síndico irá comprar as tintas numa única loja, escolhendo aquela em que o valor total da compra resulte no\nmenor preço médio por galão.\nCom base nessas informações, a loja escolhida será",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "2.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "4.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "5.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

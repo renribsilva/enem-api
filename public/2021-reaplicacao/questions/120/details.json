@@ -1,0 +1,47 @@
+{
+    "title": "Questão 120 - ENEM 2021",
+    "index": 120,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Foi realizada uma perícia técnica de um acidente\nde trânsito em que um carro colidiu com uma van em\num cruzamento a 90°, como esquematizado na figura.\nA van tem massa duas vezes maior que o carro. Depois\nda colisão, os dois veículos permaneceram “grudados”\num ao outro e deslocaram-se a um ângulo de 45° com\na direção de suas velocidades iniciais. Um radar mediu\no módulo da velocidade da van, imediatamente antes da\ncolisão, encontrando 40 km/h.\n\n![](https://enem.dev/2021-reaplicacao/questions/120/e5133b61-419c-4427-80e2-4a7e6d7d1e2a.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/120/e5133b61-419c-4427-80e2-4a7e6d7d1e2a.png",
+        "https://enem.dev/2021-reaplicacao/questions/120/46f82658-75c0-436b-8b95-e679f31ea98b.png",
+        "https://enem.dev/2021-reaplicacao/questions/120/5808ec50-858c-42b4-9cdb-dc2c76681b40.png"
+    ],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Qual o valor do módulo da velocidade do carro, em\nquilômetro por hora (km/h), imediatamente antes da\ncolisão?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "20",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/120/46f82658-75c0-436b-8b95-e679f31ea98b.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "40",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/120/5808ec50-858c-42b4-9cdb-dc2c76681b40.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "80",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

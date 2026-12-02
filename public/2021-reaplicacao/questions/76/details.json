@@ -1,0 +1,43 @@
+{
+    "title": "Questão 76 - ENEM 2021",
+    "index": 76,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Polemizando contra a tradicional tese aristotélica, que\nvia na sociedade o resultado de um instinto primordial,\nHobbes sustenta que no gênero humano, diferentemente\ndo animal, não existe sociabilidade instintiva. Entre os\nindivíduos não existe um amor natural, mas somente uma\nexplosiva mistura de temor e necessidade recíprocos\nque, se não fosse disciplinada pelo Estado, originaria\numa incontrolável sucessão de violências e excessos.\n\nNICOLAU, U. Antologia ilustrada de filosofia: das origens à Idade Moderna.\nSão Paulo: Globo, 2005 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Referente à constituição da sociedade civil, considere,\nrespectivamente, o correto posicionamento de Aristóteles\ne Hobbes:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Instrumento artificial para a realização da justiça e forma de legitimação do exercício da coerção e da violência.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Realização das disposições naturais do homem e artifício necessário para frear a natureza humana.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Resultado involuntário da ação de cada indivíduo e anulação dos impulsos originários presentes na natureza humana.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Objetivação dos desejos da maioria e representação construída para possibilitar as relações interpessoais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Realização da razão e expressão da vontade dos governados.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 128 - ENEM 2021",
+    "index": 128,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": null,
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Os compostos iônicos CaCO₃ e NaCl têm solubilidades\nmuito diferentes em água. Enquanto o carbonato de cálcio,\nprincipal constituinte do mármore, é praticamente insolúvel\nem água, o sal de cozinha é muito solúvel. A solubilidade\nde qualquer sal é o resultado do balanço entre a energia\nde rede (energia necessária para separar completamente\nos íons do sólido cristalino) e a energia envolvida na\nhidratação dos íons dispersos em solução.\nEm relação à energia de rede, a menor solubilidade do\nprimeiro composto é explicada pelo fato de ele apresentar\nmaior",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "atração entre seus íons.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "densidade do sólido iônico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "energia de ionização do cálcio.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "eletronegatividade dos átomos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "polarizabilidade do íon carbonato.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

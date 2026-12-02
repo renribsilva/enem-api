@@ -1,0 +1,43 @@
+{
+    "title": "Questão 28 - ENEM 2021",
+    "index": 28,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Bola na rede\nFutebol de várzea, pelada, baba, racha, rachão.\nOs nomes podem ser diferentes em cada pedaço do Brasil,\nmas bater uma bolinha é mesmo uma paixão nacional.\nOs dados do suplemento de esporte da PNAD 2015\nmostraram que o futebol foi a principal modalidade\nesportiva praticada no Brasil, com 15,3 milhões de\nadeptos.\n\nÉ claro que o fato de o nosso país ter um futebol\nprofissional consagrado, com times que arrebatam\ntorcidas e revelam jogadores, é uma influência positiva,\nmas a maioria dessa galera que gosta de correr atrás\nda bola não tem nenhuma pretensão profissional com o\nesporte. Para eles, tão bom quanto marcar um gol é juntar\nvelhos amigos, fazer novas amizades e se divertir muito.\n\nBENEDICTO, M.; MARLI, M. Retratos: a revista do IBGE, n. 2, ago. 2017 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Ao abordar a temática do futebol no Brasil, o texto\napresenta diferentes nomes para uma partida do esporte.\nAo fazer isso, fica evidente que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "os torcedores enaltecem seus times favoritos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "o futebol é um esporte presente em todo o Brasil.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "a linguagem do futebol reaproxima pessoas distantes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "os campeonatos da modalidade propiciam a integração do Brasil.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "as regiões do país imprimem um estilo próprio para o jogo de futebol.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "title": "Questão 112 - ENEM 2021",
+    "index": 112,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Baterias são dispositivos que acumulam energia e estão\npresentes em inúmeros aparelhos portáteis. Uma bateria\nideal não possui resistência interna. Entretanto, baterias\nreais apresentam resistência interna disponibilizando uma\ntensão efetiva V inferior à sua tensão nominal Ԑ, conforme\na figura. Uma vez que se sabe o valor da tensão nominal\nda bateria, determina-se sua carga pelo conhecimento\nda corrente i enquanto está conectada a um circuito de\nresistência R, de tensão efetiva V, e da resistência interna\nr da bateria.\n\n![](https://enem.dev/2021-reaplicacao/questions/112/93a21c03-5134-4eb4-b5e6-96aa31eb9f1e.png)\n\nBateria\n\n![](https://enem.dev/2021-reaplicacao/questions/112/f20465f0-2d37-477c-81eb-15d339136c52.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/112/93a21c03-5134-4eb4-b5e6-96aa31eb9f1e.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/f20465f0-2d37-477c-81eb-15d339136c52.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/4a7c92b6-84e2-4bd0-9f64-99c8493dd606.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/b46aeead-b424-45a8-b90f-4bc2351ccaa9.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/f50ea472-3f94-4778-b22f-17e6b3935889.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/99378e10-bf6d-4706-b14a-36b1b19ba56e.png",
+        "https://enem.dev/2021-reaplicacao/questions/112/ddaf7daa-411b-4838-a2b3-5f17c36df20c.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": null,
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/112/4a7c92b6-84e2-4bd0-9f64-99c8493dd606.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/112/b46aeead-b424-45a8-b90f-4bc2351ccaa9.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/112/f50ea472-3f94-4778-b22f-17e6b3935889.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/112/99378e10-bf6d-4706-b14a-36b1b19ba56e.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/112/ddaf7daa-411b-4838-a2b3-5f17c36df20c.png",
+            "isCorrect": false
+        }
+    ]
+}

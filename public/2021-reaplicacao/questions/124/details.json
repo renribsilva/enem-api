@@ -1,0 +1,45 @@
+{
+    "title": "Questão 124 - ENEM 2021",
+    "index": 124,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Para demonstrar os processos físicos de separação\nde componentes em misturas complexas, um professor\nde química apresentou para seus alunos uma mistura de\nlimalha de ferro, areia, cloreto de sódio, bolinhas de isopor\n\n![](https://enem.dev/2021-reaplicacao/questions/124/b37df8fb-4018-45fe-8159-7ce102c233f1.png)",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/124/b37df8fb-4018-45fe-8159-7ce102c233f1.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Em qual etapa foi necessário adicionar água para dar\nsequência às separações?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "2",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "3",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "4",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "5",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

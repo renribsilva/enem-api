@@ -1,0 +1,45 @@
+{
+    "title": "Questão 36 - ENEM 2021",
+    "index": 36,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\n![](https://enem.dev/2021-reaplicacao/questions/36/d3aee202-7c97-4e8f-81a0-0dbe0f738f78.png)\n\nBALLA, G. Voo de andorinhas. Têmpera sobre papel, 50,8 cm x\n76,2 cm x 20 cm. The Museum of Modern Art, Nova Iorque, 1913.\n\nDispoível em: www.mozaweb.com. Acesso em: 4 jul. 2021.\n\nTEXTO II\n\nO Futurismo empreende a junção entre instantaneidade\ne pregnância, pois o tema não é o momento ou o conjunto\nde momentos da ação, mas a velocidade com que essa\nação se desenvolve. Representar um pássaro evoluindo\nno ar não é uma tarefa das mais difíceis para um artista,\nmas como representar a velocidade de suas manobras em\npleno voo? Em Voo de andorinhas, de 1913, Giacomo Balla\nparece buscar uma resposta.\n\nNEVES, A. E. História da arte. Vitória: UFES, 2011.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/36/d3aee202-7c97-4e8f-81a0-0dbe0f738f78.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Na obra de Balla, os traços das andorinhas criam com o\nespaço uma articulação entre instantaneidade e percepção.\nEsses traços são expressos pela",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "decomposição gradual da imagem do pássaro.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "abstração dominante na escolha dos elementos da pintura.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "composição com pinceladas repetitivas que sugerem velocidade.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "inovação da representação da perspectiva ao explorar o contraste de tonalidade.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "manutenção da simetria por meio da definição dos contornos dos pássaros representados.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

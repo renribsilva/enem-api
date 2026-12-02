@@ -1,0 +1,43 @@
+{
+    "title": "Questão 175 - ENEM 2021",
+    "index": 175,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "A massa de um tanque de combustível depende:\nI. da quantidade de combustível nesse tanque;\nII. do tipo de combustível que se utiliza no momento;\nIII. da massa do tanque quando está vazio.\n\nSabe-se que um tanque tem massa igual a 33 kg\nquando está cheio de gasolina, 37 kg quando está cheio\nde etanol e que a densidade da gasolina é sete oitavos da\ndensidade do etanol.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Qual é a massa, em quilograma, do tanque vazio?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "3,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "4,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "5,0",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "9,0",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

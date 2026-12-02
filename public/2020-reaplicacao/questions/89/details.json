@@ -1,0 +1,43 @@
+{
+    "title": "Questão 89 - ENEM 2020",
+    "index": 89,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Antes que a arte polisse nossas maneiras e\nensinasse nossas paixões a falarem a linguagem\napurada, nossos costumes eram rústicos. Não era\nmelhor, mas os homens encontravam sua segurança\nna facilidade para se reconhecerem reciprocamente, e\nessa vantagem, de cujo valor não temos mais a noção,\npoupava-lhes muitos vícios.\n\nROUSSEAU, J.-J. Discurso sobre as ciências e as artes.\n\nSão Paulo: Abril Cultural, 1983 (adaptado).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "No presente excerto, o filósofo Jean-Jacques Rousseau (1712-1778) exalta uma condição que teria sido vivenciada pelo homem em qual situação?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "No sistema monástico, pela valorização da religião.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Na existência em comunidade, pela comunhão de valores.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "No modelo de autogestão, pela emancipação do sujeito.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "No estado de natureza, pelo exercício da liberdade.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "Na vida em sociedade, pela abundância de bens.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

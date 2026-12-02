@@ -1,0 +1,45 @@
+{
+    "title": "Questão 148 - ENEM 2020",
+    "index": 148,
+    "year": 2020,
+    "language": null,
+    "discipline": "matematica",
+    "context": "Uma dona de casa vai ao supermercado para comprar dois fardos de refrigerantes, contendo cada um deles seis\nunidades de 0,6 litro. Lá chegando, verificou não existirem fardos nem no formato e nem na capacidade desejados.\nDecidiu, então, comprar os refrigerantes em unidades avulsas, de mesma capacidade, de forma a obter, no mínimo,\na mesma quantidade de líquido desejada inicialmente, gastando o mínimo de dinheiro. As opções de embalagens e\nrespectivos preços existentes no supermercado são dados no quadro.\n\n![](https://enem.dev/2020-reaplicacao/questions/148/ff78e2a5-db37-4d21-b4f2-5b08d4b7c65e.png)",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/148/ff78e2a5-db37-4d21-b4f2-5b08d4b7c65e.png"
+    ],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Qual é a opção de embalagem, em litro, que proporcionará maior economia para essa dona de casa?",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "1,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "1,5",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "2,0",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "2,5",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "3,0",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "title": "Questão 2 - ENEM 2017",
+    "index": 2,
+    "year": 2017,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "![](https://enem.dev/2017-reaplicacao/questions/2-ingles/494e138e-b2b1-4905-89ba-02b558d9b6fa.png)\n\nHouse fires have changed. The New York Fire\nDepartment is rethinking its tactics for residential fires,\nwhile trying to hold onto its culture of “aggressive interior\nfirefighting” — charging inside burning buildings as fast as\npossible.\n\nPlastic fillings in sofas and mattresses burn much\nfaster than older fillings like cotton, helping to transform the\nbehavior of house fires in the last few decades, firefighters\nand engineers say. With more plastic in homes, residential\nfires are now likely to use up all the oxygen in a room\nbefore they consume all flammable materials.\n\n“Years ago you could break a window and it took the\nfire several minutes to develop — or tens of minutes”,\na fire battalion chief in Queens, George K. Healy, said.\n“Now we’re learning when you vent that window or the\ndoor, the fire is developing in, say, a minute.”\n\nLIBRADO, R. Disponível em: www.nytimes.com. Acesso em: 15 jun. 2013 (adaptado).",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/2-ingles/494e138e-b2b1-4905-89ba-02b558d9b6fa.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O texto aborda o tema dos incêndios residenciais, que se\npropagam com mais rapidez atualmente por causa",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "da composição sintética dos móveis.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "da estrutura das construções atuais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "da acumulação demasiada de tecidos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "dos recursos insuficientes de combate ao fogo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "da ventilação inapropriada dos cômodos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

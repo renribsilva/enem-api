@@ -1,0 +1,43 @@
+{
+    "title": "Questão 5 - ENEM 2021",
+    "index": 5,
+    "year": 2021,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "How On-line Gamers are Solving Science’s\nBiggest Problems\nOn paper, gamers and scientists make a bizarre\nunion. But in reality, their two worlds aren’t leagues apart:\nboth involve solving problems within a given set of rules.\nGenetic analysis, for instance, is about finding sequences\nand patterns among seemingly random clusters of data.\nFrame the analysis as a pattern-spotting game that looks\nlike Candy Crush, and, while aligning patterns and scoring\npoints, players can also be hunting for mutations that\ncause cancer, Alzheimer’s disease or diabetes.\n\n“Our brains are geared up to recognise patterns”,\nsays Erinma Ochu, a neuroscientist at the University\nof Manchester, explaining why scientists are turning to\ngamers for help, “and we do it better than computers.\nThis is a new way of working for scientists, but as long\nas they learn how to trust game developers to do what\nthey do best — make great games — then they can have\nthousands of people from all around the world working on\ntheir data”.\n\nDisponível em: www.theguardian.com. Acesso em: 8 fev. 2014 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "De acordo com a reportagem publicada no jornal The\nGuardian, os adeptos de jogos eletrônicos podem ajudar\nos cientistas por terem",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "habilidade em seguir regras.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "interesse em estudar ciência.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "capacidade de reconhecer padrões.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "talento para programar computadores.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "desejo de contribuir para a humanidade.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

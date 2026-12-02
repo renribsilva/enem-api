@@ -1,0 +1,43 @@
+{
+    "title": "Questão 27 - ENEM 2021",
+    "index": 27,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Seja por meio de uma conversa, uma mensagem\nde texto ou uma fotografia, a interação em sociedade\nacontece por meio da comunicação, e isso não é diferente\nna internet. Como colaborar para a inclusão digital de\noutros usuários para uma internet mais livre, aberta e, de\nfato, comunicativa?\n\nOs termos “acesso”, “usabilidade” e “inclusão digital”\nsempre acabam aparecendo em conjunto em discussões\nsobre como a sociedade se comunica pela internet.\nTer um computador com acesso à internet é, como\nprimeiro passo, essencial — mas saber utilizá-lo e\nconseguir, de fato, se comunicar, acessar a informação\ndisponível na internet e usá-la é uma questão de caráter\nsocial muito mais profunda e diversa.\n\nEstar conectado é, acima de tudo, estabelecer\ncomunicação com o outro — o qual pode viver em\ncontextos sociais, econômicos e até mesmo físicos\ntotalmente diferentes dos nossos. Ao levarmos em conta\na internet como um ambiente que reflete e traz novas\npossibilidades à sociedade off-line — se é que podemos\nfazer essa distinção —, é indispensável considerar,\nna infraestrutura, na linguagem e nos conteúdos que\ncirculam em rede, todas as diferenças presentes em\nnossa sociedade.\n\nPensar em inclusão digital, como já dito,\né pensar sempre no lugar do outro na interação e\ncomunicação. Nem sempre a forma como costumamos\nescrever posts, criar imagens ou publicar vídeos é a mais\nadequada para que aquilo que elaboramos seja, de fato,\nacessível a todos. Reconhecer que nossa perspectiva é\ndiferente da perspectiva do outro é imprescindível para\nque pensemos, incluindo todos esses outros, em novas\nformas de criar que levem em consideração diversas\nrealidades de uso na internet.\n\nDisponível em: https://irisbh.com.br. Acesso em: 5 maio 2019 (adaptado).",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "No contexto das tecnologias de informação e\ncomunicação, o texto amplia o conceito de inclusão\ndigital ao",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "vincular a utilização da linguagem e do conteúdo ao reconhecimento do interlocutor.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "ressaltar a importância do acesso aos aparelhos tecnológicos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "destacar a infraestrutura da internet como imprescindível.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "descrever o aspecto multimídia das mensagens virtuais.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "comparar a vida virtual on-line com a vida real off-line.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

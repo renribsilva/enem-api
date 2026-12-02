@@ -1,0 +1,45 @@
+{
+    "title": "Questão 114 - ENEM 2021",
+    "index": 114,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Para preparar o vinho de laranja, caldo de açúcar é\nmisturado com suco de laranja, e a mistura é passada em\npanos para retenção das impurezas. O líquido resultante\né armazenado em garrafões, que são tampados com\nrolhas de cortiça. Após oito dias de repouso, as rolhas\nsão substituídas por cilindros de bambu e, fi nalmente,\napós dois meses em repouso ocorre novamente a troca\ndos cilindros de bambu pelas rolhas de cortiça.\n\nRESENDE, D. R.; CASTRO, R. A.; PINHEIRO, P. C. O saber popular nas aulas de química:\n\nrelato de experiência envolvendo a produção do vinho de laranja e sua interpretação no\nensino médio. Química Nova na Escola, n. 3, ago. 2010 (adaptado).",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/114/0a7648d0-082d-4db8-9768-8c56951660d4.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Os processos físico e químico que ocorrem na fabricação\ndessa bebida são, respectivamente,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "decantação e fervura.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "filtração e decantação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "filtração e fermentação.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "decantação e precipitação.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2021-reaplicacao/questions/114/0a7648d0-082d-4db8-9768-8c56951660d4.png",
+            "isCorrect": false
+        }
+    ]
+}

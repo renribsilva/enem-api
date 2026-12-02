@@ -1,0 +1,43 @@
+{
+    "title": "Questão 79 - ENEM 2021",
+    "index": 79,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Tão bem há muito pau-brasil nestas Capitanias de\nque os mesmos moradores alcançam grande proveito: o\nqual pau se mostra claro ser produzido da quentura do\nSol, e criado com a influência de seus raios, porque não\nse acha se não debaixo da tórrida Zona, e assim quando\nmais perto está da linha Equinocial, tanto é mais fino e\nde melhor tinta; e esta é a causa porque o não há na\nCapitania de São Vicente nem daí para o Sul.\n\nGÂNDAVO, P. M. Tratado da Terra do Brasil: História da Província\nSanta Cruz. Belo Horizonte: Itatiaia, 1980 (adaptado).",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "O registro efetuado pelo cronista nesse texto harmoniza-\n-se com a seguinte iniciativa do período inicial da\ncolonização portuguesa:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "Introdução da lavoura monocultora para efetivar a ocupação do território americano.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "Implantação de feitorias litorâneas para garantir a extração de recursos naturais.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "Regulamentação do direito de posse para enfrentar os interesses espanhóis.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "Substituição da escravidão indígena para apoiar a rede do comércio europeu.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "Restrição da atividade missionária para sufocar a penetração protestante.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "title": "Questão 43 - ENEM 2017",
+    "index": 43,
+    "year": 2017,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "Um conto de palavras que valessem mais por sua\nmodulação que por seu significado. Um conto abstrato\ne concreto como uma composição tocada por um grupo\ninstrumental; límpido e obscuro, espiral azul num campo\nde narcisos defronte a uma torre a descortinar um lago\nassombrado em que o atirar uma pedra espraia a água\nem lentos círculos sob os quais nada um peixe turvo\nque é visto por ninguém e no entanto existe como algas\ndo oceano. Um conto-rastro de uma lesma também\nevento do universo qual a luz de um quasar a bilhões de\nanos-luz; um conto em que os vocábulos são como notas\nindeterminadas numa pauta; que é como bater suave\ne espaçado de um sino propagando-se nos corredores\nde um mosteiro [...]. Um conto noturno com a fulguração\nde um sonho que, quanto mais se quer, mais se perde;\né preciso resistir à tentação das proparoxítonas e do\nsentido, a vida é uma peça pregada cujo maior mistério\né o nada.\n\nSANT’ANNA, S. Um conto abstrato. In: O voo da madrugada.\nSão Paulo: Cia. das Letras, 2003.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Utilizando o recurso da metalinguagem, o narrador busca\ndefinir o gênero conto pelo procedimento estético que\nestabelece uma",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "confluência de cores, destacando a importância do espaço.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "composição de sons, valorizando a construção musical do texto.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "percepção de sombras, endossando o caráter obscuro da escrita.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "cadeia de imagens, enfatizando a ideia de sobreposição de sentidos.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "hierarquia de palavras, fortalecendo o valor unívoco dos significados.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

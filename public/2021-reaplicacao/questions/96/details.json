@@ -1,0 +1,47 @@
+{
+    "title": "Questão 96 - ENEM 2021",
+    "index": 96,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "Uma transformação química que acontece durante o cozimento de verduras e vegetais, quando o meio está ácido,\né conhecida como feofitinização, na qual a molécula de clorofila (cor verde) se transforma em feofitina (cor amarela).\nFoi realizado um experimento para demonstrar essa reação e a consequente mudança de cor, no qual os reagentes\nindicados no quadro foram aquecidos por 20 minutos.\n\n![](https://enem.dev/2021-reaplicacao/questions/96/ced0f525-64a4-4638-8f1c-d7c00f776985.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/96/87daac0f-f2b9-43e1-90d1-7ea3e696c3d3.png)\n\n![](https://enem.dev/2021-reaplicacao/questions/96/f31c8baa-6eaa-4d9f-b99a-f9ab290dd86c.png)\n\nOLIVEIRA, M. F. ; PEREIRA-MAIA, E. C. Alterações de cor dos vegetais por cozimento: experimento de química inorgânica biológica.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/96/ced0f525-64a4-4638-8f1c-d7c00f776985.png",
+        "https://enem.dev/2021-reaplicacao/questions/96/87daac0f-f2b9-43e1-90d1-7ea3e696c3d3.png",
+        "https://enem.dev/2021-reaplicacao/questions/96/f31c8baa-6eaa-4d9f-b99a-f9ab290dd86c.png"
+    ],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "Finalizado o experimento, a cor da couve, nos béqueres 1, 2 e 3, respectivamente, será",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "verde, verde e verde.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "amarela, verde e verde.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "verde, amarela e verde.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "amarela, amarela e verde.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "verde, amarela e amarela.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

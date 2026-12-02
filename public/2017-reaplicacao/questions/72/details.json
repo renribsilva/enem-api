@@ -1,0 +1,43 @@
+{
+    "title": "Questão 72 - ENEM 2017",
+    "index": 72,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "O movimento abolicionista, que levou à libertação\ndos escravos pela Lei Áurea em 13 de maio de 1888,\nfoi a primeira campanha de dimensões nacionais com\nparticipação popular. Nunca antes tantos brasileiros se\nhaviam mobilizado de forma tão intensa por uma causa\ncomum, nem mesmo durante a Guerra do Paraguai.\nEnvolvendo todas as regiões e classes sociais, carregou\nmultidões a comícios e manifestações públicas e mudou\nde forma dramática as relações políticas e sociais que até\nentão vigoravam no país.\n\nGOMES, L. 1889. São Paulo: Globo, 2013 adaptado .",
+    "files": [],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "O movimento social citado teve como seu principal veículo\nde propagação o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "imprensa escrita.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "oficialato militar.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "corte palaciana.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "clero católico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "câmara de representantes.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

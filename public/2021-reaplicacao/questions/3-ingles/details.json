@@ -1,0 +1,43 @@
+{
+    "title": "Questão 3 - ENEM 2021",
+    "index": 3,
+    "year": 2021,
+    "language": "ingles",
+    "discipline": "linguagens",
+    "context": "A Guide to Harvard “A Cappella!”\n\nA cappella is such a big deal on all college campuses\nthese days, I thought I’d write a post about what Harvard\nhas to offer (spoiler alert: many incredibly talented groups)!\nThere are so many groups that we have a cappella jams\nfairly often, and it’s always a good time to go hear the\nother groups perform.\n\nSome of my favorite memories are hanging out with\nmy a cappella group members both on campus and around\nthe country (and soon the world during our summer tour!).\nThe Harvard a cappella community is absurdly diverse\nand talented – I think every Harvard student should take\nadvantage of all we have on campus and go see a show!\n\nDisponível em: https://college.harvard.edu. Acesso em: 11 dez. 2017 (adaptado).",
+    "files": [],
+    "correctAlternative": "C",
+    "alternativesIntroduction": "A expressão “a cappella” caracteriza o ato de cantar\nsem o acompanhamento de instrumentos musicais.\nA expressão “big deal”, usada com relação a esse tema,\nindica que",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "a universidade contrata estudantes para participarem de competições a cappella.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "os estudantes assinam acordos lucrativos para integrarem grupos a cappella.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "a atividade de cantar a cappella é valorizada pelas comunidades acadêmicas.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "D",
+            "text": "os grandes talentos de Harvard fazem parte de grupos a cappella.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "os maiores grupos a cappella estão localizados em Harvard.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

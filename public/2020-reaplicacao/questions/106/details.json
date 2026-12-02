@@ -1,0 +1,43 @@
+{
+    "title": "Questão 106 - ENEM 2020",
+    "index": 106,
+    "year": 2020,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "As leis brasileiras de regulamentação das atividades\npesqueiras destacam a importância da preservação de\nvegetais hidróbios pertencentes ao fitoplâncton. Esses\norganismos raramente são citados quando o assunto é\na preservação da biodiversidade, mas desempenham\npapel ecológico fundamental.\n\nICMBIO. Disponível em: www.icmbio.gov.br.\n\nAcesso em: 19 out. 2015 (adaptado).",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "Esses organismos devem ser preservados porque",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "transferem O₂ do ar para a água.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "mantêm a temperatura da água estável.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "competem com algas que são tóxicas para os peixes.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "aceleram a decomposição de matéria orgânica na água.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "estabelecem a base da cadeia alimentar de ambientes aquáticos.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

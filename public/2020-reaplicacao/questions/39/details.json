@@ -1,0 +1,45 @@
+{
+    "title": "Questão 39 - ENEM 2020",
+    "index": 39,
+    "year": 2020,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\nParticipação feminina em projetos submetidos à Fapesp*\n\n![](https://enem.dev/2020-reaplicacao/questions/39/c0a59535-f772-4cda-a0f9-2d1fe1d7f0fa.png)\n\nTEXTO II\n\nAs ações “Meninas Internacionais no Dia das TIC”\nsão comemoradas todos os anos no mundo todo. O\nevento tem como objetivo criar um ambiente global\nque capacita e incentiva mulheres jovens a considerar\na área crescente de TIC (Tecnologias de Informação e\nComunicação), permitindo que tanto as profissionais\nquanto as empresas de tecnologia colham os benefícios\nde uma maior participação feminina nesse setor.\n\nSegundo a União Internacional de Telecomunicações\n(UIT), atualmente existem cerca de 260 milhões de usuárias\nde internet a menos na comparação com os homens\nconectados. E, para reverter esse cenário, o evento busca\nproporcionar atividades de capacitação, além de discutir\nassuntos factuais sobre o mercado de trabalho.\n\nDisponível em: www.em.com.br. Acesso em: 21 maio 2018.",
+    "files": [
+        "https://enem.dev/2020-reaplicacao/questions/39/c0a59535-f772-4cda-a0f9-2d1fe1d7f0fa.png"
+    ],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Em ambos os textos, constata-se que a participação das\nmulheres nas diferentes áreas de conhecimento",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "apresenta taxas de crescimento significativas em relação à dos homens.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "superou a produção masculina na construção de projetos ao longo dos anos.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "vem sendo estimulada por meio de ações educativas em diferentes setores.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "tem se transformado, seja pela iniciativa feminina, seja pelo incentivo de organizações.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "dobrou em relação à atuação de pesquisadores do outro gênero, no intervalo de 16 anos.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

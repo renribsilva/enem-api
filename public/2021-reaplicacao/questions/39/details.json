@@ -1,0 +1,43 @@
+{
+    "title": "Questão 39 - ENEM 2021",
+    "index": 39,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "E.C.T.\nTava com um cara que carimba postais\nE por descuido abriu uma carta que voltou\nTomou um susto que lhe abriu a boca\nEsse recado veio pra mim, não pro senhor\n\nRecebo craque colante, dinheiro parco embrulhado\nEm papel carbono e barbante e até cabelo cortado\nRetrato de 3X4\nPra batizado distante\nMas, isso aqui, meu senhor, é uma carta de amor\n\n[...]\nMas esse cara tem a língua solta\nA minha carta ele musicou\n[...]\nOuvi no rádio a minha carta de amor\n\nCARLINHOS BROWN; MARISA MONTE; NANDO REIS. Cássia Eller.\nRio de Janeiro: Polygram, 1994 (fragmento).",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Considerando-se as características do gênero carta\nde amor, o conflito gerador do fato relatado na letra da\ncanção deve-se à",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "adequação dos interlocutores à situação de comunicação na carta e na letra da canção.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "apropriação das formas de expressão da carta pela letra da canção.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "manutenção do propósito comunicativo da carta na letra da canção.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "alteração da esfera de circulação específica do gênero carta.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "transposição da temática do amor para a linguagem musical.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

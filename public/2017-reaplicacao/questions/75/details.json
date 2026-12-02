@@ -1,0 +1,49 @@
+{
+    "title": "Questão 75 - ENEM 2017",
+    "index": 75,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Projeção cartográfica é uma transformação que faz corresponder, a cada ponto da superfície terrestre,\num ponto no plano.",
+    "files": [
+        "https://enem.dev/2017-reaplicacao/questions/75/89025b9e-763a-4771-8eaf-4c714e25f114.png",
+        "https://enem.dev/2017-reaplicacao/questions/75/5689b5ff-e11f-4792-9613-cdd71c6037d7.png",
+        "https://enem.dev/2017-reaplicacao/questions/75/be5a9c51-c49e-48e6-94ef-0fc18e37db48.png",
+        "https://enem.dev/2017-reaplicacao/questions/75/cca4a27d-cb83-41da-bfef-a567d71f25de.png",
+        "https://enem.dev/2017-reaplicacao/questions/75/3c6156df-ac31-4475-a2b8-d5e5a5be044e.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "As relações do plano de projeção à superfície projetada mostradas nas figuras são identificadas, respectivamente, em:",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": null,
+            "file": "https://enem.dev/2017-reaplicacao/questions/75/89025b9e-763a-4771-8eaf-4c714e25f114.png",
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": null,
+            "file": "https://enem.dev/2017-reaplicacao/questions/75/5689b5ff-e11f-4792-9613-cdd71c6037d7.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": null,
+            "file": "https://enem.dev/2017-reaplicacao/questions/75/be5a9c51-c49e-48e6-94ef-0fc18e37db48.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": null,
+            "file": "https://enem.dev/2017-reaplicacao/questions/75/cca4a27d-cb83-41da-bfef-a567d71f25de.png",
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": null,
+            "file": "https://enem.dev/2017-reaplicacao/questions/75/3c6156df-ac31-4475-a2b8-d5e5a5be044e.png",
+            "isCorrect": false
+        }
+    ]
+}

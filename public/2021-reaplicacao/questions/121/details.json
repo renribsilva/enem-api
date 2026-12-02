@@ -1,0 +1,45 @@
+{
+    "title": "Questão 121 - ENEM 2021",
+    "index": 121,
+    "year": 2021,
+    "language": null,
+    "discipline": "ciencias-natureza",
+    "context": "![](https://enem.dev/2021-reaplicacao/questions/121/2f34af64-bf45-45f0-b71e-05a0a363a19a.png)\n\nO quadro contém as especificações técnicas de um\nforno de micro-ondas, em que é possível distinguir entre\na potência consumida pelo eletrodoméstico quando ligado\nem uma rede elétrica sob determinadas condições de\ntensão elétrica e frequência e a máxima potência fornecida\naos alimentos nele aquecidos. Também distinguem-se a\nfrequência de micro-ondas, à qual o alimento é submetido,\ne a frequência da rede elétrica.",
+    "files": [
+        "https://enem.dev/2021-reaplicacao/questions/121/2f34af64-bf45-45f0-b71e-05a0a363a19a.png"
+    ],
+    "correctAlternative": "A",
+    "alternativesIntroduction": "Utiliza-se esse equipamento para descongelar um\nalimento durante 15 minutos, em potência máxima.\nDurante o descongelamento, a frequência da onda\neletromagnética que aquece o alimento e a quantidade\naproximada de energia fornecida para aquecê-lo são,\nrespectivamente,",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2 450 MHz e 630 kJ.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "B",
+            "text": "2 450 MHz e 114 kJ.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "2 390 MHz e 630 kJ.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "60 Hz e 114 kJ.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "60 Hz e 127 kJ.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

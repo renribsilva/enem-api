@@ -1,0 +1,43 @@
+{
+    "title": "Questão 79 - ENEM 2017",
+    "index": 79,
+    "year": 2017,
+    "language": null,
+    "discipline": "ciencias-humanas",
+    "context": "Nos primeiros anos do governo Vargas, as\norganizações operárias sob controle das correntes de\nesquerda tentaram se opor ao seu enquadramento pelo\nEstado. Mas a tentativa fracassou. Além do governo,\na própria base dessas organizações pressionou pela\nlegalização. Vários benefícios, como as férias e a\npossibilidade de postular direitos perante as Juntas de\nConciliação e Julgamento, dependiam da condição de ser\nmembro de sindicato reconhecido pelo governo.\n\nFAUSTO, B. História concisa do Brasil. São Paulo: Edusp;\nImprensa Oficial do Estado, 2002 adaptado .",
+    "files": [],
+    "correctAlternative": "E",
+    "alternativesIntroduction": "No contexto histórico retratado pelo texto, a relação entre\ngoverno e movimento sindical foi caracterizada",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "pelas benesses sociais do getulismo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "por um diálogo democraticamente constituído.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "por uma legislação construída consensualmente.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "pelo reconhecimento de diferentes ideologias políticas.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "pela vinculação de direitos trabalhistas à tutela do Estado.",
+            "file": null,
+            "isCorrect": true
+        }
+    ]
+}

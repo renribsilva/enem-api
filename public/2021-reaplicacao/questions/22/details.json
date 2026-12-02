@@ -1,0 +1,43 @@
+{
+    "title": "Questão 22 - ENEM 2021",
+    "index": 22,
+    "year": 2021,
+    "language": null,
+    "discipline": "linguagens",
+    "context": "TEXTO I\n\nO usufruto de jogos eletrônicos, vinculado à psicopatologia,\npode ser considerado um comportamento desadaptativo\nquando são apresentados sinais de excesso na utilização de\ntais tecnologias. Isso ocorre quando o comportamento afeta\no sujeito de forma que ele se encontre incapaz de controlar\na frequência e o tempo diante de um comportamento que\nanteriormente era considerado inofensivo.\n\nLEMOS, I. L.; SANTANA, S. M. Rev. Psiq. Clín., n. 1, 2012.\n\nTEXTO II\n\nA maior parte da literatura científica relacionada aos\nexergames e educação se concentra no potencial do\njogo para melhorar a saúde física dos alunos, envolvê-\n-los em atividades sociais e melhorar seu desempenho\nacadêmico. Resultados de pesquisas recentes também\ntêm mostrado que tais jogos podem contribuir para o\ntreinamento de práticas esportivas e outras atividades\nenvolvendo movimento, ou para o desenvolvimento de\nhabilidades motoras.\n\nFINCO, M. D.; REATEGUI, E. B.; ZARO, M. A. Movimento, n. 3, jul.-set. 2015.",
+    "files": [],
+    "correctAlternative": "B",
+    "alternativesIntroduction": "Apesar de interpretarem de forma distinta os jogos\neletrônicos, ambos os textos abordam o(a)",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "doença como foco central.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "relação do jogo com o indivíduo.",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "C",
+            "text": "controle do tempo de uso do jogo.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "necessidade de treinamento físico.",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "E",
+            "text": "envolvimento em práticas coletivas.",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}

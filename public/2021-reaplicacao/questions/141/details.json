@@ -1,0 +1,43 @@
+{
+    "title": "Questão 141 - ENEM 2021",
+    "index": 141,
+    "year": 2021,
+    "language": null,
+    "discipline": "matematica",
+    "context": "No rótulo de uma lata com 350 mL de um refrigerante,\né possível descobrir que o valor energético é de\n85 kcal (quilocalorias) a cada 200 mL de refrigerante.\nPor recomendação de um nutricionista, um paciente\nque consumia em sua dieta 2 800 kcal por dia mudou\no hábito de consumir o conteúdo de 2 latas desse\nrefrigerante por dia para consumir 2 latas de suco, cujo\nrótulo indicava um valor energético de 25 kcal por lata.",
+    "files": [],
+    "correctAlternative": "D",
+    "alternativesIntroduction": "Em relação à sua dieta original, o consumo energético\ndiário do paciente diminuiu, em porcentagem, o valor\nmais próximo de",
+    "alternatives": [
+        {
+            "letter": "A",
+            "text": "2,1",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "B",
+            "text": "4,2",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "C",
+            "text": "4,4",
+            "file": null,
+            "isCorrect": false
+        },
+        {
+            "letter": "D",
+            "text": "8,8",
+            "file": null,
+            "isCorrect": true
+        },
+        {
+            "letter": "E",
+            "text": "10,6",
+            "file": null,
+            "isCorrect": false
+        }
+    ]
+}
